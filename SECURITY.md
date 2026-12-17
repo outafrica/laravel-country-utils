@@ -34,15 +34,15 @@ Each release is signed with [Sigstore](https://www.sigstore.dev/) by the release
 - **Rust:** download the crate that crates.io serves, and check it:
 
   ```bash
-  curl -sSfLO https://static.crates.io/crates/laravel-country-utils/laravel-country-utils-0.2.1.crate
-  gh attestation verify laravel-country-utils-0.2.1.crate --repo outafrica/laravel-country-utils
+  curl -sSfLO https://static.crates.io/crates/laravel-country-utils/laravel-country-utils-0.2.2.crate
+  gh attestation verify laravel-country-utils-0.2.2.crate --repo outafrica/laravel-country-utils
   ```
 
 - **PHP and Go:** Composer and Go install from the release's tag. Each GitHub release has the same files as `laravel-country-utils-<version>.tar.gz`. Check it, and compare it with what you installed:
 
   ```bash
-  gh release download v0.2.1 --repo outafrica/laravel-country-utils --pattern '*.tar.gz'
-  gh attestation verify laravel-country-utils-0.2.1.tar.gz --repo outafrica/laravel-country-utils
+  gh release download v0.2.2 --repo outafrica/laravel-country-utils --pattern '*.tar.gz'
+  gh attestation verify laravel-country-utils-0.2.2.tar.gz --repo outafrica/laravel-country-utils
   ```
 
 - **Tags:** from the first release after 0.2.0, the `v<version>` and `go/v<version>` tags are signed by the release workflow with [gitsign](https://github.com/sigstore/gitsign), so they show who made them and that they haven't moved. GitHub doesn't list them as verified, since it doesn't know Sigstore's certificates. Check one with gitsign itself, in a clone of the repository:
