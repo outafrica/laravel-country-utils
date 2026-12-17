@@ -123,7 +123,7 @@ class Money
     {
         for ($i = strlen($digits) - 1; $i >= 0; $i--) {
             if ($digits[$i] !== '9') {
-                return substr($digits, 0, $i).chr(ord($digits[$i]) + 1).str_repeat('0', strlen($digits) - $i - 1);
+                return substr($digits, 0, $i).((int) $digits[$i] + 1).str_repeat('0', strlen($digits) - $i - 1);
             }
         }
 
