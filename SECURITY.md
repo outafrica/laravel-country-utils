@@ -34,15 +34,15 @@ Each release is signed with [Sigstore](https://www.sigstore.dev/) by the release
 - **Rust:** download the crate that crates.io serves, and check it:
 
   ```bash
-  curl -sSfLO https://static.crates.io/crates/laravel-country-utils/laravel-country-utils-0.1.0.crate
-  gh attestation verify laravel-country-utils-0.1.0.crate --repo outafrica/laravel-country-utils
+  curl -sSfLO https://static.crates.io/crates/laravel-country-utils/laravel-country-utils-0.2.0.crate
+  gh attestation verify laravel-country-utils-0.2.0.crate --repo outafrica/laravel-country-utils
   ```
 
 - **PHP and Go:** Composer and Go install from the release's tag. Each GitHub release has the same files as `laravel-country-utils-<version>.tar.gz`. Check it, and compare it with what you installed:
 
   ```bash
-  gh release download v0.1.0 --repo outafrica/laravel-country-utils --pattern '*.tar.gz'
-  gh attestation verify laravel-country-utils-0.1.0.tar.gz --repo outafrica/laravel-country-utils
+  gh release download v0.2.0 --repo outafrica/laravel-country-utils --pattern '*.tar.gz'
+  gh attestation verify laravel-country-utils-0.2.0.tar.gz --repo outafrica/laravel-country-utils
   ```
 
 - **Go** also checks every module it downloads against the public [checksum database](https://sum.golang.org/) itself, so a changed tag is refused.

@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (2026-12-17)
 
 Changes that break 0.1: amounts now get their currency's decimals unless told otherwise, `decimals` in Rust's `money::format` is an `Option`, and `Money.Decimals` in Go is a `*int`.
 
