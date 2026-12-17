@@ -49,8 +49,8 @@ func TestAmountsAreWrittenAsPythonDecimalWritesThem(t *testing.T) {
 // is older than PHP's: how it groups their digits, and carriers renamed since. Remove one when the
 // port catches up.
 var (
-	olderFormats  = map[string]bool{"AR": true, "FO": true, "NO": true}
-	olderCarriers = map[string]bool{"BF": true, "GH": true, "RW": true, "TT": true}
+	olderFormats  = map[string]bool{"AR": true, "FO": true, "NO": true, "SJ": true}
+	olderCarriers = map[string]bool{"AC": true, "BF": true, "GH": true, "RW": true, "TT": true}
 )
 
 func TestPhoneNumbersMatchLibphonenumber(t *testing.T) {

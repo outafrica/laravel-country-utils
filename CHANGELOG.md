@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Needs libphonenumber for PHP 9.0.45 or later, Google's phone data of December 2026, so apps get the newest number ranges and carriers
+- Tests the example phone numbers of the 30 territories added in 0.2.0 in every language
+
 ## 0.2.1 (2026-12-17)
 
 - Signs the `v<version>` and `go/v<version>` tags with gitsign in the release workflow. SECURITY.md says how to check them

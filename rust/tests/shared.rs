@@ -49,7 +49,7 @@ struct PhoneCase {
 
 /// Countries whose numbers the Rust port groups differently, because its copy of Google's
 /// metadata (9.0.33) is older than PHP's. Remove one when the port catches up.
-const OLDER_METADATA: [&str; 2] = ["FO", "NO"];
+const OLDER_METADATA: [&str; 3] = ["FO", "NO", "SJ"];
 
 #[test]
 fn phone_numbers_match_libphonenumber() {
