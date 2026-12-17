@@ -16,7 +16,7 @@ You are credited by name in the advisory and the release notes, unless you ask n
 
 | Version | Security fixes |
 | --- | --- |
-| Latest 0.1.x | Yes |
+| Latest 0.2.x | Yes |
 | Older versions | No. Update to the latest |
 
 Before 1.0, only the latest release gets fixes. [CHANGELOG.md](CHANGELOG.md) lists what each version changes. How the package is built to be secure is in the [assurance case](docs/assurance-case.md).

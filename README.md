@@ -1,5 +1,8 @@
 # Laravel Country Utils
 
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18287/badge)](https://www.bestpractices.dev/projects/18287)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/outafrica/laravel-country-utils/badge)](https://scorecard.dev/viewer/?uri=github.com/outafrica/laravel-country-utils)
+
 Countries, phone numbers and money amounts for Laravel apps in PHP, Rust and Go. All three read the same list of 245 countries and territories, and check and write phone numbers and amounts the same way.
 
 This is a community package. It is not made or endorsed by Laravel.
