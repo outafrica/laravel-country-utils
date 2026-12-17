@@ -1,0 +1,55 @@
+{
+    "name": "outafrica/laravel-country-utils",
+    "description": "Countries, phone numbers and money amounts for Laravel PHP, Rust and Go, from one shared list",
+    "keywords": ["laravel", "countries", "iso-3166", "phone", "libphonenumber", "currency", "rust", "go"],
+    "license": "MIT",
+    "homepage": "https://github.com/outafrica/laravel-country-utils",
+    "support": {
+        "issues": "https://github.com/outafrica/laravel-country-utils/issues",
+        "source": "https://github.com/outafrica/laravel-country-utils",
+        "security": "https://github.com/outafrica/laravel-country-utils/security/policy"
+    },
+    "require": {
+        "php": "^8.3",
+        "giggsey/libphonenumber-for-php": "^9.0",
+        "illuminate/console": "^12.0 || ^13.0",
+        "illuminate/database": "^12.0 || ^13.0",
+        "illuminate/support": "^12.0 || ^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0 || ^11.0",
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33"
+    },
+    "autoload": {
+        "psr-4": {
+            "Outafrica\\CountryUtils\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Outafrica\\CountryUtils\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "format": "pint"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Outafrica\\CountryUtils\\CountryUtilsServiceProvider"
+            ],
+            "aliases": {
+                "Countries": "Outafrica\\CountryUtils\\Facades\\Countries",
+                "Phone": "Outafrica\\CountryUtils\\Facades\\Phone",
+                "Money": "Outafrica\\CountryUtils\\Facades\\Money"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

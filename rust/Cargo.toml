@@ -1,0 +1,18 @@
+[package]
+name = "laravel-country-utils"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Countries, phone numbers and money amounts for Laravel Rust, from the same list as Laravel PHP and Go"
+license = "MIT"
+repository = "https://github.com/outafrica/laravel-country-utils"
+readme = "../README.md"
+keywords = ["laravel", "countries", "phone", "currency", "iso3166"]
+categories = ["localization", "value-formatting"]
+include = ["src/**", "countries.json", "LICENSE", "Cargo.toml"]
+
+[dependencies]
+phonenumber = "0.3.10"
+regex = "1.7"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"

@@ -1,0 +1,139 @@
+//! Countries, phone numbers and money amounts for Laravel Rust.
+//!
+//! The list of countries is the same file Laravel PHP and Go use, and phone numbers and amounts
+//! come out the same in all three languages. See the [README](https://github.com/outafrica/laravel-country-utils).
+//!
+//! ```
+//! let kenya = laravel_country_utils::find("KE").unwrap();
+//! assert_eq!(kenya.currency_code, "KES");
+//! ```
+
+use std::sync::LazyLock;
+
+use serde::{Deserialize, Serialize};
+
+pub mod money;
+pub mod phone;
+
+/// One country of the shared list.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct Country {
+    /// ISO 3166-1 alpha-2, such as `KE`.
+    pub iso2: String,
+    /// ISO 3166-1 alpha-3, such as `KEN`.
+    pub iso3: String,
+    pub name: String,
+    /// The dialling code, with the area code where the country shares a calling code, such as `+1-268`.
+    pub phone_code: String,
+    /// The international calling code alone, such as `+1`.
+    pub calling_code: String,
+    /// ISO 4217, such as `KES`.
+    pub currency_code: String,
+    pub currency_name: String,
+    /// The flag's file name in the package's `public/flags`, such as `ke.gif`.
+    pub flag: String,
+}
+
+/// The variable that names the country used when none is given, as in Laravel PHP's
+/// `country-utils.default_country`.
+pub const DEFAULT_COUNTRY: &str = "COUNTRY_UTILS_DEFAULT_COUNTRY";
+
+static COUNTRIES: LazyLock<Vec<Country>> =
+    LazyLock::new(|| serde_json::from_str(include_str!("../countries.json")).expect("countries.json is valid"));
+
+/// Every country, in the order of the list.
+pub fn all() -> &'static [Country] {
+    &COUNTRIES
+}
+
+/// The country with this ISO 3166 alpha-2 or alpha-3 code, in any case.
+pub fn find(code: &str) -> Option<&'static Country> {
+    let code = code.trim().to_ascii_uppercase();
+    match code.len() {
+        2 => all().iter().find(|country| country.iso2 == code),
+        3 => all().iter().find(|country| country.iso3 == code),
+        _ => None,
+    }
+}
+
+/// Why a phone number or amount could not be handled.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum Error {
+    /// No country was given, and `COUNTRY_UTILS_DEFAULT_COUNTRY` isn't set.
+    NoCountry,
+    /// The code is not a country's.
+    UnknownCountry(String),
+    /// The text is not an ISO 4217 currency code.
+    UnknownCurrency(String),
+    /// The text is not a number, or is too large.
+    NotANumber(String),
+    /// More than 20 decimals were asked for.
+    TooManyDecimals(u32),
+}
+
+impl std::fmt::Display for Error {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            Error::NoCountry => write!(f, "give a country, or set {DEFAULT_COUNTRY}"),
+            Error::UnknownCountry(code) => write!(f, "there is no country with the code `{code}`"),
+            Error::UnknownCurrency(code) => write!(f, "`{code}` is not an ISO 4217 currency code"),
+            Error::NotANumber(text) => write!(f, "`{text}` is not a number"),
+            Error::TooManyDecimals(decimals) => write!(f, "{decimals} decimals is more than 20"),
+        }
+    }
+}
+
+impl std::error::Error for Error {}
+
+/// The given code, or the default country's, upper-cased.
+fn country_or_default(country: Option<&str>) -> Result<String, Error> {
+    let code = match country {
+        Some(code) => code.trim().to_string(),
+        None => std::env::var(DEFAULT_COUNTRY).unwrap_or_default().trim().to_string(),
+    };
+    if code.is_empty() {
+        return Err(Error::NoCountry);
+    }
+    Ok(code.to_ascii_uppercase())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_embedded_list_is_the_shared_one() {
+        let shared = std::fs::read_to_string(concat!(env!("CARGO_MANIFEST_DIR"), "/../data/countries.json"));
+        // Only the repository has data/countries.json; a published crate doesn't.
+        if let Ok(shared) = shared {
+            assert_eq!(include_str!("../countries.json"), shared, "copy data/countries.json to rust/countries.json");
+        }
+    }
+
+    #[test]
+    fn every_country_has_two_unique_codes_and_a_currency() {
+        assert_eq!(all().len(), 215);
+        let mut iso3: Vec<_> = all().iter().map(|country| country.iso3.as_str()).collect();
+        iso3.sort();
+        iso3.dedup();
+        assert_eq!(iso3.len(), 215);
+        for country in all() {
+            assert_eq!(country.iso2.len(), 2);
+            assert_eq!(country.currency_code.len(), 3);
+            assert!(country.phone_code.starts_with(&country.calling_code));
+            assert!(country.flag.starts_with(&country.iso2.to_ascii_lowercase()));
+        }
+    }
+
+    #[test]
+    fn it_finds_a_country_by_either_code_in_any_case() {
+        let kenya = find("KE").unwrap();
+        assert_eq!(kenya.iso3, "KEN");
+        assert_eq!(kenya.calling_code, "+254");
+        assert_eq!(find(" ken "), Some(kenya));
+        assert_eq!(find("deu").unwrap().name, "Germany");
+        for code in ["", "K", "XX", "XXX", "KENY", "../KE"] {
+            assert_eq!(find(code), None, "{code}");
+        }
+    }
+}

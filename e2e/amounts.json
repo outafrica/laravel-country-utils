@@ -1,0 +1,3137 @@
+[
+ {
+  "amount": "-0.5",
+  "decimals": 4,
+  "expected": "-0.5000"
+ },
+ {
+  "amount": "870404117970109",
+  "decimals": 0,
+  "expected": "870,404,117,970,109"
+ },
+ {
+  "amount": "12934077781074.05",
+  "decimals": 3,
+  "expected": "12,934,077,781,074.050"
+ },
+ {
+  "amount": "401540483890444.995",
+  "decimals": 2,
+  "expected": "401,540,483,890,445.00"
+ },
+ {
+  "amount": "-9352468.5",
+  "decimals": 0,
+  "expected": "-9,352,469"
+ },
+ {
+  "amount": "-519121373567645.005",
+  "decimals": 0,
+  "expected": "-519,121,373,567,645"
+ },
+ {
+  "amount": "-844591585811968.995",
+  "decimals": 3,
+  "expected": "-844,591,585,811,968.995"
+ },
+ {
+  "amount": "0.5",
+  "decimals": 0,
+  "expected": "1"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 3,
+  "expected": "-0.995"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 3,
+  "expected": "-0.005"
+ },
+ {
+  "amount": "-630274643850734.05",
+  "decimals": 3,
+  "expected": "-630,274,643,850,734.050"
+ },
+ {
+  "amount": "3397912",
+  "decimals": 4,
+  "expected": "3,397,912.0000"
+ },
+ {
+  "amount": "-588723208405128.5",
+  "decimals": 3,
+  "expected": "-588,723,208,405,128.500"
+ },
+ {
+  "amount": "930190130064268.005",
+  "decimals": 2,
+  "expected": "930,190,130,064,268.01"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 3,
+  "expected": "-0.005"
+ },
+ {
+  "amount": "-479382634159234",
+  "decimals": 3,
+  "expected": "-479,382,634,159,234.000"
+ },
+ {
+  "amount": "841668396871068.005",
+  "decimals": 0,
+  "expected": "841,668,396,871,068"
+ },
+ {
+  "amount": "0.639771",
+  "decimals": 1,
+  "expected": "0.6"
+ },
+ {
+  "amount": "-749254.700949",
+  "decimals": 1,
+  "expected": "-749,254.7"
+ },
+ {
+  "amount": "656475720646776.0049",
+  "decimals": 4,
+  "expected": "656,475,720,646,776.0049"
+ },
+ {
+  "amount": "7935346.005",
+  "decimals": 1,
+  "expected": "7,935,346.0"
+ },
+ {
+  "amount": "571622806670527.409371",
+  "decimals": 4,
+  "expected": "571,622,806,670,527.4094"
+ },
+ {
+  "amount": "0",
+  "decimals": 2,
+  "expected": "0.00"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 2,
+  "expected": "-1.00"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "8717671.995",
+  "decimals": 0,
+  "expected": "8,717,672"
+ },
+ {
+  "amount": "560.0049",
+  "decimals": 3,
+  "expected": "560.005"
+ },
+ {
+  "amount": "0.0049",
+  "decimals": 4,
+  "expected": "0.0049"
+ },
+ {
+  "amount": "-916.05",
+  "decimals": 4,
+  "expected": "-916.0500"
+ },
+ {
+  "amount": "-424.5",
+  "decimals": 3,
+  "expected": "-424.500"
+ },
+ {
+  "amount": "-509.995",
+  "decimals": 3,
+  "expected": "-509.995"
+ },
+ {
+  "amount": "8845818",
+  "decimals": 1,
+  "expected": "8,845,818.0"
+ },
+ {
+  "amount": "1562287.995",
+  "decimals": 0,
+  "expected": "1,562,288"
+ },
+ {
+  "amount": "-360.995",
+  "decimals": 4,
+  "expected": "-360.9950"
+ },
+ {
+  "amount": "9530155.05",
+  "decimals": 0,
+  "expected": "9,530,155"
+ },
+ {
+  "amount": "-0",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "1783754.616676",
+  "decimals": 2,
+  "expected": "1,783,754.62"
+ },
+ {
+  "amount": "-5278142",
+  "decimals": 2,
+  "expected": "-5,278,142.00"
+ },
+ {
+  "amount": "424.05",
+  "decimals": 0,
+  "expected": "424"
+ },
+ {
+  "amount": "-9415008.330274",
+  "decimals": 4,
+  "expected": "-9,415,008.3303"
+ },
+ {
+  "amount": "-637716.5",
+  "decimals": 3,
+  "expected": "-637,716.500"
+ },
+ {
+  "amount": "-2003874.05",
+  "decimals": 0,
+  "expected": "-2,003,874"
+ },
+ {
+  "amount": "-7327304.05",
+  "decimals": 0,
+  "expected": "-7,327,304"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 4,
+  "expected": "0.0500"
+ },
+ {
+  "amount": "0",
+  "decimals": 4,
+  "expected": "0.0000"
+ },
+ {
+  "amount": "-362.005",
+  "decimals": 3,
+  "expected": "-362.005"
+ },
+ {
+  "amount": "245.995",
+  "decimals": 4,
+  "expected": "245.9950"
+ },
+ {
+  "amount": "700",
+  "decimals": 2,
+  "expected": "700.00"
+ },
+ {
+  "amount": "8033657.0049",
+  "decimals": 1,
+  "expected": "8,033,657.0"
+ },
+ {
+  "amount": "-637682.0049",
+  "decimals": 0,
+  "expected": "-637,682"
+ },
+ {
+  "amount": "0.0049",
+  "decimals": 3,
+  "expected": "0.005"
+ },
+ {
+  "amount": "-724.588870",
+  "decimals": 2,
+  "expected": "-724.59"
+ },
+ {
+  "amount": "-404321240749000.005",
+  "decimals": 4,
+  "expected": "-404,321,240,749,000.0050"
+ },
+ {
+  "amount": "707081145809000.005",
+  "decimals": 2,
+  "expected": "707,081,145,809,000.01"
+ },
+ {
+  "amount": "0.5",
+  "decimals": 2,
+  "expected": "0.50"
+ },
+ {
+  "amount": "381.0049",
+  "decimals": 0,
+  "expected": "381"
+ },
+ {
+  "amount": "-3642712",
+  "decimals": 3,
+  "expected": "-3,642,712.000"
+ },
+ {
+  "amount": "551",
+  "decimals": 1,
+  "expected": "551.0"
+ },
+ {
+  "amount": "6529890",
+  "decimals": 1,
+  "expected": "6,529,890.0"
+ },
+ {
+  "amount": "-4914265.5",
+  "decimals": 1,
+  "expected": "-4,914,265.5"
+ },
+ {
+  "amount": "-682242014265078.005",
+  "decimals": 4,
+  "expected": "-682,242,014,265,078.0050"
+ },
+ {
+  "amount": "8660237.5",
+  "decimals": 0,
+  "expected": "8,660,238"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 2,
+  "expected": "0.05"
+ },
+ {
+  "amount": "-309",
+  "decimals": 3,
+  "expected": "-309.000"
+ },
+ {
+  "amount": "-1226936",
+  "decimals": 3,
+  "expected": "-1,226,936.000"
+ },
+ {
+  "amount": "-931.05",
+  "decimals": 4,
+  "expected": "-931.0500"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 2,
+  "expected": "-0.01"
+ },
+ {
+  "amount": "-365919051738646.995",
+  "decimals": 2,
+  "expected": "-365,919,051,738,647.00"
+ },
+ {
+  "amount": "-928.206030",
+  "decimals": 1,
+  "expected": "-928.2"
+ },
+ {
+  "amount": "-5847641.429601",
+  "decimals": 1,
+  "expected": "-5,847,641.4"
+ },
+ {
+  "amount": "-158.05",
+  "decimals": 0,
+  "expected": "-158"
+ },
+ {
+  "amount": "-975910376805452.5",
+  "decimals": 1,
+  "expected": "-975,910,376,805,452.5"
+ },
+ {
+  "amount": "-0.05",
+  "decimals": 3,
+  "expected": "-0.050"
+ },
+ {
+  "amount": "-364414.005",
+  "decimals": 0,
+  "expected": "-364,414"
+ },
+ {
+  "amount": "-695.05",
+  "decimals": 0,
+  "expected": "-695"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 1,
+  "expected": "-1.0"
+ },
+ {
+  "amount": "-688726543251252.873381",
+  "decimals": 3,
+  "expected": "-688,726,543,251,252.873"
+ },
+ {
+  "amount": "-346",
+  "decimals": 2,
+  "expected": "-346.00"
+ },
+ {
+  "amount": "-3510199.0049",
+  "decimals": 0,
+  "expected": "-3,510,199"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 1,
+  "expected": "-0.5"
+ },
+ {
+  "amount": "965.05",
+  "decimals": 4,
+  "expected": "965.0500"
+ },
+ {
+  "amount": "-427",
+  "decimals": 3,
+  "expected": "-427.000"
+ },
+ {
+  "amount": "-45.005",
+  "decimals": 2,
+  "expected": "-45.01"
+ },
+ {
+  "amount": "-5332106.05",
+  "decimals": 0,
+  "expected": "-5,332,106"
+ },
+ {
+  "amount": "-24511950595268.05",
+  "decimals": 3,
+  "expected": "-24,511,950,595,268.050"
+ },
+ {
+  "amount": "576789513301510.5",
+  "decimals": 3,
+  "expected": "576,789,513,301,510.500"
+ },
+ {
+  "amount": "1083041.995",
+  "decimals": 4,
+  "expected": "1,083,041.9950"
+ },
+ {
+  "amount": "-366028261972583.0049",
+  "decimals": 2,
+  "expected": "-366,028,261,972,583.00"
+ },
+ {
+  "amount": "-185.05",
+  "decimals": 0,
+  "expected": "-185"
+ },
+ {
+  "amount": "947.005",
+  "decimals": 4,
+  "expected": "947.0050"
+ },
+ {
+  "amount": "-983821425694191.995",
+  "decimals": 2,
+  "expected": "-983,821,425,694,192.00"
+ },
+ {
+  "amount": "666.995",
+  "decimals": 1,
+  "expected": "667.0"
+ },
+ {
+  "amount": "-0.293986",
+  "decimals": 1,
+  "expected": "-0.3"
+ },
+ {
+  "amount": "4488887.005",
+  "decimals": 1,
+  "expected": "4,488,887.0"
+ },
+ {
+  "amount": "-709.0049",
+  "decimals": 4,
+  "expected": "-709.0049"
+ },
+ {
+  "amount": "486701.995",
+  "decimals": 3,
+  "expected": "486,701.995"
+ },
+ {
+  "amount": "0",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "9831615.344742",
+  "decimals": 1,
+  "expected": "9,831,615.3"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "252935954634645.05",
+  "decimals": 4,
+  "expected": "252,935,954,634,645.0500"
+ },
+ {
+  "amount": "476456704189532.05",
+  "decimals": 2,
+  "expected": "476,456,704,189,532.05"
+ },
+ {
+  "amount": "682979510434532.5",
+  "decimals": 0,
+  "expected": "682,979,510,434,533"
+ },
+ {
+  "amount": "774.5",
+  "decimals": 3,
+  "expected": "774.500"
+ },
+ {
+  "amount": "-193.0049",
+  "decimals": 2,
+  "expected": "-193.00"
+ },
+ {
+  "amount": "-10721949064149.005",
+  "decimals": 2,
+  "expected": "-10,721,949,064,149.01"
+ },
+ {
+  "amount": "-499.5",
+  "decimals": 3,
+  "expected": "-499.500"
+ },
+ {
+  "amount": "9949525.05",
+  "decimals": 3,
+  "expected": "9,949,525.050"
+ },
+ {
+  "amount": "-0.05",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "-79092002600052",
+  "decimals": 4,
+  "expected": "-79,092,002,600,052.0000"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "6573946",
+  "decimals": 4,
+  "expected": "6,573,946.0000"
+ },
+ {
+  "amount": "533.005",
+  "decimals": 2,
+  "expected": "533.01"
+ },
+ {
+  "amount": "-273068396226684.995",
+  "decimals": 3,
+  "expected": "-273,068,396,226,684.995"
+ },
+ {
+  "amount": "42.5",
+  "decimals": 4,
+  "expected": "42.5000"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 0,
+  "expected": "-1"
+ },
+ {
+  "amount": "-7808472.252744",
+  "decimals": 2,
+  "expected": "-7,808,472.25"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 4,
+  "expected": "0.9950"
+ },
+ {
+  "amount": "125",
+  "decimals": 3,
+  "expected": "125.000"
+ },
+ {
+  "amount": "118961152627157",
+  "decimals": 1,
+  "expected": "118,961,152,627,157.0"
+ },
+ {
+  "amount": "-52.05",
+  "decimals": 0,
+  "expected": "-52"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 2,
+  "expected": "0.01"
+ },
+ {
+  "amount": "0.976791",
+  "decimals": 3,
+  "expected": "0.977"
+ },
+ {
+  "amount": "0.5",
+  "decimals": 2,
+  "expected": "0.50"
+ },
+ {
+  "amount": "632.0049",
+  "decimals": 3,
+  "expected": "632.005"
+ },
+ {
+  "amount": "-839.005",
+  "decimals": 0,
+  "expected": "-839"
+ },
+ {
+  "amount": "-465565929937762",
+  "decimals": 4,
+  "expected": "-465,565,929,937,762.0000"
+ },
+ {
+  "amount": "-182.529371",
+  "decimals": 3,
+  "expected": "-182.529"
+ },
+ {
+  "amount": "0",
+  "decimals": 4,
+  "expected": "0.0000"
+ },
+ {
+  "amount": "273828985563880.0049",
+  "decimals": 2,
+  "expected": "273,828,985,563,880.00"
+ },
+ {
+  "amount": "-179.1580",
+  "decimals": 0,
+  "expected": "-179"
+ },
+ {
+  "amount": "8355369.05",
+  "decimals": 4,
+  "expected": "8,355,369.0500"
+ },
+ {
+  "amount": "-130129941309057.5",
+  "decimals": 4,
+  "expected": "-130,129,941,309,057.5000"
+ },
+ {
+  "amount": "9667896.995",
+  "decimals": 0,
+  "expected": "9,667,897"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "745502954524158",
+  "decimals": 0,
+  "expected": "745,502,954,524,158"
+ },
+ {
+  "amount": "166220865420814.05",
+  "decimals": 3,
+  "expected": "166,220,865,420,814.050"
+ },
+ {
+  "amount": "169522137557170.0049",
+  "decimals": 3,
+  "expected": "169,522,137,557,170.005"
+ },
+ {
+  "amount": "2038217.465401",
+  "decimals": 3,
+  "expected": "2,038,217.465"
+ },
+ {
+  "amount": "-866180824026635.763275",
+  "decimals": 2,
+  "expected": "-866,180,824,026,635.76"
+ },
+ {
+  "amount": "6886067.5",
+  "decimals": 4,
+  "expected": "6,886,067.5000"
+ },
+ {
+  "amount": "-513978.747184",
+  "decimals": 1,
+  "expected": "-513,978.7"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 4,
+  "expected": "0.0050"
+ },
+ {
+  "amount": "-9000954.995",
+  "decimals": 2,
+  "expected": "-9,000,955.00"
+ },
+ {
+  "amount": "7585879.0049",
+  "decimals": 2,
+  "expected": "7,585,879.00"
+ },
+ {
+  "amount": "-173.005",
+  "decimals": 0,
+  "expected": "-173"
+ },
+ {
+  "amount": "-5152744.05",
+  "decimals": 1,
+  "expected": "-5,152,744.1"
+ },
+ {
+  "amount": "-8973675.0049",
+  "decimals": 2,
+  "expected": "-8,973,675.00"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 3,
+  "expected": "-0.995"
+ },
+ {
+  "amount": "274726725583516.373532",
+  "decimals": 0,
+  "expected": "274,726,725,583,516"
+ },
+ {
+  "amount": "552286300476518.495853",
+  "decimals": 3,
+  "expected": "552,286,300,476,518.496"
+ },
+ {
+  "amount": "0",
+  "decimals": 3,
+  "expected": "0.000"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 2,
+  "expected": "-0.50"
+ },
+ {
+  "amount": "-57700.5",
+  "decimals": 3,
+  "expected": "-57,700.500"
+ },
+ {
+  "amount": "-101.916642",
+  "decimals": 2,
+  "expected": "-101.92"
+ },
+ {
+  "amount": "-3038664.5",
+  "decimals": 3,
+  "expected": "-3,038,664.500"
+ },
+ {
+  "amount": "895833759146078.5",
+  "decimals": 0,
+  "expected": "895,833,759,146,079"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 3,
+  "expected": "0.005"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 0,
+  "expected": "-1"
+ },
+ {
+  "amount": "279303973724096.05",
+  "decimals": 0,
+  "expected": "279,303,973,724,096"
+ },
+ {
+  "amount": "-2376415.270665",
+  "decimals": 0,
+  "expected": "-2,376,415"
+ },
+ {
+  "amount": "85352821723903.0049",
+  "decimals": 4,
+  "expected": "85,352,821,723,903.0049"
+ },
+ {
+  "amount": "4432742.0049",
+  "decimals": 4,
+  "expected": "4,432,742.0049"
+ },
+ {
+  "amount": "-4245619.005",
+  "decimals": 3,
+  "expected": "-4,245,619.005"
+ },
+ {
+  "amount": "-796828995617100.05",
+  "decimals": 2,
+  "expected": "-796,828,995,617,100.05"
+ },
+ {
+  "amount": "-318.5",
+  "decimals": 2,
+  "expected": "-318.50"
+ },
+ {
+  "amount": "-378797479676879.005",
+  "decimals": 4,
+  "expected": "-378,797,479,676,879.0050"
+ },
+ {
+  "amount": "-419545185951747.0049",
+  "decimals": 4,
+  "expected": "-419,545,185,951,747.0049"
+ },
+ {
+  "amount": "-0.05",
+  "decimals": 2,
+  "expected": "-0.05"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "388221.995",
+  "decimals": 0,
+  "expected": "388,222"
+ },
+ {
+  "amount": "-294563596437164.314606",
+  "decimals": 0,
+  "expected": "-294,563,596,437,164"
+ },
+ {
+  "amount": "-211",
+  "decimals": 4,
+  "expected": "-211.0000"
+ },
+ {
+  "amount": "0.5",
+  "decimals": 3,
+  "expected": "0.500"
+ },
+ {
+  "amount": "-0.617914",
+  "decimals": 0,
+  "expected": "-1"
+ },
+ {
+  "amount": "-0.793170",
+  "decimals": 3,
+  "expected": "-0.793"
+ },
+ {
+  "amount": "-761577402197123",
+  "decimals": 2,
+  "expected": "-761,577,402,197,123.00"
+ },
+ {
+  "amount": "153.005",
+  "decimals": 0,
+  "expected": "153"
+ },
+ {
+  "amount": "924734000679104.0049",
+  "decimals": 0,
+  "expected": "924,734,000,679,104"
+ },
+ {
+  "amount": "-144992925882704.05",
+  "decimals": 4,
+  "expected": "-144,992,925,882,704.0500"
+ },
+ {
+  "amount": "-636.800026",
+  "decimals": 0,
+  "expected": "-637"
+ },
+ {
+  "amount": "-525021927545484.05",
+  "decimals": 0,
+  "expected": "-525,021,927,545,484"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 1,
+  "expected": "1.0"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 1,
+  "expected": "1.0"
+ },
+ {
+  "amount": "475.5",
+  "decimals": 4,
+  "expected": "475.5000"
+ },
+ {
+  "amount": "283027136425391.5",
+  "decimals": 1,
+  "expected": "283,027,136,425,391.5"
+ },
+ {
+  "amount": "960.05",
+  "decimals": 4,
+  "expected": "960.0500"
+ },
+ {
+  "amount": "-310808395571560",
+  "decimals": 1,
+  "expected": "-310,808,395,571,560.0"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 2,
+  "expected": "0.05"
+ },
+ {
+  "amount": "6952082.05",
+  "decimals": 0,
+  "expected": "6,952,082"
+ },
+ {
+  "amount": "851585890828308.5",
+  "decimals": 4,
+  "expected": "851,585,890,828,308.5000"
+ },
+ {
+  "amount": "-11.0049",
+  "decimals": 0,
+  "expected": "-11"
+ },
+ {
+  "amount": "586413268264538.05",
+  "decimals": 0,
+  "expected": "586,413,268,264,538"
+ },
+ {
+  "amount": "554285789430439.005",
+  "decimals": 2,
+  "expected": "554,285,789,430,439.01"
+ },
+ {
+  "amount": "-6091456.0049",
+  "decimals": 3,
+  "expected": "-6,091,456.005"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 4,
+  "expected": "0.0050"
+ },
+ {
+  "amount": "-976835102723118",
+  "decimals": 0,
+  "expected": "-976,835,102,723,118"
+ },
+ {
+  "amount": "-270.5",
+  "decimals": 1,
+  "expected": "-270.5"
+ },
+ {
+  "amount": "-43229366634065.5",
+  "decimals": 1,
+  "expected": "-43,229,366,634,065.5"
+ },
+ {
+  "amount": "-3337360.05",
+  "decimals": 2,
+  "expected": "-3,337,360.05"
+ },
+ {
+  "amount": "-432.005",
+  "decimals": 2,
+  "expected": "-432.01"
+ },
+ {
+  "amount": "-612048335620671.274508",
+  "decimals": 1,
+  "expected": "-612,048,335,620,671.3"
+ },
+ {
+  "amount": "749.05",
+  "decimals": 0,
+  "expected": "749"
+ },
+ {
+  "amount": "-471.05",
+  "decimals": 3,
+  "expected": "-471.050"
+ },
+ {
+  "amount": "7628030",
+  "decimals": 2,
+  "expected": "7,628,030.00"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 2,
+  "expected": "-0.01"
+ },
+ {
+  "amount": "1535261.0049",
+  "decimals": 4,
+  "expected": "1,535,261.0049"
+ },
+ {
+  "amount": "-2172753.5",
+  "decimals": 4,
+  "expected": "-2,172,753.5000"
+ },
+ {
+  "amount": "-4533121.5",
+  "decimals": 3,
+  "expected": "-4,533,121.500"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 2,
+  "expected": "1.00"
+ },
+ {
+  "amount": "-823",
+  "decimals": 3,
+  "expected": "-823.000"
+ },
+ {
+  "amount": "0",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "0.208405",
+  "decimals": 3,
+  "expected": "0.208"
+ },
+ {
+  "amount": "420374385668023.5",
+  "decimals": 2,
+  "expected": "420,374,385,668,023.50"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "919",
+  "decimals": 0,
+  "expected": "919"
+ },
+ {
+  "amount": "190",
+  "decimals": 2,
+  "expected": "190.00"
+ },
+ {
+  "amount": "-5.5",
+  "decimals": 0,
+  "expected": "-6"
+ },
+ {
+  "amount": "7228764.05",
+  "decimals": 4,
+  "expected": "7,228,764.0500"
+ },
+ {
+  "amount": "155714031960813",
+  "decimals": 1,
+  "expected": "155,714,031,960,813.0"
+ },
+ {
+  "amount": "7537245.005",
+  "decimals": 4,
+  "expected": "7,537,245.0050"
+ },
+ {
+  "amount": "0.5",
+  "decimals": 3,
+  "expected": "0.500"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 2,
+  "expected": "0.01"
+ },
+ {
+  "amount": "-0.05",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "-6754684.05",
+  "decimals": 0,
+  "expected": "-6,754,684"
+ },
+ {
+  "amount": "-6631480.005",
+  "decimals": 3,
+  "expected": "-6,631,480.005"
+ },
+ {
+  "amount": "8694093.005",
+  "decimals": 2,
+  "expected": "8,694,093.01"
+ },
+ {
+  "amount": "0.0049",
+  "decimals": 3,
+  "expected": "0.005"
+ },
+ {
+  "amount": "271.542033",
+  "decimals": 4,
+  "expected": "271.5420"
+ },
+ {
+  "amount": "-25.0049",
+  "decimals": 1,
+  "expected": "-25.0"
+ },
+ {
+  "amount": "2596420.005",
+  "decimals": 4,
+  "expected": "2,596,420.0050"
+ },
+ {
+  "amount": "7836261.005",
+  "decimals": 0,
+  "expected": "7,836,261"
+ },
+ {
+  "amount": "755057775883485.05",
+  "decimals": 2,
+  "expected": "755,057,775,883,485.05"
+ },
+ {
+  "amount": "0",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "-767.995",
+  "decimals": 3,
+  "expected": "-767.995"
+ },
+ {
+  "amount": "726515138536060.551521",
+  "decimals": 3,
+  "expected": "726,515,138,536,060.552"
+ },
+ {
+  "amount": "-405.0049",
+  "decimals": 0,
+  "expected": "-405"
+ },
+ {
+  "amount": "-1573916",
+  "decimals": 0,
+  "expected": "-1,573,916"
+ },
+ {
+  "amount": "-240119286843387.0049",
+  "decimals": 4,
+  "expected": "-240,119,286,843,387.0049"
+ },
+ {
+  "amount": "-922.005",
+  "decimals": 3,
+  "expected": "-922.005"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 0,
+  "expected": "-1"
+ },
+ {
+  "amount": "-218065951568536.0049",
+  "decimals": 0,
+  "expected": "-218,065,951,568,536"
+ },
+ {
+  "amount": "-2079212.5",
+  "decimals": 0,
+  "expected": "-2,079,213"
+ },
+ {
+  "amount": "-0.623394",
+  "decimals": 4,
+  "expected": "-0.6234"
+ },
+ {
+  "amount": "16.005",
+  "decimals": 0,
+  "expected": "16"
+ },
+ {
+  "amount": "420054.5",
+  "decimals": 2,
+  "expected": "420,054.50"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 4,
+  "expected": "0.0500"
+ },
+ {
+  "amount": "667",
+  "decimals": 4,
+  "expected": "667.0000"
+ },
+ {
+  "amount": "573202002032161.0049",
+  "decimals": 1,
+  "expected": "573,202,002,032,161.0"
+ },
+ {
+  "amount": "383.5",
+  "decimals": 4,
+  "expected": "383.5000"
+ },
+ {
+  "amount": "550473952847532.005",
+  "decimals": 2,
+  "expected": "550,473,952,847,532.01"
+ },
+ {
+  "amount": "-730.300094",
+  "decimals": 4,
+  "expected": "-730.3001"
+ },
+ {
+  "amount": "-704.5",
+  "decimals": 3,
+  "expected": "-704.500"
+ },
+ {
+  "amount": "-275.643987",
+  "decimals": 2,
+  "expected": "-275.64"
+ },
+ {
+  "amount": "-0.289315",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "-0.05",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "-410394407640500.995",
+  "decimals": 0,
+  "expected": "-410,394,407,640,501"
+ },
+ {
+  "amount": "-345.5",
+  "decimals": 4,
+  "expected": "-345.5000"
+ },
+ {
+  "amount": "950487188083365",
+  "decimals": 4,
+  "expected": "950,487,188,083,365.0000"
+ },
+ {
+  "amount": "-6732341.418926",
+  "decimals": 0,
+  "expected": "-6,732,341"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "-7061179.995",
+  "decimals": 2,
+  "expected": "-7,061,180.00"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 0,
+  "expected": "1"
+ },
+ {
+  "amount": "677.5",
+  "decimals": 4,
+  "expected": "677.5000"
+ },
+ {
+  "amount": "497107614120076.05",
+  "decimals": 4,
+  "expected": "497,107,614,120,076.0500"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 3,
+  "expected": "-0.995"
+ },
+ {
+  "amount": "685.175244",
+  "decimals": 3,
+  "expected": "685.175"
+ },
+ {
+  "amount": "-17.995",
+  "decimals": 2,
+  "expected": "-18.00"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 2,
+  "expected": "0.01"
+ },
+ {
+  "amount": "-70593015770199.005",
+  "decimals": 3,
+  "expected": "-70,593,015,770,199.005"
+ },
+ {
+  "amount": "957.5",
+  "decimals": 3,
+  "expected": "957.500"
+ },
+ {
+  "amount": "494784110324071.5",
+  "decimals": 2,
+  "expected": "494,784,110,324,071.50"
+ },
+ {
+  "amount": "-6247025.005",
+  "decimals": 3,
+  "expected": "-6,247,025.005"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 1,
+  "expected": "1.0"
+ },
+ {
+  "amount": "-143258946802235.005",
+  "decimals": 4,
+  "expected": "-143,258,946,802,235.0050"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 0,
+  "expected": "1"
+ },
+ {
+  "amount": "836991514766546.05",
+  "decimals": 1,
+  "expected": "836,991,514,766,546.1"
+ },
+ {
+  "amount": "-653.005",
+  "decimals": 1,
+  "expected": "-653.0"
+ },
+ {
+  "amount": "361623177525964.995",
+  "decimals": 3,
+  "expected": "361,623,177,525,964.995"
+ },
+ {
+  "amount": "99.05",
+  "decimals": 3,
+  "expected": "99.050"
+ },
+ {
+  "amount": "580011",
+  "decimals": 0,
+  "expected": "580,011"
+ },
+ {
+  "amount": "-323113634045507.34281",
+  "decimals": 2,
+  "expected": "-323,113,634,045,507.34"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 4,
+  "expected": "-0.0050"
+ },
+ {
+  "amount": "0",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "6255821.0049",
+  "decimals": 4,
+  "expected": "6,255,821.0049"
+ },
+ {
+  "amount": "-0.05",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 2,
+  "expected": "0.00"
+ },
+ {
+  "amount": "-0",
+  "decimals": 3,
+  "expected": "0.000"
+ },
+ {
+  "amount": "356",
+  "decimals": 1,
+  "expected": "356.0"
+ },
+ {
+  "amount": "0.0049",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 1,
+  "expected": "-1.0"
+ },
+ {
+  "amount": "902.005",
+  "decimals": 1,
+  "expected": "902.0"
+ },
+ {
+  "amount": "637560603812032.05",
+  "decimals": 3,
+  "expected": "637,560,603,812,032.050"
+ },
+ {
+  "amount": "-5477252.05",
+  "decimals": 4,
+  "expected": "-5,477,252.0500"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 2,
+  "expected": "-0.01"
+ },
+ {
+  "amount": "534.05",
+  "decimals": 4,
+  "expected": "534.0500"
+ },
+ {
+  "amount": "-869786630584753.995",
+  "decimals": 1,
+  "expected": "-869,786,630,584,754.0"
+ },
+ {
+  "amount": "-387541964325037.5",
+  "decimals": 3,
+  "expected": "-387,541,964,325,037.500"
+ },
+ {
+  "amount": "-6067868.005",
+  "decimals": 4,
+  "expected": "-6,067,868.0050"
+ },
+ {
+  "amount": "-553",
+  "decimals": 4,
+  "expected": "-553.0000"
+ },
+ {
+  "amount": "-974",
+  "decimals": 2,
+  "expected": "-974.00"
+ },
+ {
+  "amount": "-471.706318",
+  "decimals": 4,
+  "expected": "-471.7063"
+ },
+ {
+  "amount": "-9019517.995",
+  "decimals": 0,
+  "expected": "-9,019,518"
+ },
+ {
+  "amount": "-0.956488",
+  "decimals": 4,
+  "expected": "-0.9565"
+ },
+ {
+  "amount": "-5268414.197566",
+  "decimals": 2,
+  "expected": "-5,268,414.20"
+ },
+ {
+  "amount": "-0",
+  "decimals": 2,
+  "expected": "0.00"
+ },
+ {
+  "amount": "-127219213953732.0049",
+  "decimals": 3,
+  "expected": "-127,219,213,953,732.005"
+ },
+ {
+  "amount": "409",
+  "decimals": 4,
+  "expected": "409.0000"
+ },
+ {
+  "amount": "855.05",
+  "decimals": 1,
+  "expected": "855.1"
+ },
+ {
+  "amount": "-704000505066480.995",
+  "decimals": 4,
+  "expected": "-704,000,505,066,480.9950"
+ },
+ {
+  "amount": "-581943925679094.05",
+  "decimals": 0,
+  "expected": "-581,943,925,679,094"
+ },
+ {
+  "amount": "-9964030.005",
+  "decimals": 3,
+  "expected": "-9,964,030.005"
+ },
+ {
+  "amount": "192644.05",
+  "decimals": 3,
+  "expected": "192,644.050"
+ },
+ {
+  "amount": "614972919594249.05",
+  "decimals": 0,
+  "expected": "614,972,919,594,249"
+ },
+ {
+  "amount": "-3141876.995",
+  "decimals": 0,
+  "expected": "-3,141,877"
+ },
+ {
+  "amount": "-500.0049",
+  "decimals": 0,
+  "expected": "-500"
+ },
+ {
+  "amount": "-0",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "-853.05",
+  "decimals": 2,
+  "expected": "-853.05"
+ },
+ {
+  "amount": "-47783791876288.005",
+  "decimals": 4,
+  "expected": "-47,783,791,876,288.0050"
+ },
+ {
+  "amount": "5667035.995",
+  "decimals": 0,
+  "expected": "5,667,036"
+ },
+ {
+  "amount": "113.0049",
+  "decimals": 1,
+  "expected": "113.0"
+ },
+ {
+  "amount": "1492406.329619",
+  "decimals": 2,
+  "expected": "1,492,406.33"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 3,
+  "expected": "0.995"
+ },
+ {
+  "amount": "-212890589635220.005",
+  "decimals": 3,
+  "expected": "-212,890,589,635,220.005"
+ },
+ {
+  "amount": "77.5",
+  "decimals": 1,
+  "expected": "77.5"
+ },
+ {
+  "amount": "153009800495428",
+  "decimals": 1,
+  "expected": "153,009,800,495,428.0"
+ },
+ {
+  "amount": "0.5",
+  "decimals": 4,
+  "expected": "0.5000"
+ },
+ {
+  "amount": "797.324150",
+  "decimals": 0,
+  "expected": "797"
+ },
+ {
+  "amount": "979.995",
+  "decimals": 4,
+  "expected": "979.9950"
+ },
+ {
+  "amount": "-0.05",
+  "decimals": 3,
+  "expected": "-0.050"
+ },
+ {
+  "amount": "-4902003.995",
+  "decimals": 3,
+  "expected": "-4,902,003.995"
+ },
+ {
+  "amount": "-173.24935",
+  "decimals": 1,
+  "expected": "-173.2"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "5693367.0049",
+  "decimals": 1,
+  "expected": "5,693,367.0"
+ },
+ {
+  "amount": "-483.565311",
+  "decimals": 2,
+  "expected": "-483.57"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 4,
+  "expected": "0.0500"
+ },
+ {
+  "amount": "-0",
+  "decimals": 3,
+  "expected": "0.000"
+ },
+ {
+  "amount": "369452928637339.5",
+  "decimals": 1,
+  "expected": "369,452,928,637,339.5"
+ },
+ {
+  "amount": "867.50511",
+  "decimals": 1,
+  "expected": "867.5"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 1,
+  "expected": "1.0"
+ },
+ {
+  "amount": "-241.477",
+  "decimals": 4,
+  "expected": "-241.4770"
+ },
+ {
+  "amount": "0.995",
+  "decimals": 1,
+  "expected": "1.0"
+ },
+ {
+  "amount": "-829.05",
+  "decimals": 4,
+  "expected": "-829.0500"
+ },
+ {
+  "amount": "-3998988.05",
+  "decimals": 2,
+  "expected": "-3,998,988.05"
+ },
+ {
+  "amount": "9472630.0049",
+  "decimals": 4,
+  "expected": "9,472,630.0049"
+ },
+ {
+  "amount": "97669875957233.47594",
+  "decimals": 3,
+  "expected": "97,669,875,957,233.476"
+ },
+ {
+  "amount": "625698096028837",
+  "decimals": 3,
+  "expected": "625,698,096,028,837.000"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "-335.0049",
+  "decimals": 3,
+  "expected": "-335.005"
+ },
+ {
+  "amount": "-116.05",
+  "decimals": 2,
+  "expected": "-116.05"
+ },
+ {
+  "amount": "40202844398582",
+  "decimals": 4,
+  "expected": "40,202,844,398,582.0000"
+ },
+ {
+  "amount": "-502559090990648.5",
+  "decimals": 2,
+  "expected": "-502,559,090,990,648.50"
+ },
+ {
+  "amount": "-178938332633304.5",
+  "decimals": 4,
+  "expected": "-178,938,332,633,304.5000"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 3,
+  "expected": "0.050"
+ },
+ {
+  "amount": "160.05",
+  "decimals": 2,
+  "expected": "160.05"
+ },
+ {
+  "amount": "-381078043723446.005",
+  "decimals": 1,
+  "expected": "-381,078,043,723,446.0"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 4,
+  "expected": "-0.9950"
+ },
+ {
+  "amount": "798.5",
+  "decimals": 3,
+  "expected": "798.500"
+ },
+ {
+  "amount": "-487",
+  "decimals": 2,
+  "expected": "-487.00"
+ },
+ {
+  "amount": "-0.005",
+  "decimals": 3,
+  "expected": "-0.005"
+ },
+ {
+  "amount": "669518610546967.995",
+  "decimals": 3,
+  "expected": "669,518,610,546,967.995"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 3,
+  "expected": "-0.005"
+ },
+ {
+  "amount": "-720.005",
+  "decimals": 4,
+  "expected": "-720.0050"
+ },
+ {
+  "amount": "203345412392586.995",
+  "decimals": 3,
+  "expected": "203,345,412,392,586.995"
+ },
+ {
+  "amount": "-4474317.05",
+  "decimals": 3,
+  "expected": "-4,474,317.050"
+ },
+ {
+  "amount": "487.05",
+  "decimals": 3,
+  "expected": "487.050"
+ },
+ {
+  "amount": "-977.14461",
+  "decimals": 2,
+  "expected": "-977.14"
+ },
+ {
+  "amount": "-403",
+  "decimals": 4,
+  "expected": "-403.0000"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 4,
+  "expected": "-0.0049"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": "8422590.0049",
+  "decimals": 0,
+  "expected": "8,422,590"
+ },
+ {
+  "amount": "851504839251383",
+  "decimals": 3,
+  "expected": "851,504,839,251,383.000"
+ },
+ {
+  "amount": "-2667509.0049",
+  "decimals": 2,
+  "expected": "-2,667,509.00"
+ },
+ {
+  "amount": "-847316774641963.0049",
+  "decimals": 0,
+  "expected": "-847,316,774,641,963"
+ },
+ {
+  "amount": "53.005",
+  "decimals": 3,
+  "expected": "53.005"
+ },
+ {
+  "amount": "-471163101716803.005",
+  "decimals": 3,
+  "expected": "-471,163,101,716,803.005"
+ },
+ {
+  "amount": "668242699114530.5",
+  "decimals": 3,
+  "expected": "668,242,699,114,530.500"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 0,
+  "expected": "-1"
+ },
+ {
+  "amount": "-839240089475699.0049",
+  "decimals": 2,
+  "expected": "-839,240,089,475,699.00"
+ },
+ {
+  "amount": "625.05",
+  "decimals": 0,
+  "expected": "625"
+ },
+ {
+  "amount": "7486850.676106",
+  "decimals": 3,
+  "expected": "7,486,850.676"
+ },
+ {
+  "amount": "9231657.05",
+  "decimals": 2,
+  "expected": "9,231,657.05"
+ },
+ {
+  "amount": "-8312359.5",
+  "decimals": 1,
+  "expected": "-8,312,359.5"
+ },
+ {
+  "amount": "-52679593842366.5",
+  "decimals": 2,
+  "expected": "-52,679,593,842,366.50"
+ },
+ {
+  "amount": "0.005",
+  "decimals": 4,
+  "expected": "0.0050"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 2,
+  "expected": "-0.50"
+ },
+ {
+  "amount": "859598871277881.726877",
+  "decimals": 3,
+  "expected": "859,598,871,277,881.727"
+ },
+ {
+  "amount": "172.995",
+  "decimals": 0,
+  "expected": "173"
+ },
+ {
+  "amount": "-0.995",
+  "decimals": 2,
+  "expected": "-1.00"
+ },
+ {
+  "amount": "-346.0049",
+  "decimals": 2,
+  "expected": "-346.00"
+ },
+ {
+  "amount": "0.05",
+  "decimals": 2,
+  "expected": "0.05"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 1,
+  "expected": "-0.5"
+ },
+ {
+  "amount": "-567",
+  "decimals": 4,
+  "expected": "-567.0000"
+ },
+ {
+  "amount": "-0.0049",
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": "-0.5",
+  "decimals": 1,
+  "expected": "-0.5"
+ },
+ {
+  "amount": "8027544",
+  "decimals": 2,
+  "expected": "8,027,544.00"
+ },
+ {
+  "amount": "-789955585598574.0049",
+  "decimals": 2,
+  "expected": "-789,955,585,598,574.00"
+ },
+ {
+  "amount": "599618265315115",
+  "decimals": 0,
+  "expected": "599,618,265,315,115"
+ },
+ {
+  "amount": "13.5",
+  "decimals": 4,
+  "expected": "13.5000"
+ },
+ {
+  "amount": "-3444145.05",
+  "decimals": 3,
+  "expected": "-3,444,145.050"
+ },
+ {
+  "amount": -836941.5,
+  "decimals": 3,
+  "expected": "-836,941.500"
+ },
+ {
+  "amount": 561511.7,
+  "decimals": 4,
+  "expected": "561,511.7000"
+ },
+ {
+  "amount": 419429.994956,
+  "decimals": 1,
+  "expected": "419,430.0"
+ },
+ {
+  "amount": -927134.25,
+  "decimals": 2,
+  "expected": "-927,134.25"
+ },
+ {
+  "amount": 712609.9,
+  "decimals": 1,
+  "expected": "712,609.9"
+ },
+ {
+  "amount": 874757.0,
+  "decimals": 3,
+  "expected": "874,757.000"
+ },
+ {
+  "amount": -770181.7225,
+  "decimals": 0,
+  "expected": "-770,182"
+ },
+ {
+  "amount": -474465.433077,
+  "decimals": 2,
+  "expected": "-474,465.43"
+ },
+ {
+  "amount": 744025.9,
+  "decimals": 3,
+  "expected": "744,025.900"
+ },
+ {
+  "amount": -203371.140236,
+  "decimals": 0,
+  "expected": "-203,371"
+ },
+ {
+  "amount": -936157.0,
+  "decimals": 1,
+  "expected": "-936,157.0"
+ },
+ {
+  "amount": -834847.83496,
+  "decimals": 0,
+  "expected": "-834,848"
+ },
+ {
+  "amount": 390220.052,
+  "decimals": 3,
+  "expected": "390,220.052"
+ },
+ {
+  "amount": -769898.99356,
+  "decimals": 0,
+  "expected": "-769,899"
+ },
+ {
+  "amount": 295008.81,
+  "decimals": 4,
+  "expected": "295,008.8100"
+ },
+ {
+  "amount": 265781.533311,
+  "decimals": 1,
+  "expected": "265,781.5"
+ },
+ {
+  "amount": 411925.0648,
+  "decimals": 1,
+  "expected": "411,925.1"
+ },
+ {
+  "amount": -338511.3778,
+  "decimals": 0,
+  "expected": "-338,511"
+ },
+ {
+  "amount": -13401.14068,
+  "decimals": 0,
+  "expected": "-13,401"
+ },
+ {
+  "amount": -820967.834,
+  "decimals": 2,
+  "expected": "-820,967.83"
+ },
+ {
+  "amount": -108109.0,
+  "decimals": 1,
+  "expected": "-108,109.0"
+ },
+ {
+  "amount": 918513.282,
+  "decimals": 2,
+  "expected": "918,513.28"
+ },
+ {
+  "amount": 398449.45,
+  "decimals": 4,
+  "expected": "398,449.4500"
+ },
+ {
+  "amount": -821186.33088,
+  "decimals": 4,
+  "expected": "-821,186.3309"
+ },
+ {
+  "amount": -800370.94,
+  "decimals": 3,
+  "expected": "-800,370.940"
+ },
+ {
+  "amount": 317612.929597,
+  "decimals": 1,
+  "expected": "317,612.9"
+ },
+ {
+  "amount": -911832.9,
+  "decimals": 2,
+  "expected": "-911,832.90"
+ },
+ {
+  "amount": 535324.7917,
+  "decimals": 4,
+  "expected": "535,324.7917"
+ },
+ {
+  "amount": -511566.9,
+  "decimals": 3,
+  "expected": "-511,566.900"
+ },
+ {
+  "amount": -804293.537512,
+  "decimals": 1,
+  "expected": "-804,293.5"
+ },
+ {
+  "amount": -592566.0602,
+  "decimals": 1,
+  "expected": "-592,566.1"
+ },
+ {
+  "amount": 74002.0,
+  "decimals": 0,
+  "expected": "74,002"
+ },
+ {
+  "amount": 930685.0,
+  "decimals": 4,
+  "expected": "930,685.0000"
+ },
+ {
+  "amount": -411609.8471,
+  "decimals": 1,
+  "expected": "-411,609.8"
+ },
+ {
+  "amount": 995879.64,
+  "decimals": 1,
+  "expected": "995,879.6"
+ },
+ {
+  "amount": 982170.79,
+  "decimals": 1,
+  "expected": "982,170.8"
+ },
+ {
+  "amount": -758514.2,
+  "decimals": 2,
+  "expected": "-758,514.20"
+ },
+ {
+  "amount": 880432.7618,
+  "decimals": 3,
+  "expected": "880,432.762"
+ },
+ {
+  "amount": -694097.0,
+  "decimals": 4,
+  "expected": "-694,097.0000"
+ },
+ {
+  "amount": 902182.7,
+  "decimals": 2,
+  "expected": "902,182.70"
+ },
+ {
+  "amount": -99122.647326,
+  "decimals": 4,
+  "expected": "-99,122.6473"
+ },
+ {
+  "amount": 514158.5108,
+  "decimals": 3,
+  "expected": "514,158.511"
+ },
+ {
+  "amount": -756746.218,
+  "decimals": 2,
+  "expected": "-756,746.22"
+ },
+ {
+  "amount": -612564.2351,
+  "decimals": 2,
+  "expected": "-612,564.24"
+ },
+ {
+  "amount": -277195.0,
+  "decimals": 0,
+  "expected": "-277,195"
+ },
+ {
+  "amount": 541458.697354,
+  "decimals": 0,
+  "expected": "541,459"
+ },
+ {
+  "amount": -178587.474,
+  "decimals": 1,
+  "expected": "-178,587.5"
+ },
+ {
+  "amount": 103326.27,
+  "decimals": 2,
+  "expected": "103,326.27"
+ },
+ {
+  "amount": -929787.42559,
+  "decimals": 2,
+  "expected": "-929,787.43"
+ },
+ {
+  "amount": 788055.694,
+  "decimals": 1,
+  "expected": "788,055.7"
+ },
+ {
+  "amount": -788374.381,
+  "decimals": 0,
+  "expected": "-788,374"
+ },
+ {
+  "amount": -853526.7,
+  "decimals": 0,
+  "expected": "-853,527"
+ },
+ {
+  "amount": 912451.35339,
+  "decimals": 0,
+  "expected": "912,451"
+ },
+ {
+  "amount": 782431.616,
+  "decimals": 4,
+  "expected": "782,431.6160"
+ },
+ {
+  "amount": -468935.78,
+  "decimals": 2,
+  "expected": "-468,935.78"
+ },
+ {
+  "amount": 105074.96634,
+  "decimals": 2,
+  "expected": "105,074.97"
+ },
+ {
+  "amount": 267402.3817,
+  "decimals": 2,
+  "expected": "267,402.38"
+ },
+ {
+  "amount": -23011.5495,
+  "decimals": 1,
+  "expected": "-23,011.5"
+ },
+ {
+  "amount": -451219.0,
+  "decimals": 4,
+  "expected": "-451,219.0000"
+ },
+ {
+  "amount": 71202.40062,
+  "decimals": 4,
+  "expected": "71,202.4006"
+ },
+ {
+  "amount": 740842.0,
+  "decimals": 1,
+  "expected": "740,842.0"
+ },
+ {
+  "amount": 275395.8403,
+  "decimals": 2,
+  "expected": "275,395.84"
+ },
+ {
+  "amount": 869925.0,
+  "decimals": 0,
+  "expected": "869,925"
+ },
+ {
+  "amount": 183125.66,
+  "decimals": 0,
+  "expected": "183,126"
+ },
+ {
+  "amount": -865211.74,
+  "decimals": 3,
+  "expected": "-865,211.740"
+ },
+ {
+  "amount": 91374.3118,
+  "decimals": 4,
+  "expected": "91,374.3118"
+ },
+ {
+  "amount": 310694.0,
+  "decimals": 2,
+  "expected": "310,694.00"
+ },
+ {
+  "amount": 696810.320478,
+  "decimals": 2,
+  "expected": "696,810.32"
+ },
+ {
+  "amount": 443147.1634,
+  "decimals": 0,
+  "expected": "443,147"
+ },
+ {
+  "amount": 952886.0,
+  "decimals": 2,
+  "expected": "952,886.00"
+ },
+ {
+  "amount": 351456.6,
+  "decimals": 2,
+  "expected": "351,456.60"
+ },
+ {
+  "amount": 770183.0,
+  "decimals": 0,
+  "expected": "770,183"
+ },
+ {
+  "amount": 132661.016344,
+  "decimals": 4,
+  "expected": "132,661.0163"
+ },
+ {
+  "amount": 568422.84,
+  "decimals": 1,
+  "expected": "568,422.8"
+ },
+ {
+  "amount": -882542.7,
+  "decimals": 2,
+  "expected": "-882,542.70"
+ },
+ {
+  "amount": -200521.34,
+  "decimals": 1,
+  "expected": "-200,521.3"
+ },
+ {
+  "amount": -995559.5,
+  "decimals": 2,
+  "expected": "-995,559.50"
+ },
+ {
+  "amount": -934711.654,
+  "decimals": 3,
+  "expected": "-934,711.654"
+ },
+ {
+  "amount": -428409.25,
+  "decimals": 1,
+  "expected": "-428,409.3"
+ },
+ {
+  "amount": -401674.411,
+  "decimals": 3,
+  "expected": "-401,674.411"
+ },
+ {
+  "amount": -953463.2,
+  "decimals": 1,
+  "expected": "-953,463.2"
+ },
+ {
+  "amount": -233489.017,
+  "decimals": 1,
+  "expected": "-233,489.0"
+ },
+ {
+  "amount": 926523.948907,
+  "decimals": 0,
+  "expected": "926,524"
+ },
+ {
+  "amount": -880454.0,
+  "decimals": 0,
+  "expected": "-880,454"
+ },
+ {
+  "amount": 106480.164,
+  "decimals": 2,
+  "expected": "106,480.16"
+ },
+ {
+  "amount": 919102.0,
+  "decimals": 3,
+  "expected": "919,102.000"
+ },
+ {
+  "amount": 885916.844188,
+  "decimals": 0,
+  "expected": "885,917"
+ },
+ {
+  "amount": 434482.5891,
+  "decimals": 0,
+  "expected": "434,483"
+ },
+ {
+  "amount": -310936.9,
+  "decimals": 3,
+  "expected": "-310,936.900"
+ },
+ {
+  "amount": 209733.0,
+  "decimals": 0,
+  "expected": "209,733"
+ },
+ {
+  "amount": -807397.2,
+  "decimals": 3,
+  "expected": "-807,397.200"
+ },
+ {
+  "amount": -752282.698,
+  "decimals": 1,
+  "expected": "-752,282.7"
+ },
+ {
+  "amount": -736815.9249,
+  "decimals": 2,
+  "expected": "-736,815.92"
+ },
+ {
+  "amount": 657506.787512,
+  "decimals": 4,
+  "expected": "657,506.7875"
+ },
+ {
+  "amount": -433096.37064,
+  "decimals": 0,
+  "expected": "-433,096"
+ },
+ {
+  "amount": -444510.8,
+  "decimals": 4,
+  "expected": "-444,510.8000"
+ },
+ {
+  "amount": 428133.62547,
+  "decimals": 0,
+  "expected": "428,134"
+ },
+ {
+  "amount": 571457.0,
+  "decimals": 1,
+  "expected": "571,457.0"
+ },
+ {
+  "amount": 149180.0,
+  "decimals": 0,
+  "expected": "149,180"
+ },
+ {
+  "amount": 380336.29424,
+  "decimals": 1,
+  "expected": "380,336.3"
+ },
+ {
+  "amount": -145426.32896,
+  "decimals": 2,
+  "expected": "-145,426.33"
+ },
+ {
+  "amount": -924983.045,
+  "decimals": 0,
+  "expected": "-924,983"
+ },
+ {
+  "amount": 44994.5394,
+  "decimals": 2,
+  "expected": "44,994.54"
+ },
+ {
+  "amount": 265137.214,
+  "decimals": 0,
+  "expected": "265,137"
+ },
+ {
+  "amount": 820618.948049,
+  "decimals": 3,
+  "expected": "820,618.948"
+ },
+ {
+  "amount": 537889.0,
+  "decimals": 1,
+  "expected": "537,889.0"
+ },
+ {
+  "amount": -647418.5,
+  "decimals": 4,
+  "expected": "-647,418.5000"
+ },
+ {
+  "amount": 448231.413096,
+  "decimals": 3,
+  "expected": "448,231.413"
+ },
+ {
+  "amount": 260364.38878,
+  "decimals": 3,
+  "expected": "260,364.389"
+ },
+ {
+  "amount": 330956.08163,
+  "decimals": 3,
+  "expected": "330,956.082"
+ },
+ {
+  "amount": 147332.77,
+  "decimals": 0,
+  "expected": "147,333"
+ },
+ {
+  "amount": -81712.82,
+  "decimals": 3,
+  "expected": "-81,712.820"
+ },
+ {
+  "amount": -410519.5,
+  "decimals": 0,
+  "expected": "-410,520"
+ },
+ {
+  "amount": 446121.261,
+  "decimals": 3,
+  "expected": "446,121.261"
+ },
+ {
+  "amount": 937197.3,
+  "decimals": 2,
+  "expected": "937,197.30"
+ },
+ {
+  "amount": 640365.5,
+  "decimals": 2,
+  "expected": "640,365.50"
+ },
+ {
+  "amount": 969514.0,
+  "decimals": 4,
+  "expected": "969,514.0000"
+ },
+ {
+  "amount": -883247.702834,
+  "decimals": 4,
+  "expected": "-883,247.7028"
+ },
+ {
+  "amount": -504598.4,
+  "decimals": 2,
+  "expected": "-504,598.40"
+ },
+ {
+  "amount": -262196.8199,
+  "decimals": 1,
+  "expected": "-262,196.8"
+ },
+ {
+  "amount": -340436.2477,
+  "decimals": 3,
+  "expected": "-340,436.248"
+ },
+ {
+  "amount": 986101.0,
+  "decimals": 3,
+  "expected": "986,101.000"
+ },
+ {
+  "amount": -63652.0,
+  "decimals": 4,
+  "expected": "-63,652.0000"
+ },
+ {
+  "amount": -458221.803978,
+  "decimals": 0,
+  "expected": "-458,222"
+ },
+ {
+  "amount": -279873.94,
+  "decimals": 1,
+  "expected": "-279,873.9"
+ },
+ {
+  "amount": 25567.03,
+  "decimals": 4,
+  "expected": "25,567.0300"
+ },
+ {
+  "amount": -191828.02332,
+  "decimals": 0,
+  "expected": "-191,828"
+ },
+ {
+  "amount": -929620.57608,
+  "decimals": 2,
+  "expected": "-929,620.58"
+ },
+ {
+  "amount": 954977.0,
+  "decimals": 3,
+  "expected": "954,977.000"
+ },
+ {
+  "amount": -329967.7,
+  "decimals": 1,
+  "expected": "-329,967.7"
+ },
+ {
+  "amount": 759508.1312,
+  "decimals": 0,
+  "expected": "759,508"
+ },
+ {
+  "amount": 56600.61,
+  "decimals": 3,
+  "expected": "56,600.610"
+ },
+ {
+  "amount": 257687.4307,
+  "decimals": 0,
+  "expected": "257,687"
+ },
+ {
+  "amount": -526762.652,
+  "decimals": 1,
+  "expected": "-526,762.7"
+ },
+ {
+  "amount": -425439.91,
+  "decimals": 2,
+  "expected": "-425,439.91"
+ },
+ {
+  "amount": -138352.4,
+  "decimals": 3,
+  "expected": "-138,352.400"
+ },
+ {
+  "amount": 2274.63,
+  "decimals": 3,
+  "expected": "2,274.630"
+ },
+ {
+  "amount": -744188.1,
+  "decimals": 0,
+  "expected": "-744,188"
+ },
+ {
+  "amount": -252753.167,
+  "decimals": 0,
+  "expected": "-252,753"
+ },
+ {
+  "amount": -185921.021,
+  "decimals": 2,
+  "expected": "-185,921.02"
+ },
+ {
+  "amount": -986839.57253,
+  "decimals": 1,
+  "expected": "-986,839.6"
+ },
+ {
+  "amount": -184203.0,
+  "decimals": 3,
+  "expected": "-184,203.000"
+ },
+ {
+  "amount": -890731.4,
+  "decimals": 3,
+  "expected": "-890,731.400"
+ },
+ {
+  "amount": 148619.468,
+  "decimals": 3,
+  "expected": "148,619.468"
+ },
+ {
+  "amount": -286439.6692,
+  "decimals": 3,
+  "expected": "-286,439.669"
+ },
+ {
+  "amount": -377347.2,
+  "decimals": 1,
+  "expected": "-377,347.2"
+ },
+ {
+  "amount": -50647.93,
+  "decimals": 4,
+  "expected": "-50,647.9300"
+ },
+ {
+  "amount": -338712.6056,
+  "decimals": 1,
+  "expected": "-338,712.6"
+ },
+ {
+  "amount": -429136.5,
+  "decimals": 3,
+  "expected": "-429,136.500"
+ },
+ {
+  "amount": -327278.334017,
+  "decimals": 2,
+  "expected": "-327,278.33"
+ },
+ {
+  "amount": -218396.156401,
+  "decimals": 1,
+  "expected": "-218,396.2"
+ },
+ {
+  "amount": 545004.9,
+  "decimals": 4,
+  "expected": "545,004.9000"
+ },
+ {
+  "amount": -168450.759841,
+  "decimals": 0,
+  "expected": "-168,451"
+ },
+ {
+  "amount": 850151.1,
+  "decimals": 1,
+  "expected": "850,151.1"
+ },
+ {
+  "amount": -16780.4,
+  "decimals": 4,
+  "expected": "-16,780.4000"
+ },
+ {
+  "amount": -232005.01714,
+  "decimals": 0,
+  "expected": "-232,005"
+ },
+ {
+  "amount": -528714.983,
+  "decimals": 4,
+  "expected": "-528,714.9830"
+ },
+ {
+  "amount": -373522.466,
+  "decimals": 0,
+  "expected": "-373,522"
+ },
+ {
+  "amount": 796338.28,
+  "decimals": 1,
+  "expected": "796,338.3"
+ },
+ {
+  "amount": -484776.0,
+  "decimals": 4,
+  "expected": "-484,776.0000"
+ },
+ {
+  "amount": 27021.978,
+  "decimals": 4,
+  "expected": "27,021.9780"
+ },
+ {
+  "amount": -256353.14975,
+  "decimals": 1,
+  "expected": "-256,353.1"
+ },
+ {
+  "amount": 608844.574849,
+  "decimals": 1,
+  "expected": "608,844.6"
+ },
+ {
+  "amount": 543756.19,
+  "decimals": 1,
+  "expected": "543,756.2"
+ },
+ {
+  "amount": 209640.2844,
+  "decimals": 4,
+  "expected": "209,640.2844"
+ },
+ {
+  "amount": 955894.1,
+  "decimals": 1,
+  "expected": "955,894.1"
+ },
+ {
+  "amount": -718881.475,
+  "decimals": 4,
+  "expected": "-718,881.4750"
+ },
+ {
+  "amount": 501378.0,
+  "decimals": 0,
+  "expected": "501,378"
+ },
+ {
+  "amount": 229578.0,
+  "decimals": 0,
+  "expected": "229,578"
+ },
+ {
+  "amount": -112521.0,
+  "decimals": 1,
+  "expected": "-112,521.0"
+ },
+ {
+  "amount": -90253.360782,
+  "decimals": 2,
+  "expected": "-90,253.36"
+ },
+ {
+  "amount": 838658.8,
+  "decimals": 0,
+  "expected": "838,659"
+ },
+ {
+  "amount": 817160.3,
+  "decimals": 0,
+  "expected": "817,160"
+ },
+ {
+  "amount": -459685.76,
+  "decimals": 3,
+  "expected": "-459,685.760"
+ },
+ {
+  "amount": -804648.19,
+  "decimals": 1,
+  "expected": "-804,648.2"
+ },
+ {
+  "amount": 394173.29137,
+  "decimals": 4,
+  "expected": "394,173.2914"
+ },
+ {
+  "amount": 464137.4585,
+  "decimals": 4,
+  "expected": "464,137.4585"
+ },
+ {
+  "amount": -364959.0059,
+  "decimals": 3,
+  "expected": "-364,959.006"
+ },
+ {
+  "amount": -322273.28,
+  "decimals": 3,
+  "expected": "-322,273.280"
+ },
+ {
+  "amount": -696309.0,
+  "decimals": 2,
+  "expected": "-696,309.00"
+ },
+ {
+  "amount": -351007.33,
+  "decimals": 4,
+  "expected": "-351,007.3300"
+ },
+ {
+  "amount": 182069.455435,
+  "decimals": 4,
+  "expected": "182,069.4554"
+ },
+ {
+  "amount": -164830.65088,
+  "decimals": 1,
+  "expected": "-164,830.7"
+ },
+ {
+  "amount": -734793.12331,
+  "decimals": 4,
+  "expected": "-734,793.1233"
+ },
+ {
+  "amount": -223531.573,
+  "decimals": 1,
+  "expected": "-223,531.6"
+ },
+ {
+  "amount": -337470.2256,
+  "decimals": 3,
+  "expected": "-337,470.226"
+ },
+ {
+  "amount": 448938.81,
+  "decimals": 4,
+  "expected": "448,938.8100"
+ },
+ {
+  "amount": 435040.359421,
+  "decimals": 0,
+  "expected": "435,040"
+ },
+ {
+  "amount": 859627.08974,
+  "decimals": 0,
+  "expected": "859,627"
+ },
+ {
+  "amount": -590354.9,
+  "decimals": 2,
+  "expected": "-590,354.90"
+ },
+ {
+  "amount": 125137.2,
+  "decimals": 3,
+  "expected": "125,137.200"
+ },
+ {
+  "amount": 594281.115,
+  "decimals": 1,
+  "expected": "594,281.1"
+ },
+ {
+  "amount": -198567.85619,
+  "decimals": 3,
+  "expected": "-198,567.856"
+ },
+ {
+  "amount": 414539.4996,
+  "decimals": 0,
+  "expected": "414,539"
+ },
+ {
+  "amount": -898617.31,
+  "decimals": 0,
+  "expected": "-898,617"
+ },
+ {
+  "amount": -70611.1157,
+  "decimals": 2,
+  "expected": "-70,611.12"
+ },
+ {
+  "amount": 132275.9,
+  "decimals": 4,
+  "expected": "132,275.9000"
+ },
+ {
+  "amount": -281946.672,
+  "decimals": 4,
+  "expected": "-281,946.6720"
+ },
+ {
+  "amount": -756621.5742,
+  "decimals": 4,
+  "expected": "-756,621.5742"
+ },
+ {
+  "amount": 459137.6,
+  "decimals": 0,
+  "expected": "459,138"
+ },
+ {
+  "amount": 0.1,
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": 0.1,
+  "decimals": 1,
+  "expected": "0.1"
+ },
+ {
+  "amount": 0.1,
+  "decimals": 2,
+  "expected": "0.10"
+ },
+ {
+  "amount": 0.5,
+  "decimals": 0,
+  "expected": "1"
+ },
+ {
+  "amount": 0.5,
+  "decimals": 1,
+  "expected": "0.5"
+ },
+ {
+  "amount": 0.5,
+  "decimals": 2,
+  "expected": "0.50"
+ },
+ {
+  "amount": 1.005,
+  "decimals": 0,
+  "expected": "1"
+ },
+ {
+  "amount": 1.005,
+  "decimals": 1,
+  "expected": "1.0"
+ },
+ {
+  "amount": 1.005,
+  "decimals": 2,
+  "expected": "1.01"
+ },
+ {
+  "amount": 2.675,
+  "decimals": 0,
+  "expected": "3"
+ },
+ {
+  "amount": 2.675,
+  "decimals": 1,
+  "expected": "2.7"
+ },
+ {
+  "amount": 2.675,
+  "decimals": 2,
+  "expected": "2.68"
+ },
+ {
+  "amount": 1.45,
+  "decimals": 0,
+  "expected": "1"
+ },
+ {
+  "amount": 1.45,
+  "decimals": 1,
+  "expected": "1.5"
+ },
+ {
+  "amount": 1.45,
+  "decimals": 2,
+  "expected": "1.45"
+ },
+ {
+  "amount": 8.345,
+  "decimals": 0,
+  "expected": "8"
+ },
+ {
+  "amount": 8.345,
+  "decimals": 1,
+  "expected": "8.3"
+ },
+ {
+  "amount": 8.345,
+  "decimals": 2,
+  "expected": "8.35"
+ },
+ {
+  "amount": 1e-07,
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": 1e-07,
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": 1e-07,
+  "decimals": 2,
+  "expected": "0.00"
+ },
+ {
+  "amount": 123456789.125,
+  "decimals": 0,
+  "expected": "123,456,789"
+ },
+ {
+  "amount": 123456789.125,
+  "decimals": 1,
+  "expected": "123,456,789.1"
+ },
+ {
+  "amount": 123456789.125,
+  "decimals": 2,
+  "expected": "123,456,789.13"
+ },
+ {
+  "amount": 0.0,
+  "decimals": 0,
+  "expected": "0"
+ },
+ {
+  "amount": 0.0,
+  "decimals": 1,
+  "expected": "0.0"
+ },
+ {
+  "amount": 0.0,
+  "decimals": 2,
+  "expected": "0.00"
+ }
+]
