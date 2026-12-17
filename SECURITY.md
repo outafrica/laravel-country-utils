@@ -45,6 +45,14 @@ Each release is signed with [Sigstore](https://www.sigstore.dev/) by the release
   gh attestation verify laravel-country-utils-0.2.0.tar.gz --repo outafrica/laravel-country-utils
   ```
 
+- **Tags:** from the first release after 0.2.0, the `v<version>` and `go/v<version>` tags are signed by the release workflow with [gitsign](https://github.com/sigstore/gitsign), so they show who made them and that they haven't moved. GitHub doesn't list them as verified, since it doesn't know Sigstore's certificates. Check one with gitsign itself, in a clone of the repository:
+
+  ```bash
+  git fetch --tags
+  gitsign verify-tag --certificate-identity https://github.com/outafrica/laravel-country-utils/.github/workflows/release.yml@refs/heads/main \
+    --certificate-oidc-issuer https://token.actions.githubusercontent.com v<version>
+  ```
+
 - **Go** also checks every module it downloads against the public [checksum database](https://sum.golang.org/) itself, so a changed tag is refused.
 
 A valid signature comes from the workflow `.github/workflows/release.yml` on `main` in this repository.
