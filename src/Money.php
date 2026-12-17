@@ -13,7 +13,7 @@ class Money
     public function __construct(
         private readonly Countries $countries,
         private readonly ?string $defaultCountry = null,
-        private readonly int $decimals = 2,
+        private readonly ?int $decimals = null,
         private readonly string $codePosition = 'before',
     ) {}
 
@@ -23,12 +23,15 @@ class Money
      * @param  int|float|string  $amount  a number, or a numeric string such as "1250.5"
      * @param  string|null  $currency  an ISO 4217 code; if null, the currency of $country
      * @param  string|null  $country  an alpha-2 or alpha-3 code; the default country if both are null
+     * @param  int|null  $decimals  0 to 20; if null, the configured number, or else the currency's
+     *                              ISO 4217 minor units, such as 0 for JPY, and 2 for a currency
+     *                              no country in the list uses
      * @param  string|null  $position  "before" or "after"; the configured position if null
      */
     public function format(int|float|string $amount, ?string $currency = null, ?string $country = null, ?int $decimals = null, ?string $position = null): string
     {
         $code = $this->currency($currency, $country);
-        $decimals ??= $this->decimals;
+        $decimals ??= $this->decimals ?? $this->countries->decimalsOf($code) ?? 2;
         $position ??= $this->codePosition;
         if ($decimals < 0 || $decimals > 20) {
             throw new InvalidArgumentException('Decimals must be from 0 to 20.');

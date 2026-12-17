@@ -6,10 +6,8 @@ What Laravel Country Utils plans for the year to December 2027, and what it won'
 
 **Correct data**
 
-- Add the 30 territories the list lacks, such as Guernsey, Jersey, Réunion and Kosovo. Phone numbers from them already work, but `Countries` can't find them.
-- Check the list against ISO 3166 and ISO 4217 every month.
-- Give each currency its own number of decimals, as ISO 4217 does, so that yen have none and dinars three.
-- Replace the GIF flags with SVG ones from a source whose licence is clear.
+- Fix the list within a month whenever the monthly ISO check finds that ISO 3166-1 or ISO 4217 has changed.
+- Follow new releases of flag-icons when a flag changes.
 
 **The same answers everywhere**
 
@@ -22,7 +20,7 @@ What Laravel Country Utils plans for the year to December 2027, and what it won'
 
 **Trust in the releases**
 
-- Earn the OpenSSF Best Practices passing badge, then silver.
+- Earn the OpenSSF Best Practices silver badge, now that the passing one is earned.
 
 **People**
 

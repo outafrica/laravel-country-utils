@@ -15,14 +15,15 @@ import (
 
 // Country is one country of the shared list.
 type Country struct {
-	ISO2         string `json:"iso2"`          // ISO 3166-1 alpha-2, such as "KE"
-	ISO3         string `json:"iso3"`          // ISO 3166-1 alpha-3, such as "KEN"
-	Name         string `json:"name"`          //
-	PhoneCode    string `json:"phone_code"`    // with the area code where the calling code is shared, such as "+1-268"
-	CallingCode  string `json:"calling_code"`  // the international calling code alone, such as "+1"
-	CurrencyCode string `json:"currency_code"` // ISO 4217, such as "KES"
-	CurrencyName string `json:"currency_name"` //
-	Flag         string `json:"flag"`          // the flag's file name in the package's public/flags, such as "ke.gif"
+	ISO2             string `json:"iso2"`              // ISO 3166-1 alpha-2, such as "KE"
+	ISO3             string `json:"iso3"`              // ISO 3166-1 alpha-3, such as "KEN"
+	Name             string `json:"name"`              //
+	PhoneCode        string `json:"phone_code"`        // with the area code where the calling code is shared, such as "+1-268"
+	CallingCode      string `json:"calling_code"`      // the international calling code alone, such as "+1"
+	CurrencyCode     string `json:"currency_code"`     // ISO 4217, such as "KES"
+	CurrencyName     string `json:"currency_name"`     //
+	CurrencyDecimals int    `json:"currency_decimals"` // ISO 4217 minor units: 2 for KES, 0 for JPY, 3 for KWD
+	Flag             string `json:"flag"`              // the flag's file name in the package's public/flags, such as "ke.svg"
 }
 
 // DefaultCountry is the variable that names the country used when none is given, as in Laravel

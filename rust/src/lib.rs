@@ -30,7 +30,9 @@ pub struct Country {
     /// ISO 4217, such as `KES`.
     pub currency_code: String,
     pub currency_name: String,
-    /// The flag's file name in the package's `public/flags`, such as `ke.gif`.
+    /// The currency's ISO 4217 minor units: 2 for `KES`, 0 for `JPY`, 3 for `KWD`.
+    pub currency_decimals: u32,
+    /// The flag's file name in the package's `public/flags`, such as `ke.svg`.
     pub flag: String,
 }
 
@@ -112,14 +114,15 @@ mod tests {
 
     #[test]
     fn every_country_has_two_unique_codes_and_a_currency() {
-        assert_eq!(all().len(), 215);
+        assert_eq!(all().len(), 245);
         let mut iso3: Vec<_> = all().iter().map(|country| country.iso3.as_str()).collect();
         iso3.sort();
         iso3.dedup();
-        assert_eq!(iso3.len(), 215);
+        assert_eq!(iso3.len(), 245);
         for country in all() {
             assert_eq!(country.iso2.len(), 2);
             assert_eq!(country.currency_code.len(), 3);
+            assert!([0, 2, 3].contains(&country.currency_decimals));
             assert!(country.phone_code.starts_with(&country.calling_code));
             assert!(country.flag.starts_with(&country.iso2.to_ascii_lowercase()));
         }
@@ -135,5 +138,14 @@ mod tests {
         for code in ["", "K", "XX", "XXX", "KENY", "../KE"] {
             assert_eq!(find(code), None, "{code}");
         }
+    }
+
+    #[test]
+    fn the_territories_that_phone_numbers_come_from_are_countries_too() {
+        for code in ["AC", "AX", "GG", "JE", "RE", "TA", "XK", "YT"] {
+            assert!(find(code).is_some(), "{code}");
+        }
+        assert_eq!(find("XK").unwrap().iso3, "XKX");
+        assert_eq!(find("HR").unwrap().currency_code, "EUR");
     }
 }

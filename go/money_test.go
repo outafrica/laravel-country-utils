@@ -11,9 +11,11 @@ func TestFormatMoneyWritesTheCurrencyOfACodeOrACountry(t *testing.T) {
 		got  func() (string, error)
 		want string
 	}{
-		{func() (string, error) { return FormatMoney(1000, Money{Currency: "usd", Decimals: 2}) }, "USD 1,000.00"},
-		{func() (string, error) { return FormatMoney(2000, Money{Country: "DEU", Decimals: 2}) }, "EUR 2,000.00"},
-		{func() (string, error) { return FormatMoney(2000.5, Money{Country: "GB", Decimals: 2, After: true}) }, "2,000.50 GBP"},
+		{func() (string, error) { return FormatMoney(1000, Money{Currency: "usd", Decimals: Places(2)}) }, "USD 1,000.00"},
+		{func() (string, error) { return FormatMoney(2000, Money{Country: "DEU", Decimals: Places(2)}) }, "EUR 2,000.00"},
+		{func() (string, error) {
+			return FormatMoney(2000.5, Money{Country: "GB", Decimals: Places(2), After: true})
+		}, "2,000.50 GBP"},
 		{func() (string, error) { return FormatMoney(1234.5, Money{Currency: "JPY"}) }, "JPY 1,235"},
 	}
 	for _, c := range cases {
@@ -21,11 +23,34 @@ func TestFormatMoneyWritesTheCurrencyOfACodeOrACountry(t *testing.T) {
 			t.Errorf("%q %v, want %q", got, err, c.want)
 		}
 	}
-	if _, err := FormatMoney(10, Money{Country: "XX", Decimals: 2}); !errors.Is(err, ErrUnknownCountry) {
+	if _, err := FormatMoney(10, Money{Country: "XX", Decimals: Places(2)}); !errors.Is(err, ErrUnknownCountry) {
 		t.Errorf("%v", err)
 	}
-	if _, err := FormatMoney(10, Money{Currency: "$", Decimals: 2}); !errors.Is(err, ErrUnknownCurrency) {
+	if _, err := FormatMoney(10, Money{Currency: "$", Decimals: Places(2)}); !errors.Is(err, ErrUnknownCurrency) {
 		t.Errorf("%v", err)
+	}
+}
+
+func TestEachCurrencyHasItsOwnDecimalsUnlessToldOtherwise(t *testing.T) {
+	cases := []struct {
+		money Money
+		want  string
+	}{
+		{Money{Currency: "JPY"}, "JPY 1,235"},
+		{Money{Country: "KW"}, "KWD 1,234.500"},
+		{Money{Currency: "CLF"}, "CLF 1,234.50"},
+		{Money{Currency: "JPY", Decimals: Places(2)}, "JPY 1,234.50"},
+	}
+	for _, c := range cases {
+		if got, err := FormatMoney(1234.5, c.money); err != nil || got != c.want {
+			t.Errorf("%+v: %q %v, want %q", c.money, got, err, c.want)
+		}
+	}
+	if decimals, ok := DecimalsOf(" jpy "); !ok || decimals != 0 {
+		t.Error("jpy")
+	}
+	if _, ok := DecimalsOf("CLF"); ok {
+		t.Error("CLF")
 	}
 }
 

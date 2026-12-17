@@ -19,7 +19,7 @@ class SeedCommand extends Command
         $now = now();
         $rows = array_map(fn ($country) => $country->toArray() + ['created_at' => $now, 'updated_at' => $now], array_values($countries->all()));
 
-        $model::query()->upsert($rows, ['iso2'], ['iso3', 'name', 'phone_code', 'calling_code', 'currency_code', 'currency_name', 'flag', 'updated_at']);
+        $model::query()->upsert($rows, ['iso2'], ['iso3', 'name', 'phone_code', 'calling_code', 'currency_code', 'currency_name', 'currency_decimals', 'flag', 'updated_at']);
         $this->components->info(count($rows).' countries are in the '.(new $model)->getTable().' table.');
 
         return self::SUCCESS;

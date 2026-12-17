@@ -29,6 +29,28 @@ class MoneyTest extends TestCase
     }
 
     #[Test]
+    public function each_currency_has_its_own_decimals_unless_told_otherwise(): void
+    {
+        $money = $this->money();
+
+        $this->assertSame('JPY 1,235', $money->format(1234.5, 'JPY'));
+        $this->assertSame('KWD 1,234.500', $money->format(1234.5, null, 'KW'));
+        $this->assertSame('CLF 1.50', $money->format(1.5, 'CLF'), 'A currency no country uses gets 2');
+        $this->assertSame('JPY 1,234.50', $money->format(1234.5, 'JPY', null, 2));
+        $this->assertSame('KWD 1,235', (new Money(new Countries, null, 0))->format(1234.5, 'KWD'));
+    }
+
+    #[Test]
+    public function the_configured_decimals_apply_to_every_currency(): void
+    {
+        config(['country-utils.money.decimals' => 1]);
+        $this->app->forgetInstance(Money::class);
+        MoneyFacade::clearResolvedInstances();
+
+        $this->assertSame('JPY 1,234.5', MoneyFacade::format(1234.5, 'JPY'));
+    }
+
+    #[Test]
     public function an_unknown_country_is_refused_instead_of_writing_no_code(): void
     {
         $this->expectException(InvalidArgumentException::class);

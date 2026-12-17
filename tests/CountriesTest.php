@@ -15,12 +15,13 @@ class CountriesTest extends TestCase
         $countries = (new Countries)->all();
         $iso3 = [];
 
-        $this->assertCount(215, $countries);
+        $this->assertCount(245, $countries);
         foreach ($countries as $iso2 => $country) {
             $this->assertSame($iso2, $country->iso2);
             $this->assertMatchesRegularExpression('/^[A-Z]{2}$/', $country->iso2);
             $this->assertMatchesRegularExpression('/^[A-Z]{3}$/', $country->iso3);
             $this->assertMatchesRegularExpression('/^[A-Z]{3}$/', $country->currencyCode);
+            $this->assertContains($country->currencyDecimals, [0, 2, 3]);
             $this->assertMatchesRegularExpression('/^\+\d{1,3}$/', $country->callingCode);
             $this->assertStringStartsWith($country->callingCode, $country->phoneCode);
             $this->assertFileExists(__DIR__.'/../public/flags/'.$country->flag);
@@ -28,7 +29,43 @@ class CountriesTest extends TestCase
             $iso3[] = $country->iso3;
         }
         $this->assertSame(count($iso3), count(array_unique($iso3)));
-        $this->assertCount(215, glob(__DIR__.'/../public/flags/*') ?: [], 'Every flag belongs to a country');
+        $this->assertCount(245, glob(__DIR__.'/../public/flags/*.svg') ?: [], 'Every flag belongs to a country');
+    }
+
+    #[Test]
+    public function every_flag_is_an_svg_of_the_same_size_with_nothing_that_runs(): void
+    {
+        foreach (glob(__DIR__.'/../public/flags/*.svg') ?: [] as $file) {
+            $svg = (string) file_get_contents($file);
+            $this->assertMatchesRegularExpression('/^<svg [^>]*viewBox="0 0 640 480"/', $svg, basename($file));
+            $this->assertDoesNotMatchRegularExpression('/<script|<foreignObject|\son[a-z]+=|(?:xlink:)?href="(?!#)/i', $svg, basename($file));
+        }
+        $this->assertFileExists(__DIR__.'/../public/flags/LICENSE');
+    }
+
+    #[Test]
+    public function the_territories_that_phone_numbers_come_from_are_countries_too(): void
+    {
+        $countries = new Countries;
+
+        foreach (['AC', 'AX', 'GG', 'JE', 'RE', 'TA', 'XK', 'YT'] as $code) {
+            $this->assertNotNull($countries->find($code), $code);
+        }
+        $this->assertSame('XKX', $countries->get('XK')->iso3);
+        $this->assertSame('+1-284', $countries->get('VG')->phoneCode);
+    }
+
+    #[Test]
+    public function each_currency_has_its_iso_4217_decimals(): void
+    {
+        $countries = new Countries;
+
+        $this->assertSame(0, $countries->get('JP')->currencyDecimals);
+        $this->assertSame(3, $countries->get('KW')->currencyDecimals);
+        $this->assertSame(2, $countries->get('KE')->currencyDecimals);
+        $this->assertSame(0, $countries->decimalsOf(' jpy '));
+        $this->assertNull($countries->decimalsOf('CLF'));
+        $this->assertSame('EUR', $countries->get('HR')->currencyCode);
     }
 
     #[Test]
@@ -41,11 +78,11 @@ class CountriesTest extends TestCase
         $this->assertSame('Kenya', $kenya->name);
         $this->assertSame('+254', $kenya->callingCode);
         $this->assertSame('KES', $kenya->currencyCode);
-        $this->assertSame('ke.gif', $kenya->flag);
+        $this->assertSame('ke.svg', $kenya->flag);
         $this->assertSame($kenya, $countries->find('ken'));
         $this->assertSame($kenya, $countries->find(' ke '));
         $this->assertSame('Germany', $countries->get('DEU')->name);
-        $this->assertSame('de.gif', $countries->get('DE')->flag);
+        $this->assertSame('de.svg', $countries->get('DE')->flag);
     }
 
     #[Test]
@@ -75,6 +112,6 @@ class CountriesTest extends TestCase
         config(['country-utils.flags_path' => '/flags/']);
 
         $this->assertSame('Kenya', CountriesFacade::get('KE')->name);
-        $this->assertSame(url('flags/ke.gif'), CountriesFacade::get('KE')->flagUrl());
+        $this->assertSame(url('flags/ke.svg'), CountriesFacade::get('KE')->flagUrl());
     }
 }

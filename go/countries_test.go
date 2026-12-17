@@ -17,12 +17,13 @@ func TestTheEmbeddedListIsTheSharedOne(t *testing.T) {
 }
 
 func TestEveryCountryHasTwoUniqueCodesAndACurrency(t *testing.T) {
-	if len(All()) != 215 {
+	if len(All()) != 245 {
 		t.Fatalf("%d countries", len(All()))
 	}
 	seen := map[string]bool{}
 	for _, country := range All() {
-		if len(country.ISO2) != 2 || len(country.ISO3) != 3 || len(country.CurrencyCode) != 3 || seen[country.ISO3] {
+		if len(country.ISO2) != 2 || len(country.ISO3) != 3 || len(country.CurrencyCode) != 3 || seen[country.ISO3] ||
+			(country.CurrencyDecimals != 0 && country.CurrencyDecimals != 2 && country.CurrencyDecimals != 3) {
 			t.Errorf("%+v", country)
 		}
 		if !strings.HasPrefix(country.PhoneCode, country.CallingCode) || !strings.HasPrefix(country.Flag, strings.ToLower(country.ISO2)+".") {
@@ -47,5 +48,19 @@ func TestFindByEitherCodeInAnyCase(t *testing.T) {
 		if _, ok := Find(code); ok {
 			t.Errorf("%q was found", code)
 		}
+	}
+}
+
+func TestTheTerritoriesThatPhoneNumbersComeFromAreCountriesToo(t *testing.T) {
+	for _, code := range []string{"AC", "AX", "GG", "JE", "RE", "TA", "XK", "YT"} {
+		if _, ok := Find(code); !ok {
+			t.Error(code)
+		}
+	}
+	if kosovo, _ := Find("XK"); kosovo.ISO3 != "XKX" {
+		t.Error("XKX")
+	}
+	if croatia, _ := Find("HR"); croatia.CurrencyCode != "EUR" {
+		t.Error("HR")
 	}
 }

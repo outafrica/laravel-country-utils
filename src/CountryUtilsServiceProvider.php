@@ -23,7 +23,7 @@ class CountryUtilsServiceProvider extends ServiceProvider
         $this->app->singleton(Money::class, fn (Application $app) => new Money(
             $app->make(Countries::class),
             self::text(config('country-utils.default_country')),
-            (int) config('country-utils.money.decimals', 2),
+            is_numeric($decimals = config('country-utils.money.decimals')) ? (int) $decimals : null,
             (string) config('country-utils.money.code_position', 'before'),
         ));
     }

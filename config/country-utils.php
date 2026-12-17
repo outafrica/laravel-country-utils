@@ -19,7 +19,9 @@ return [
     ],
 
     'money' => [
-        'decimals' => 2,
+        // How many decimals Money::format() writes. Null means each currency's own, from ISO 4217:
+        // 2 for KES and USD, 0 for JPY, 3 for KWD.
+        'decimals' => null,
 
         // Where Money::format() puts the currency code: "before" or "after" the amount.
         'code_position' => 'before',

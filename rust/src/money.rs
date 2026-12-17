@@ -1,6 +1,6 @@
 //! Money amounts written with their ISO 4217 code, such as `KES 1,250.50`, as Laravel PHP and Go write them.
 
-use crate::{Error, country_or_default, find};
+use crate::{Error, all, country_or_default, find};
 
 /// Where [`format`] puts the currency code.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
@@ -47,12 +47,14 @@ macro_rules! numbers {
 numbers!(f32, f64, i8, i16, i32, i64, i128, isize, u8, u16, u32, u64, u128, usize);
 
 /// Writes the amount with its currency code. With no `currency`, the currency of `country` is
-/// used; with neither, that of the `COUNTRY_UTILS_DEFAULT_COUNTRY` country.
+/// used; with neither, that of the `COUNTRY_UTILS_DEFAULT_COUNTRY` country. With no `decimals`,
+/// the currency's ISO 4217 minor units are used, such as 0 for `JPY`, and 2 for a currency no
+/// country in the list uses.
 pub fn format(
     amount: impl Amount,
     currency: Option<&str>,
     country: Option<&str>,
-    decimals: u32,
+    decimals: Option<u32>,
     position: Position,
 ) -> Result<String, Error> {
     let code = match currency {
@@ -68,11 +70,18 @@ pub fn format(
             find(&code).ok_or(Error::UnknownCountry(code.clone()))?.currency_code.clone()
         }
     };
+    let decimals = decimals.or_else(|| decimals_of(&code)).unwrap_or(2);
     let number = number(amount, decimals)?;
     Ok(match position {
         Position::Before => format!("{code} {number}"),
         Position::After => format!("{number} {code}"),
     })
+}
+
+/// The ISO 4217 minor units of a currency that a country in the list uses, such as 0 for `JPY`.
+pub fn decimals_of(currency: &str) -> Option<u32> {
+    let code = currency.trim().to_ascii_uppercase();
+    all().iter().find(|country| country.currency_code == code).map(|country| country.currency_decimals)
 }
 
 /// The amount rounded half away from zero, with `,` between thousands and `.` before decimals.
@@ -168,12 +177,22 @@ mod tests {
 
     #[test]
     fn it_writes_the_currency_of_a_code_or_a_country() {
-        assert_eq!(format(1000, Some("usd"), None, 2, Position::Before), Ok("USD 1,000.00".into()));
-        assert_eq!(format(2000, None, Some("DEU"), 2, Position::Before), Ok("EUR 2,000.00".into()));
-        assert_eq!(format(2000.5, None, Some("GB"), 2, Position::After), Ok("2,000.50 GBP".into()));
-        assert_eq!(format(1234.5, Some("JPY"), None, 0, Position::Before), Ok("JPY 1,235".into()));
-        assert_eq!(format(10, None, Some("XX"), 2, Position::Before), Err(Error::UnknownCountry("XX".into())));
-        assert_eq!(format(10, Some("$"), None, 2, Position::Before), Err(Error::UnknownCurrency("$".into())));
+        assert_eq!(format(1000, Some("usd"), None, Some(2), Position::Before), Ok("USD 1,000.00".into()));
+        assert_eq!(format(2000, None, Some("DEU"), Some(2), Position::Before), Ok("EUR 2,000.00".into()));
+        assert_eq!(format(2000.5, None, Some("GB"), Some(2), Position::After), Ok("2,000.50 GBP".into()));
+        assert_eq!(format(1234.5, Some("JPY"), None, Some(0), Position::Before), Ok("JPY 1,235".into()));
+        assert_eq!(format(10, None, Some("XX"), Some(2), Position::Before), Err(Error::UnknownCountry("XX".into())));
+        assert_eq!(format(10, Some("$"), None, Some(2), Position::Before), Err(Error::UnknownCurrency("$".into())));
+    }
+
+    #[test]
+    fn each_currency_has_its_own_decimals_unless_told_otherwise() {
+        assert_eq!(format(1234.5, Some("JPY"), None, None, Position::Before), Ok("JPY 1,235".into()));
+        assert_eq!(format(1234.5, None, Some("KW"), None, Position::Before), Ok("KWD 1,234.500".into()));
+        assert_eq!(format(1.5, Some("CLF"), None, None, Position::Before), Ok("CLF 1.50".into()));
+        assert_eq!(format(1234.5, Some("JPY"), None, Some(2), Position::Before), Ok("JPY 1,234.50".into()));
+        assert_eq!(decimals_of(" jpy "), Some(0));
+        assert_eq!(decimals_of("CLF"), None);
     }
 
     #[test]

@@ -13,15 +13,17 @@ class CommandsTest extends TestCase
     {
         $this->loadMigrationsFrom(__DIR__.'/../database/migrations');
 
-        $this->artisan('country-utils:seed')->assertSuccessful()->expectsOutputToContain('215 countries');
+        $this->artisan('country-utils:seed')->assertSuccessful()->expectsOutputToContain('245 countries');
         Country::query()->where('iso2', 'KE')->update(['name' => 'Changed']);
         $this->artisan('country-utils:seed')->assertSuccessful();
 
-        $this->assertSame(215, Country::query()->count());
+        $this->assertSame(245, Country::query()->count());
         $kenya = Country::query()->where('iso2', 'KE')->firstOrFail();
         $this->assertSame('Kenya', $kenya->name);
         $this->assertSame('KES', $kenya->currency_code);
-        $this->assertStringEndsWith('/vendor/country-utils/flags/ke.gif', $kenya->flagUrl());
+        $this->assertSame(2, (int) $kenya->currency_decimals);
+        $this->assertSame(0, (int) Country::query()->where('iso2', 'JP')->value('currency_decimals'));
+        $this->assertStringEndsWith('/vendor/country-utils/flags/ke.svg', $kenya->flagUrl());
     }
 
     #[Test]
@@ -32,7 +34,7 @@ class CommandsTest extends TestCase
 
         $this->artisan('country-utils:seed')->assertSuccessful();
 
-        $this->assertSame(215, \DB::table('nations')->count());
+        $this->assertSame(245, \DB::table('nations')->count());
     }
 
     #[Test]
@@ -46,7 +48,7 @@ class CommandsTest extends TestCase
         try {
             $this->artisan('country-utils:publish')->assertSuccessful();
             $this->assertFileExists($config);
-            $this->assertFileExists($flags.'/ke.gif');
+            $this->assertFileExists($flags.'/ke.svg');
 
             File::put($config, '<?php return ["default_country" => "KE"];');
             $this->artisan('country-utils:publish')->assertSuccessful();
@@ -57,7 +59,7 @@ class CommandsTest extends TestCase
         } finally {
             File::delete($config);
             File::deleteDirectory($flags);
-            File::delete(glob(database_path('migrations/*_create_countries_table.php')) ?: []);
+            File::delete(glob(database_path('migrations/*_countries_table.php')) ?: []);
         }
     }
 }

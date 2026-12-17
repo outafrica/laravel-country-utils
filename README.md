@@ -1,6 +1,6 @@
 # Laravel Country Utils
 
-Countries, phone numbers and money amounts for Laravel apps in PHP, Rust and Go. All three read the same list of 215 countries, and check and write phone numbers and amounts the same way.
+Countries, phone numbers and money amounts for Laravel apps in PHP, Rust and Go. All three read the same list of 245 countries and territories, and check and write phone numbers and amounts the same way.
 
 This is a community package. It is not made or endorsed by Laravel.
 
@@ -8,7 +8,7 @@ This is a community package. It is not made or endorsed by Laravel.
 
 - **Countries:** find a country by its two- or three-letter ISO code, with its name, dialling code, currency and flag. No database needed.
 - **Phone numbers:** check that a number belongs to a country, write it in international, national, E.164 or `tel:` form, tell which country a `+` number is from, and, in PHP and Go, name the mobile carrier it was first given to. Uses Google's [libphonenumber](https://github.com/google/libphonenumber).
-- **Money:** write an amount with its currency code, such as `KES 1,250.50`, rounded half away from zero as the amount is written, so `1.005` becomes `1.01` in every language.
+- **Money:** write an amount with its currency code, such as `KES 1,250.50`, with as many decimals as the currency has in ISO 4217, rounded half away from zero as the amount is written, so `1.005` becomes `1.01` in every language.
 - **A countries table**, if you want to join to countries in the database, and the flags as images.
 
 ## What you need
@@ -38,7 +38,8 @@ $kenya = Countries::get('KE');     // or 'KEN'; find() returns null instead of t
 $kenya->name;                      // 'Kenya'
 $kenya->currencyCode;              // 'KES'
 $kenya->callingCode;               // '+254'
-$kenya->flagUrl();                 // 'https://your.app/vendor/country-utils/flags/ke.gif'
+$kenya->currencyDecimals;          // 2
+$kenya->flagUrl();                 // 'https://your.app/vendor/country-utils/flags/ke.svg'
 
 Phone::isValid('0712 345678', 'KE');              // true
 Phone::format('0712345678');                      // '+254 712 345678', in the default country
@@ -48,8 +49,12 @@ Phone::carrier('0712345678', 'KE');               // 'Safaricom'
 
 Money::format(1250.5, 'USD');                     // 'USD 1,250.50'
 Money::format(1250.5, country: 'DE');             // 'EUR 1,250.50'
+Money::format(1250.5, 'JPY');                     // 'JPY 1,251', as yen have no decimals
+Money::format(1250.5, 'KWD');                     // 'KWD 1,250.500', as dinars have three
 Money::format('1250.5', decimals: 0, position: 'after');  // '1,251 KES', in the default country
 ```
+
+An amount gets as many decimals as its currency has in ISO 4217, unless you give `decimals` or set `money.decimals` in the config. A currency no country in the list uses, such as `CLF`, gets two.
 
 The classes behind the facades are `Countries`, `Phone` and `Money`, so you can inject them instead. An unknown country or currency throws an `InvalidArgumentException`, and a number that isn't valid gives `null`, so a mistake never prints a half-empty value.
 
@@ -74,7 +79,7 @@ The table and the model are set in the config, if you want your own.
 
 ```toml
 [dependencies]
-laravel-country-utils = "0.1"
+laravel-country-utils = "0.2"
 ```
 
 ```rust
@@ -87,10 +92,12 @@ assert_eq!(phone::is_valid("0712 345678", Some("KE")), Ok(true));
 assert_eq!(phone::format("0712345678", Some("KE"), phone::Format::International), Ok(Some("+254 712 345678".into())));
 assert_eq!(phone::country_of("+44 7400 123456").as_deref(), Some("GB"));
 
-assert_eq!(money::format(1250.5, Some("USD"), None, 2, money::Position::Before), Ok("USD 1,250.50".into()));
+assert_eq!(money::format(1250.5, Some("USD"), None, None, money::Position::Before), Ok("USD 1,250.50".into()));
+assert_eq!(money::format(1250.5, Some("JPY"), None, None, money::Position::Before), Ok("JPY 1,251".into()));
+assert_eq!(money::format(1250.5, Some("JPY"), None, Some(2), money::Position::Before), Ok("JPY 1,250.50".into()));
 ```
 
-`None` for the country means the one in the `COUNTRY_UTILS_DEFAULT_COUNTRY` environment variable. The Rust port of libphonenumber has no carrier names, so there is no `carrier` in Rust.
+`None` for the country means the one in the `COUNTRY_UTILS_DEFAULT_COUNTRY` environment variable, and `None` for the decimals means the currency's own. The Rust port of libphonenumber has no carrier names, so there is no `carrier` in Rust.
 
 ## Go
 
@@ -109,10 +116,12 @@ countryutils.FormatPhone("0712345678", "KE", countryutils.E164)      // "+254712
 countryutils.CountryOfPhone("+44 7400 123456")                       // "GB"
 countryutils.Carrier("0712345678", "KE", "en")                       // "Safaricom", nil
 
-countryutils.FormatMoney(1250.5, countryutils.Money{Currency: "USD", Decimals: 2}) // "USD 1,250.50", nil
+countryutils.FormatMoney(1250.5, countryutils.Money{Currency: "USD"})                             // "USD 1,250.50", nil
+countryutils.FormatMoney(1250.5, countryutils.Money{Currency: "JPY"})                             // "JPY 1,251", nil
+countryutils.FormatMoney(1250.5, countryutils.Money{Currency: "JPY", Decimals: countryutils.Places(2)}) // "JPY 1,250.50", nil
 ```
 
-An empty country means the one in `COUNTRY_UTILS_DEFAULT_COUNTRY`. A number that isn't valid gives `""`.
+An empty country means the one in `COUNTRY_UTILS_DEFAULT_COUNTRY`, and nil `Decimals` the currency's own. A number that isn't valid gives `""`.
 
 ## The same answers in every language
 
@@ -120,9 +129,15 @@ The tests in each language read the same cases in [`e2e/`](e2e/README.md): 627 a
 
 The Go and Rust ports of libphonenumber copy Google's phone data some weeks after the PHP port. Until they catch up, a few countries' numbers are grouped differently there, and some carriers have older names. Their tests list those countries. The Rust package also corrects three mistakes of its port: it reads Italian numbers that start with 0, matches whole numbers rather than their start when telling which country a number is from, and keeps a national number that begins with the calling code, such as Rwanda's `250 123 456`.
 
+## The list
+
+The list has the 242 countries and territories of ISO 3166-1 that have phone numbers of their own, and three more that phone numbers come from though ISO 3166-1 doesn't assign them a code: Ascension Island (`AC`, `ASC`), Tristan da Cunha (`TA`, `TAA`) and Kosovo (`XK`, `XKX`). It leaves out Antarctica and six other places with no phone numbers.
+
+Each currency's code, name and decimals are those of ISO 4217. Once a month a check compares the list with the current ISO 3166-1 and ISO 4217, so a new currency or a changed code shows up.
+
 ## Flags
 
-The flags are small images of each country's flag, named by ISO code, such as `ke.gif`. They come from an earlier version of this package. Check that their source suits your use before you rely on them.
+Every flag is an SVG of the same size, 640 by 480 (4:3), named by ISO code, such as `ke.svg`. They come from [flag-icons](https://github.com/lipis/flag-icons) 7.9.0, under the MIT licence in `public/flags/LICENSE`. Ascension Island and Tristan da Cunha have their own flags, not Saint Helena's.
 
 ## Contributing and security
 

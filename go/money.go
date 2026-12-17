@@ -23,8 +23,27 @@ var (
 type Money struct {
 	Currency string // an ISO 4217 code, such as "USD"
 	Country  string // an alpha-2 or alpha-3 code
-	Decimals int    // 0 to 20
-	After    bool   // put the code after the amount
+	// Decimals is 0 to 20, set with Places. Nil means the currency's ISO 4217 minor units, such as
+	// 0 for JPY, and 2 for a currency no country in the list uses.
+	Decimals *int
+	After    bool // put the code after the amount
+}
+
+// Places returns n for Money.Decimals, as in Money{Currency: "USD", Decimals: Places(0)}.
+func Places(n int) *int {
+	return &n
+}
+
+// DecimalsOf returns the ISO 4217 minor units of a currency that a country in the list uses, such
+// as 0 for "JPY".
+func DecimalsOf(currency string) (int, bool) {
+	code := strings.ToUpper(strings.TrimSpace(currency))
+	for _, country := range countries() {
+		if country.CurrencyCode == code {
+			return country.CurrencyDecimals, true
+		}
+	}
+	return 0, false
 }
 
 // FormatMoney writes the amount, such as "1250.5" or a float, with its currency code, as in
@@ -34,7 +53,13 @@ func FormatMoney[A Amount](amount A, money Money) (string, error) {
 	if err != nil {
 		return "", err
 	}
-	number, err := FormatNumber(amount, money.Decimals)
+	decimals := 2
+	if money.Decimals != nil {
+		decimals = *money.Decimals
+	} else if own, ok := DecimalsOf(code); ok {
+		decimals = own
+	}
+	number, err := FormatNumber(amount, decimals)
 	if err != nil {
 		return "", err
 	}

@@ -16,11 +16,12 @@ use Illuminate\Database\Eloquent\Model;
  * @property string $calling_code
  * @property string $currency_code
  * @property string $currency_name
+ * @property int $currency_decimals
  * @property string $flag
  */
 class Country extends Model
 {
-    protected $fillable = ['iso2', 'iso3', 'name', 'phone_code', 'calling_code', 'currency_code', 'currency_name', 'flag'];
+    protected $fillable = ['iso2', 'iso3', 'name', 'phone_code', 'calling_code', 'currency_code', 'currency_name', 'currency_decimals', 'flag'];
 
     public function getTable(): string
     {

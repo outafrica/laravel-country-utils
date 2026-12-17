@@ -1,0 +1,23 @@
+name: ISO check
+
+# Checks the country list against the current ISO 3166-1 and ISO 4217 lists each month, so a new
+# currency, a changed code or a new country shows up as a failed run. See .github/check-iso.py.
+on:
+  schedule:
+    - cron: '0 7 1 * *' # The first of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  iso:
+    name: ISO 3166-1 and ISO 4217
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compare the list with ISO
+        run: python3 -I .github/check-iso.py

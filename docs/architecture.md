@@ -13,7 +13,7 @@ Laravel Country Utils is three libraries, in PHP, Rust and Go, that read the sam
 
 ## Data
 
-`data/countries.json` is the list. Each country has its two- and three-letter ISO 3166 codes, its English name, its dialling code, its calling code, its ISO 4217 currency, and the file name of its flag in `public/flags`.
+`data/countries.json` is the list. Each country has its two- and three-letter ISO 3166 codes, its English name, its dialling code, its calling code, its ISO 4217 currency with the currency's name and number of decimals, and the file name of its flag in `public/flags`, an SVG 640 by 480. `.github/check-iso.py` compares it with ISO 3166-1 and ISO 4217 each month.
 
 The Go module and the Rust crate are published from their own folders, and neither Go's `embed` nor `cargo publish` can reach a file above them. So each carries a copy, `go/countries.json` and `rust/countries.json`, built into the library. CI fails if a copy differs from `data/countries.json`.
 
@@ -31,7 +31,7 @@ The PHP port follows Google's own code most closely and updates first, so its an
 
 ## Money amounts
 
-An amount is written with "," between thousands, "." before the decimals, and the currency code before or after it. It is rounded half away from zero, on the digits as written, not on the binary value a computer holds. So `1.005` becomes `1.01` in every language, where Go's `%.2f` and Rust's `{:.2}` give `1.00`.
+An amount is written with "," between thousands, "." before the decimals, and the currency code before or after it. It has as many decimals as its currency has in ISO 4217, unless the caller gives a number. It is rounded half away from zero, on the digits as written, not on the binary value a computer holds. So `1.005` becomes `1.01` in every language, where Go's `%.2f` and Rust's `{:.2}` give `1.00`.
 
 To make that work for floats, each language first writes the float the shortest way that reads back as the same float, which all three do alike. Text is taken as written, so an amount from a database's decimal column keeps every digit.
 

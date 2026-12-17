@@ -20,7 +20,9 @@ final readonly class Country
         /** ISO 4217, such as "KES". */
         public string $currencyCode,
         public string $currencyName,
-        /** The flag's file name in public/flags, such as "ke.gif". */
+        /** The currency's ISO 4217 minor units: 2 for KES, 0 for JPY, 3 for KWD. */
+        public int $currencyDecimals,
+        /** The flag's file name in public/flags, such as "ke.svg". */
         public string $flag,
     ) {}
 
@@ -35,7 +37,7 @@ final readonly class Country
     }
 
     /**
-     * @return array{iso2: string, iso3: string, name: string, phone_code: string, calling_code: string, currency_code: string, currency_name: string, flag: string}
+     * @return array{iso2: string, iso3: string, name: string, phone_code: string, calling_code: string, currency_code: string, currency_name: string, currency_decimals: int, flag: string}
      */
     public function toArray(): array
     {
@@ -47,6 +49,7 @@ final readonly class Country
             'calling_code' => $this->callingCode,
             'currency_code' => $this->currencyCode,
             'currency_name' => $this->currencyName,
+            'currency_decimals' => $this->currencyDecimals,
             'flag' => $this->flag,
         ];
     }

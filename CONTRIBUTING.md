@@ -23,7 +23,7 @@ Commit messages are one short sentence. Put the detail in the pull request.
 
 ## Changing the list of countries
 
-Edit `data/countries.json`, then copy it to `go/countries.json` and `rust/countries.json`. The Go module and the Rust crate can't read files outside their own folder once published, so they carry copies, and CI checks that the copies match. A new country needs its flag in `public/flags`, named by its lower-case two-letter code.
+Edit `data/countries.json`, then copy it to `go/countries.json` and `rust/countries.json`. The Go module and the Rust crate can't read files outside their own folder once published, so they carry copies, and CI checks that the copies match. A new country needs its flag in `public/flags`, named by its lower-case two-letter code: an SVG from [flag-icons](https://github.com/lipis/flag-icons)'s `flags/4x3`, so every flag has the same 640 by 480 frame. Run `python3 -I .github/check-iso.py` to compare the list with ISO 3166-1 and ISO 4217.
 
 ## Coding style
 

@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+Changes that break 0.1: amounts now get their currency's decimals unless told otherwise, `decimals` in Rust's `money::format` is an `Option`, and `Money.Decimals` in Go is a `*int`.
+
+- Adds 30 territories that phone numbers come from, such as Guernsey, Jersey, Réunion, Ascension Island and Kosovo, for 245 in all
+- Writes each amount with its currency's ISO 4217 decimals, such as none for yen and three for Kuwaiti dinars, unless you give a number; `Country` has `currencyDecimals`, with a migration that adds the column
+- Updates currencies to ISO 4217: Bulgaria and Croatia use the euro, and Curaçao, Eswatini, Mauritania, São Tomé and Príncipe, Sierra Leone and Zimbabwe have their current codes. Currency names are ISO 4217's
+- Replaces the GIF flags with SVG ones of one size, 640 by 480, from flag-icons under the MIT licence, named such as `ke.svg`
+- Checks the list against ISO 3166-1 and ISO 4217 each month
+
 ## 0.1.0 (2026-12-17)
 
 The first version as one package for PHP, Rust and Go. It replaces `outafrica/country-utils`, which was never published.
