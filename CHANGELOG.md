@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1 (2026-12-17)
+
+- Signs the `v<version>` and `go/v<version>` tags with gitsign in the release workflow. SECURITY.md says how to check them
+- Shows the OpenSSF Best Practices and Scorecard badges in the README, and names 0.2.x as the version that gets security fixes
+
 ## 0.2.0 (2026-12-17)
 
 Changes that break 0.1: amounts now get their currency's decimals unless told otherwise, `decimals` in Rust's `money::format` is an `Option`, and `Money.Decimals` in Go is a `*int`.

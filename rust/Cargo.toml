@@ -1,6 +1,6 @@
 [package]
 name = "laravel-country-utils"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 rust-version = "1.99"
 description = "Countries, phone numbers and money amounts for Laravel Rust, from the same list as Laravel PHP and Go"
