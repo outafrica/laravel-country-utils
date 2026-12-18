@@ -32,13 +32,15 @@ class SharedCasesTest extends TestCase
     #[Group('phone-data')]
     public function phone_numbers_match_libphonenumber(): void
     {
-        /** @var list<array{number: string, country: string, valid: bool, e164?: string, international?: string, national?: string, rfc3966?: string, country_of?: string, carrier?: string|null}> $cases */
+        /** @var list<array{number: string, country: string, valid: bool, mobile: bool, mobile_length: bool, e164?: string, international?: string, national?: string, rfc3966?: string, country_of?: string, carrier?: string|null}> $cases */
         $cases = json_decode((string) file_get_contents(__DIR__.'/../e2e/phones.json'), true);
         $phone = new Phone(new Countries);
 
         foreach ($cases as $case) {
             $message = "{$case['number']} in {$case['country']}";
             $this->assertSame($case['valid'], $phone->isValid($case['number'], $case['country']), $message);
+            $this->assertSame($case['mobile'], $phone->isMobile($case['number'], $case['country']), $message);
+            $this->assertSame($case['mobile_length'], $phone->hasMobileLength($case['number'], $case['country']), $message);
             if (! isset($case['e164'])) {
                 continue;
             }

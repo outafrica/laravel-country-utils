@@ -7,6 +7,7 @@ use libphonenumber\NumberParseException;
 use libphonenumber\PhoneNumber;
 use libphonenumber\PhoneNumberFormat;
 use libphonenumber\PhoneNumberToCarrierMapper;
+use libphonenumber\PhoneNumberType;
 use libphonenumber\PhoneNumberUtil;
 
 /**
@@ -47,6 +48,48 @@ class Phone
         $parsed = $this->parse($number, $region);
 
         return $parsed !== null && $this->util->isValidNumberForRegion($parsed, $region);
+    }
+
+    /**
+     * Whether the number is a valid mobile number of the country. Where a country's mobile and
+     * landline numbers look alike, as in the United States, a number of either kind counts.
+     *
+     * @param  string|null  $country  an alpha-2 or alpha-3 code; the default country if null
+     */
+    public function isMobile(string $number, ?string $country = null): bool
+    {
+        $region = $this->region($country);
+        $parsed = $this->parse($number, $region);
+
+        return $parsed !== null
+            && $this->util->isValidNumberForRegion($parsed, $region)
+            && in_array($this->util->getNumberType($parsed), [PhoneNumberType::MOBILE, PhoneNumberType::FIXED_LINE_OR_MOBILE], true);
+    }
+
+    /**
+     * Whether the number has the length of the country's mobile numbers, valid or not. Telcos get
+     * new ranges before Google's data has them, so a number that isn't valid but has this length
+     * may be a new mobile number: warn the user, don't stop them.
+     *
+     * @param  string|null  $country  an alpha-2 or alpha-3 code; the default country if null
+     */
+    public function hasMobileLength(string $number, ?string $country = null): bool
+    {
+        $region = $this->region($country);
+        $parsed = $this->parse($number, $region);
+        if ($parsed === null || $parsed->getCountryCode() !== $this->util->getCountryCodeForRegion($region)) {
+            return false;
+        }
+        // A type's lengths are left out when they are the country's general ones; [-1] means none.
+        $metadata = $this->util->getMetadataForRegion($region);
+        $mobile = $metadata?->getMobile();
+        $general = $metadata?->getGeneralDesc();
+        if ($mobile === null || $general === null) {
+            return false;
+        }
+        $lengths = $mobile->getPossibleLength() ?: $general->getPossibleLength();
+
+        return in_array(strlen($this->util->getNationalSignificantNumber($parsed)), $lengths, true);
     }
 
     /**

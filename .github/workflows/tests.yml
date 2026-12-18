@@ -45,8 +45,8 @@ jobs:
       - if: matrix.versions == 'highest'
         run: composer audit
 
-  # The list and the shared cases are copied into the Go module and the Rust crate, which can't
-  # read files above their own folder once published. The copies must not drift.
+  # The list, the phone data and the shared cases are copied into the Go module and the Rust crate,
+  # which can't read files above their own folder once published. The copies must not drift.
   shared:
     name: Shared data and cases
     runs-on: ubuntu-latest
@@ -56,8 +56,49 @@ jobs:
         with:
           persist-credentials: false
       - run: cmp data/countries.json go/countries.json && cmp data/countries.json rust/countries.json
+      - run: cmp NOTICE go/NOTICE && cmp NOTICE rust/NOTICE
+      - name: The phone data copies are the shared files
+        run: |
+          for name in PhoneNumberMetadata.xml carriers.txt VERSION LICENSE; do cmp "data/phone/$name" "rust/phone/$name"; done
+          for name in carriers.txt VERSION LICENSE; do cmp "data/phone/$name" "go/phone/$name"; done
       - name: The amounts come out the same when worked out again
         run: python3 e2e/amounts.py && git diff --exit-code e2e/amounts.json
+
+  # data/phone/ is written from PHP's libphonenumber-for-php, the release composer.json asks for.
+  # Go's copy of its port is built from it. The Monday run also fails when a newer release is out:
+  # then run .github/update-phone-data.sh with that version.
+  phone-data:
+    name: Phone data
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: '8.4'
+          coverage: none
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version: stable
+          cache: false
+      - name: composer.json asks for the release the data was written from
+        run: |
+          wanted=$(jq -r '.require["giggsey/libphonenumber-for-php"]' composer.json)
+          [ "$wanted" = "^$(cat data/phone/VERSION)" ] || { echo "::error::composer.json asks for $wanted, data/phone/VERSION is $(cat data/phone/VERSION)"; exit 1; }
+      - name: Written again from that release, the data and the cases don't change
+        run: |
+          composer require --no-update --no-interaction "giggsey/libphonenumber-for-php:$(cat data/phone/VERSION)"
+          .github/update-phone-data.sh
+          git checkout composer.json
+          git diff --exit-code -- data/phone e2e/phones.json rust/phone go/phone
+          cd go && go test ./internal/phonenumbers
+      - if: github.event_name == 'schedule'
+        name: There is no newer release
+        run: |
+          newest=$(composer show --all --format=json giggsey/libphonenumber-for-php | jq -r '[.versions[] | ltrimstr("v") | select(test("^[0-9]+\\.[0-9]+\\.[0-9]+$"))][0]')
+          [ "$newest" = "$(cat data/phone/VERSION)" ] || { echo "::error::libphonenumber-for-php $newest is out: run .github/update-phone-data.sh $newest"; exit 1; }
 
   go:
     name: Go
@@ -74,9 +115,6 @@ jobs:
         with:
           go-version: stable
           cache: false
-      - if: github.event_name == 'schedule'
-        name: Use the newest phone data
-        run: go get github.com/nyaruka/phonenumbers@latest && go mod tidy
       - run: test -z "$(gofmt -l .)"
       - run: go vet ./...
       - run: go test -race ./...
