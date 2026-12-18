@@ -86,7 +86,7 @@ The table and the model are set in the config, if you want your own.
 
 ```toml
 [dependencies]
-laravel-country-utils = "0.2"
+laravel-country-utils = "0.3"
 ```
 
 ```rust
