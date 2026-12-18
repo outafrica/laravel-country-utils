@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Go and Rust answer from the same release of Google's phone data as PHP, libphonenumber-for-php 9.0.45, so they accept the numbers PHP accepts, such as Safaricom's 0180 to 0184. Go uses country-utils' own copy of nyaruka/phonenumbers, built from that data, and Rust loads it instead of its port's older copy
+- Adds `isMobile`, to tell a mobile number from a landline or toll-free number, and `hasMobileLength`, for a number the data doesn't know yet that has the length of the country's mobile numbers. In Rust `is_mobile` and `has_mobile_length`, in Go `IsMobilePhone` and `HasMobilePhoneLength`
+- Rust names the carrier a number was given to, with `phone::carrier`, and Go names carriers as PHP does: only for mobile numbers, in English when the language has none
+- Go formats Argentine numbers as Google does
+- Credits Google's data (Apache License 2.0) and nyaruka/phonenumbers (MIT) in NOTICE
+
 ## 0.2.2 (2026-12-17)
 
 - Needs libphonenumber for PHP 9.0.45 or later, Google's phone data of December 2026, so apps get the newest number ranges and carriers

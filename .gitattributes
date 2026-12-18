@@ -2,6 +2,7 @@
 # go/ and rust/ on their own.
 /.gitattributes export-ignore
 /.gitignore export-ignore
+/data/phone export-ignore
 /e2e export-ignore
 /go export-ignore
 /rust export-ignore

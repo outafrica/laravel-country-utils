@@ -70,6 +70,29 @@ class PhoneTest extends TestCase
     }
 
     #[Test]
+    public function it_tells_a_mobile_number_from_a_landline(): void
+    {
+        $phone = $this->phone();
+
+        $this->assertTrue($phone->isMobile('0712 345678', 'KE'));
+        $this->assertTrue($phone->isMobile('0182 123456', 'KE'));
+        $this->assertFalse($phone->isMobile('020 2012345', 'KE'));
+        $this->assertFalse($phone->isMobile('0800 223456', 'KE'));
+        $this->assertFalse($phone->isMobile('0190 123456', 'KE'));
+    }
+
+    #[Test]
+    public function a_number_the_data_does_not_know_yet_can_still_have_a_mobile_length(): void
+    {
+        $phone = $this->phone();
+
+        $this->assertFalse($phone->isValid('0190 123456', 'KE'));
+        $this->assertTrue($phone->hasMobileLength('0190 123456', 'KE'));
+        $this->assertFalse($phone->hasMobileLength('0712 3456', 'KE'));
+        $this->assertFalse($phone->hasMobileLength('+44 7400 123456', 'KE'));
+    }
+
+    #[Test]
     public function very_long_text_is_not_read(): void
     {
         $long = '+254712345678'.str_repeat(' ', 300);

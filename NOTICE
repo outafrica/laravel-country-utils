@@ -1,0 +1,18 @@
+Laravel Country Utils is under the MIT licence (LICENSE), except for these parts.
+
+Phone data
+  data/phone/, rust/phone/, go/phone/ and go/internal/phonenumbers/data/ hold Google's
+  libphonenumber data, Copyright Google LLC, under the Apache License 2.0 (data/phone/LICENSE),
+  as giggsey/libphonenumber-for-php ships it, also under the Apache License 2.0. They were
+  rewritten in Google's file format by .github/phone-data.php and, for Go, built into the
+  form the Go code reads.
+  https://github.com/google/libphonenumber
+  https://github.com/giggsey/libphonenumber-for-php
+
+Go phone code
+  go/internal/phonenumbers/ is a copy of nyaruka/phonenumbers v1.8.1, Copyright Trey Tacon and
+  Nyaruka, under the MIT licence (go/internal/phonenumbers/LICENSE). Changes: its protobuf
+  package is renamed countryutils.phonenumbers, it embeds only the number and region data,
+  countryutils.go and cmd/builddata are added, and its national prefix formatting reads the
+  rule's $1 as the format's first group, as Google's code does.
+  https://github.com/nyaruka/phonenumbers

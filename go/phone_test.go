@@ -2,6 +2,7 @@ package countryutils
 
 import (
 	"errors"
+	"os"
 	"strings"
 	"testing"
 )
@@ -68,6 +69,53 @@ func TestCarrier(t *testing.T) {
 	for number, want := range map[string]string{"0712345678": "Safaricom", "071234": "", "+254 20 1234567": ""} {
 		if got, err := Carrier(number, "KE", ""); err != nil || got != want {
 			t.Errorf("%s: %q %v", number, got, err)
+		}
+	}
+}
+
+func TestTheEmbeddedCarrierNamesAreTheSharedOnes(t *testing.T) {
+	for _, name := range []string{"carriers.txt", "VERSION"} {
+		shared, err := os.ReadFile("../data/phone/" + name)
+		if err != nil {
+			t.Skip("only the repository has data/phone/")
+		}
+		embedded, _ := os.ReadFile("phone/" + name)
+		if string(shared) != string(embedded) {
+			t.Errorf("copy data/phone/%s to go/phone/%s", name, name)
+		}
+	}
+}
+
+func TestIsMobilePhoneTellsAMobileFromALandline(t *testing.T) {
+	for number, want := range map[string]bool{
+		"0712 345678": true,
+		"0182 123456": true,
+		"020 2012345": false,
+		"0800 223456": false,
+		"0190 123456": false,
+	} {
+		if got, err := IsMobilePhone(number, "KE"); err != nil || got != want {
+			t.Errorf("%s: %v %v, want %v", number, got, err, want)
+		}
+	}
+}
+
+func TestANumberTheDataDoesNotKnowYetCanStillHaveAMobileLength(t *testing.T) {
+	if valid, _ := IsValidPhone("0190 123456", "KE"); valid {
+		t.Error("0190 123456 is valid")
+	}
+	for number, want := range map[string]bool{"0190 123456": true, "0712 3456": false, "+44 7400 123456": false} {
+		if got, err := HasMobilePhoneLength(number, "KE"); err != nil || got != want {
+			t.Errorf("%s: %v %v, want %v", number, got, err, want)
+		}
+	}
+}
+
+func TestACarrierNameMissingInALanguageIsGivenInEnglish(t *testing.T) {
+	// There is no Swahili file, so English; Chinese never falls back.
+	for locale, want := range map[string]string{"sw": "Safaricom", "en_KE": "Safaricom", "zh": ""} {
+		if got, _ := Carrier("0712345678", "KE", locale); got != want {
+			t.Errorf("%s: %q, want %q", locale, got, want)
 		}
 	}
 }

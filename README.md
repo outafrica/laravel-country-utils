@@ -10,7 +10,7 @@ This is a community package. It is not made or endorsed by Laravel.
 ## What it does
 
 - **Countries:** find a country by its two- or three-letter ISO code, with its name, dialling code, currency and flag. No database needed.
-- **Phone numbers:** check that a number belongs to a country, write it in international, national, E.164 or `tel:` form, tell which country a `+` number is from, and, in PHP and Go, name the mobile carrier it was first given to. Uses Google's [libphonenumber](https://github.com/google/libphonenumber).
+- **Phone numbers:** check that a number belongs to a country and whether it is a mobile number, write it in international, national, E.164 or `tel:` form, tell which country a `+` number is from, and name the mobile carrier it was first given to. Uses Google's [libphonenumber](https://github.com/google/libphonenumber) data, the same release in all three languages.
 - **Money:** write an amount with its currency code, such as `KES 1,250.50`, with as many decimals as the currency has in ISO 4217, rounded half away from zero as the amount is written, so `1.005` becomes `1.01` in every language.
 - **A countries table**, if you want to join to countries in the database, and the flags as images.
 
@@ -45,6 +45,8 @@ $kenya->currencyDecimals;          // 2
 $kenya->flagUrl();                 // 'https://your.app/vendor/country-utils/flags/ke.svg'
 
 Phone::isValid('0712 345678', 'KE');              // true
+Phone::isMobile('020 2012345', 'KE');              // false, a Nairobi landline
+Phone::hasMobileLength('0190 123456', 'KE');       // true, though no telco has 019 yet
 Phone::format('0712345678');                      // '+254 712 345678', in the default country
 Phone::format('0712345678', 'KE', 'E164');        // '+254712345678'
 Phone::countryOf('+44 7400 123456');              // 'GB'
@@ -58,6 +60,8 @@ Money::format('1250.5', decimals: 0, position: 'after');  // '1,251 KES', in the
 ```
 
 An amount gets as many decimals as its currency has in ISO 4217, unless you give `decimals` or set `money.decimals` in the config. A currency no country in the list uses, such as `CLF`, gets two.
+
+`hasMobileLength` is for numbers the data doesn't know yet. Telcos get new ranges some weeks before Google's data has them, so a number that isn't valid but has the length of the country's mobile numbers may be a new one: warn the user rather than stopping them.
 
 The classes behind the facades are `Countries`, `Phone` and `Money`, so you can inject them instead. An unknown country or currency throws an `InvalidArgumentException`, and a number that isn't valid gives `null`, so a mistake never prints a half-empty value.
 
@@ -92,6 +96,9 @@ let kenya = find("KE").unwrap();
 assert_eq!(kenya.currency_code, "KES");
 
 assert_eq!(phone::is_valid("0712 345678", Some("KE")), Ok(true));
+assert_eq!(phone::is_mobile("020 2012345", Some("KE")), Ok(false));
+assert_eq!(phone::has_mobile_length("0190 123456", Some("KE")), Ok(true));
+assert_eq!(phone::carrier("0712345678", Some("KE"), None), Ok(Some("Safaricom".into())));
 assert_eq!(phone::format("0712345678", Some("KE"), phone::Format::International), Ok(Some("+254 712 345678".into())));
 assert_eq!(phone::country_of("+44 7400 123456").as_deref(), Some("GB"));
 
@@ -100,7 +107,7 @@ assert_eq!(money::format(1250.5, Some("JPY"), None, None, money::Position::Befor
 assert_eq!(money::format(1250.5, Some("JPY"), None, Some(2), money::Position::Before), Ok("JPY 1,250.50".into()));
 ```
 
-`None` for the country means the one in the `COUNTRY_UTILS_DEFAULT_COUNTRY` environment variable, and `None` for the decimals means the currency's own. The Rust port of libphonenumber has no carrier names, so there is no `carrier` in Rust.
+`None` for the country means the one in the `COUNTRY_UTILS_DEFAULT_COUNTRY` environment variable, `None` for the decimals the currency's own, and `None` for the carrier's locale English.
 
 ## Go
 
@@ -115,6 +122,8 @@ kenya, _ := countryutils.Find("KE")
 kenya.CurrencyCode // "KES"
 
 countryutils.IsValidPhone("0712 345678", "KE")                       // true, nil
+countryutils.IsMobilePhone("020 2012345", "KE")                      // false, nil
+countryutils.HasMobilePhoneLength("0190 123456", "KE")               // true, nil
 countryutils.FormatPhone("0712345678", "KE", countryutils.E164)      // "+254712345678", nil
 countryutils.CountryOfPhone("+44 7400 123456")                       // "GB"
 countryutils.Carrier("0712345678", "KE", "en")                       // "Safaricom", nil
@@ -130,7 +139,7 @@ An empty country means the one in `COUNTRY_UTILS_DEFAULT_COUNTRY`, and nil `Deci
 
 The tests in each language read the same cases in [`e2e/`](e2e/README.md): 627 amounts worked out with Python's `decimal` module, and every country's example phone numbers from Google's libphonenumber for PHP.
 
-The Go and Rust ports of libphonenumber copy Google's phone data some weeks after the PHP port. Until they catch up, a few countries' numbers are grouped differently there, and some carriers have older names. Their tests list those countries. The Rust package also corrects three mistakes of its port: it reads Italian numbers that start with 0, matches whole numbers rather than their start when telling which country a number is from, and keeps a national number that begins with the calling code, such as Rwanda's `250 123 456`.
+All three answer from the same release of Google's phone data, the one PHP's [libphonenumber-for-php](https://github.com/giggsey/libphonenumber-for-php) ships, named in [`data/phone/VERSION`](data/phone/VERSION). The Go and Rust ports of libphonenumber carry older copies of their own, so country-utils writes PHP's data out in Google's format, in [`data/phone/`](data/phone), and Rust loads it while Go uses country-utils' own copy of its port, built from it. In a PHP app, Composer may install a newer release than Go and Rust carry, never an older one. Carrier names are looked up the same way in all three. The Rust package also corrects three mistakes of its port: it reads Italian numbers that start with 0, matches whole numbers rather than their start when telling which country a number is from, and keeps a national number that begins with the calling code, such as Rwanda's `250 123 456`.
 
 ## The list
 

@@ -40,16 +40,15 @@ struct PhoneCase {
     number: String,
     country: String,
     valid: bool,
+    mobile: bool,
+    mobile_length: bool,
     e164: Option<String>,
     international: Option<String>,
     national: Option<String>,
     rfc3966: Option<String>,
     country_of: Option<String>,
+    carrier: Option<String>,
 }
-
-/// Countries whose numbers the Rust port groups differently, because its copy of Google's
-/// metadata (9.0.33) is older than PHP's. Remove one when the port catches up.
-const OLDER_METADATA: [&str; 3] = ["FO", "NO", "SJ"];
 
 #[test]
 fn phone_numbers_match_libphonenumber() {
@@ -61,10 +60,13 @@ fn phone_numbers_match_libphonenumber() {
         if phone::is_valid(&case.number, country) != Ok(case.valid) {
             wrong.push(format!("{at}: valid should be {}", case.valid));
         }
-        let Some(e164) = &case.e164 else { continue };
-        if OLDER_METADATA.contains(&case.country.as_str()) {
-            continue;
+        if phone::is_mobile(&case.number, country) != Ok(case.mobile) {
+            wrong.push(format!("{at}: mobile should be {}", case.mobile));
         }
+        if phone::has_mobile_length(&case.number, country) != Ok(case.mobile_length) {
+            wrong.push(format!("{at}: mobile length should be {}", case.mobile_length));
+        }
+        let Some(e164) = &case.e164 else { continue };
         for (format, want) in [
             (phone::Format::E164, &case.e164),
             (phone::Format::International, &case.international),
@@ -78,6 +80,10 @@ fn phone_numbers_match_libphonenumber() {
         }
         if phone::country_of(e164) != case.country_of {
             wrong.push(format!("{e164}: country {:?}, want {:?}", phone::country_of(e164), case.country_of));
+        }
+        let carrier = phone::carrier(&case.number, country, None);
+        if carrier.as_ref().ok() != Some(&case.carrier) {
+            wrong.push(format!("{at}: carrier {carrier:?}, want {:?}", case.carrier));
         }
     }
     assert!(wrong.is_empty(), "{} differences:\n{}", wrong.len(), wrong.join("\n"));

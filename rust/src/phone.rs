@@ -1,11 +1,13 @@
 //! Phone numbers, with the Rust port of Google's libphonenumber.
 //!
-//! The Rust port has no carrier names, so unlike PHP and Go there is no `carrier`.
+//! The port reads the same release of Google's data as PHP, `phone/PhoneNumberMetadata.xml`,
+//! written from PHP's copy, rather than the older copy built into it. Carrier names come from
+//! `phone/carriers.txt` and are looked up as PHP looks them up.
 
 use std::collections::HashMap;
 use std::sync::{LazyLock, Mutex};
 
-use phonenumber::metadata::{DATABASE, Descriptor, Metadata};
+use phonenumber::metadata::{Database, Descriptor, Metadata};
 use phonenumber::{Mode, PhoneNumber, country};
 use regex::{Regex, RegexBuilder};
 
@@ -13,6 +15,34 @@ use crate::{Error, country_or_default, find};
 
 /// The longest text read as a phone number, as in Google's libphonenumber.
 const MAX_LENGTH: usize = 250;
+
+/// Google's phone data, the release PHP uses.
+static DATABASE: LazyLock<Database> = LazyLock::new(|| {
+    Database::parse(include_str!("../phone/PhoneNumberMetadata.xml")).expect("phone/PhoneNumberMetadata.xml is valid")
+});
+
+/// Carrier names by language, then by the calling code and the start of the national number.
+static CARRIERS: LazyLock<HashMap<&'static str, HashMap<&'static str, &'static str>>> = LazyLock::new(|| {
+    let mut carriers: HashMap<_, HashMap<_, _>> = HashMap::new();
+    for line in include_str!("../phone/carriers.txt").lines() {
+        let mut fields = line.splitn(3, '|');
+        if let (Some(lang), Some(prefix), Some(name)) = (fields.next(), fields.next(), fields.next()) {
+            carriers.entry(lang).or_default().insert(prefix, name);
+        }
+    }
+    carriers
+});
+
+/// What kind of number it is, as libphonenumber's `PhoneNumberType`, for the kinds used here.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+enum Kind {
+    FixedLine,
+    Mobile,
+    FixedLineOrMobile,
+    Pager,
+    Other,
+    Unknown,
+}
 
 /// How [`format`] writes a number.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -34,6 +64,76 @@ pub fn is_valid(number: &str, country: Option<&str>) -> Result<bool, Error> {
     Ok(parse(number, region).is_some_and(|parsed| valid_for(&parsed, region.as_ref())))
 }
 
+/// Whether the number is a valid mobile number of the country. Where a country's mobile and
+/// landline numbers look alike, as in the United States, a number of either kind counts.
+pub fn is_mobile(number: &str, country: Option<&str>) -> Result<bool, Error> {
+    let region = region(country)?;
+    Ok(parse(number, region).is_some_and(|parsed| {
+        valid_for(&parsed, region.as_ref())
+            && DATABASE.by_id(region.as_ref()).is_some_and(|meta| {
+                matches!(kind(meta, &parsed.national().to_string()), Kind::Mobile | Kind::FixedLineOrMobile)
+            })
+    }))
+}
+
+/// Whether the number has the length of the country's mobile numbers, valid or not. Telcos get
+/// new ranges before Google's data has them, so a number that isn't valid but has this length may
+/// be a new mobile number: warn the user, don't stop them.
+pub fn has_mobile_length(number: &str, country: Option<&str>) -> Result<bool, Error> {
+    let region = region(country)?;
+    let Some(meta) = DATABASE.by_id(region.as_ref()) else { return Ok(false) };
+    Ok(parse(number, region).is_some_and(|parsed| {
+        parsed.code().value() == meta.country_code()
+            && meta
+                .descriptors()
+                .mobile()
+                .is_some_and(|mobile| mobile.possible_length().contains(&(parsed.national().to_string().len() as u16)))
+    }))
+}
+
+/// The name of the mobile carrier the number was first given to, or `None` if unknown, in the
+/// language of the locale, such as "en" (the default). People keep their number when they change
+/// carrier, so this is a hint, not a fact.
+pub fn carrier(number: &str, country: Option<&str>, locale: Option<&str>) -> Result<Option<String>, Error> {
+    let region = region(country)?;
+    let Some(parsed) = parse(number, region) else { return Ok(None) };
+    let national = parsed.national().to_string();
+    let Some(meta) = region_of(&parsed).and_then(|region| DATABASE.by_id(region)) else { return Ok(None) };
+    if !matches!(kind(meta, &national), Kind::Mobile | Kind::FixedLineOrMobile | Kind::Pager) {
+        return Ok(None);
+    }
+    let key = format!("{}{national}", parsed.code().value());
+    let (lang, place) = language(locale.unwrap_or("en"));
+    // Chinese has its own file for Taiwan, Hong Kong and Macao.
+    let lang =
+        if lang == "zh" && matches!(place.as_deref(), Some("TW" | "HK" | "MO")) { "zh_Hant".to_string() } else { lang };
+    let mut name = lookup(&lang, &key);
+    // As in PHP, a name missing in the language is looked up in English, except for Chinese,
+    // Japanese and Korean.
+    if name.is_none() && !matches!(lang.as_str(), "zh" | "ja" | "ko") {
+        name = lookup("en", &key);
+    }
+    Ok(name.map(str::to_string))
+}
+
+/// The name for the longest start of the key that has one, or `None`.
+fn lookup(lang: &str, key: &str) -> Option<&'static str> {
+    let names = CARRIERS.get(lang)?;
+    (1..=key.len()).rev().find_map(|end| names.get(&key[..end]).copied()).filter(|name| !name.is_empty())
+}
+
+/// The language and the region of a locale such as "en", "pt_BR" or "zh-Hant-TW", as PHP's
+/// `Locale` reads them.
+fn language(locale: &str) -> (String, Option<String>) {
+    let mut parts = locale.split(['_', '-']);
+    let lang = parts.next().unwrap_or_default().to_ascii_lowercase();
+    let place = parts.find(|part| {
+        (part.len() == 2 && part.chars().all(|c| c.is_ascii_alphabetic()))
+            || (part.len() == 3 && part.chars().all(|c| c.is_ascii_digit()))
+    });
+    (lang, place.map(str::to_ascii_uppercase))
+}
+
 /// The number in the format, or `None` if it isn't a valid number. `country` says where a number
 /// without `+` is from.
 pub fn format(number: &str, country: Option<&str>, format: Format) -> Result<Option<String>, Error> {
@@ -46,7 +146,7 @@ pub fn format(number: &str, country: Option<&str>, format: Format) -> Result<Opt
     };
     Ok(parse(number, region)
         .filter(|parsed| region_of(parsed).is_some())
-        .map(|parsed| parsed.format().mode(mode).to_string()))
+        .map(|parsed| parsed.format_with(&DATABASE).mode(mode).to_string()))
 }
 
 /// The alpha-2 code of the country a number written with `+` belongs to.
@@ -54,7 +154,7 @@ pub fn country_of(number: &str) -> Option<String> {
     if number.len() > MAX_LENGTH {
         return None;
     }
-    let parsed = phonenumber::parse(None, number).ok()?;
+    let parsed = phonenumber::parse_with(&DATABASE, None, number).ok()?;
     region_of(&parsed).filter(|region| *region != "001").map(str::to_string)
 }
 
@@ -65,13 +165,13 @@ fn parse(number: &str, region: country::Id) -> Option<PhoneNumber> {
     if number.len() > MAX_LENGTH {
         return None;
     }
-    let parsed = phonenumber::parse(Some(region), number).ok();
+    let parsed = phonenumber::parse_with(&DATABASE, Some(region), number).ok();
     if parsed.as_ref().is_some_and(|parsed| region_of(parsed).is_some()) || number.trim_start().starts_with('+') {
         return parsed;
     }
     let digits: String = number.chars().filter(char::is_ascii_digit).collect();
     let code = DATABASE.by_id(region.as_ref())?.country_code();
-    phonenumber::parse(Some(region), format!("+{code}{digits}"))
+    phonenumber::parse_with(&DATABASE, Some(region), format!("+{code}{digits}"))
         .ok()
         .filter(|whole| valid_for(whole, region.as_ref()))
         .or(parsed)
@@ -99,6 +199,46 @@ fn valid_for(number: &PhoneNumber, region: &str) -> bool {
     DATABASE.by_id(region).is_some_and(|meta| {
         meta.country_code() == number.code().value() && known_type(meta, &number.national().to_string())
     })
+}
+
+/// What kind of number the national number is in the region, worked out as libphonenumber's
+/// `getNumberType` does.
+fn kind(meta: &Metadata, national: &str) -> Kind {
+    let descriptors = meta.descriptors();
+    if !matches(descriptors.general(), national) {
+        return Kind::Unknown;
+    }
+    let is = |descriptor: Option<&Descriptor>| descriptor.is_some_and(|descriptor| matches(descriptor, national));
+    if [
+        descriptors.premium_rate(),
+        descriptors.toll_free(),
+        descriptors.shared_cost(),
+        descriptors.voip(),
+        descriptors.personal_number(),
+    ]
+    .into_iter()
+    .any(is)
+    {
+        return Kind::Other;
+    }
+    if is(descriptors.pager()) {
+        return Kind::Pager;
+    }
+    if is(descriptors.uan()) || is(descriptors.voicemail()) {
+        return Kind::Other;
+    }
+    let same = descriptors
+        .fixed_line()
+        .zip(descriptors.mobile())
+        .is_some_and(|(fixed, mobile)| fixed.national_number().as_str() == mobile.national_number().as_str());
+    if is(descriptors.fixed_line()) {
+        return if same || is(descriptors.mobile()) { Kind::FixedLineOrMobile } else { Kind::FixedLine };
+    }
+    // libphonenumber doesn't check the mobile pattern again when it is the fixed-line one.
+    if !same && is(descriptors.mobile()) {
+        return Kind::Mobile;
+    }
+    Kind::Unknown
 }
 
 /// Whether the national number fully matches the region's general pattern and one of its types.
@@ -196,6 +336,54 @@ mod tests {
         assert_eq!(is_valid("01624 123456", Some("IM")), Ok(false));
         // A Rwandan number that starts with Rwanda's calling code.
         assert_eq!(format("250 123 456", Some("RW"), Format::E164), Ok(Some("+250250123456".into())));
+    }
+
+    #[test]
+    fn the_embedded_phone_data_is_the_shared_one() {
+        let dir = concat!(env!("CARGO_MANIFEST_DIR"), "/../data/phone/");
+        // Only the repository has data/phone/; a published crate doesn't.
+        for (name, embedded) in [
+            ("PhoneNumberMetadata.xml", include_str!("../phone/PhoneNumberMetadata.xml")),
+            ("carriers.txt", include_str!("../phone/carriers.txt")),
+            ("VERSION", include_str!("../phone/VERSION")),
+        ] {
+            if let Ok(shared) = std::fs::read_to_string(format!("{dir}{name}")) {
+                assert!(embedded == shared, "copy data/phone/{name} to rust/phone/{name}");
+            }
+        }
+    }
+
+    #[test]
+    fn it_tells_a_mobile_number_from_a_landline() {
+        assert_eq!(is_mobile("0712 345678", Some("KE")), Ok(true));
+        assert_eq!(is_mobile("0182 123456", Some("KE")), Ok(true));
+        assert_eq!(is_mobile("020 2012345", Some("KE")), Ok(false));
+        assert_eq!(is_mobile("0800 223456", Some("KE")), Ok(false));
+        assert_eq!(is_mobile("0190 123456", Some("KE")), Ok(false));
+    }
+
+    #[test]
+    fn a_number_the_data_does_not_know_yet_can_still_have_a_mobile_length() {
+        assert_eq!(is_valid("0190 123456", Some("KE")), Ok(false));
+        assert_eq!(has_mobile_length("0190 123456", Some("KE")), Ok(true));
+        assert_eq!(has_mobile_length("0712 3456", Some("KE")), Ok(false));
+        assert_eq!(has_mobile_length("+44 7400 123456", Some("KE")), Ok(false));
+    }
+
+    #[test]
+    fn it_names_the_carrier_a_number_was_given_to() {
+        assert_eq!(carrier("0712345678", Some("KE"), None), Ok(Some("Safaricom".into())));
+        assert_eq!(carrier("0182 123456", Some("KE"), None), Ok(Some("Safaricom".into())));
+        assert_eq!(carrier("0733 123456", Some("KE"), Some("en_KE")), Ok(Some("Airtel".into())));
+        assert_eq!(carrier("020 2012345", Some("KE"), None), Ok(None));
+        assert_eq!(carrier("0190 123456", Some("KE"), None), Ok(None));
+    }
+
+    #[test]
+    fn a_carrier_name_missing_in_a_language_is_given_in_english() {
+        // There is no Swahili file, so English; Chinese never falls back.
+        assert_eq!(carrier("0712345678", Some("KE"), Some("sw")), Ok(Some("Safaricom".into())));
+        assert_eq!(carrier("0712345678", Some("KE"), Some("zh")), Ok(None));
     }
 
     #[test]

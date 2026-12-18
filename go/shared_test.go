@@ -45,19 +45,13 @@ func TestAmountsAreWrittenAsPythonDecimalWritesThem(t *testing.T) {
 	}
 }
 
-// Countries whose numbers the Go port writes differently, because its copy of Google's metadata
-// is older than PHP's: how it groups their digits, and carriers renamed since. Remove one when the
-// port catches up.
-var (
-	olderFormats  = map[string]bool{"AR": true, "FO": true, "NO": true, "SJ": true}
-	olderCarriers = map[string]bool{"AC": true, "BF": true, "GH": true, "RW": true, "TT": true}
-)
-
 func TestPhoneNumbersMatchLibphonenumber(t *testing.T) {
 	var cases []struct {
 		Number        string  `json:"number"`
 		Country       string  `json:"country"`
 		Valid         bool    `json:"valid"`
+		Mobile        bool    `json:"mobile"`
+		MobileLength  bool    `json:"mobile_length"`
 		E164          string  `json:"e164"`
 		International string  `json:"international"`
 		National      string  `json:"national"`
@@ -70,11 +64,17 @@ func TestPhoneNumbersMatchLibphonenumber(t *testing.T) {
 		if valid, err := IsValidPhone(c.Number, c.Country); err != nil || valid != c.Valid {
 			t.Errorf("%s in %s: valid %v %v", c.Number, c.Country, valid, err)
 		}
+		if mobile, err := IsMobilePhone(c.Number, c.Country); err != nil || mobile != c.Mobile {
+			t.Errorf("%s in %s: mobile %v %v", c.Number, c.Country, mobile, err)
+		}
+		if length, err := HasMobilePhoneLength(c.Number, c.Country); err != nil || length != c.MobileLength {
+			t.Errorf("%s in %s: mobile length %v %v", c.Number, c.Country, length, err)
+		}
 		if c.E164 == "" {
 			continue
 		}
 		for format, want := range map[Format]string{E164: c.E164, International: c.International, National: c.National, RFC3966: c.RFC3966} {
-			if got, _ := FormatPhone(c.Number, c.Country, format); got != want && !(olderFormats[c.Country] && format != E164) {
+			if got, _ := FormatPhone(c.Number, c.Country, format); got != want {
 				t.Errorf("%s in %s: %q, want %q", c.Number, c.Country, got, want)
 			}
 		}
@@ -85,7 +85,7 @@ func TestPhoneNumbersMatchLibphonenumber(t *testing.T) {
 		if c.Carrier != nil {
 			want = *c.Carrier
 		}
-		if got, _ := Carrier(c.Number, c.Country, ""); got != want && !olderCarriers[c.Country] {
+		if got, _ := Carrier(c.Number, c.Country, ""); got != want {
 			t.Errorf("%s in %s: carrier %q, want %q", c.Number, c.Country, got, want)
 		}
 	}
