@@ -1,6 +1,5 @@
 # The Composer package is the PHP code, the list and the flags. Go and Rust are published from
 # go/ and rust/ on their own.
-/.github export-ignore
 /.gitattributes export-ignore
 /.gitignore export-ignore
 /e2e export-ignore
