@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.3.1 (2026-12-18)
 
 - `hasMobileLength` no longer counts a trunk prefix such as Tanzania's 0 when a number is too short or long to be valid, so `0754 12345` isn't taken for a Tanzanian mobile number of a new range. It affected 53 countries, including Tanzania, Uganda and South Sudan, but not Kenya. In Rust `has_mobile_length`, in Go `HasMobilePhoneLength`
 - Tests Tanzania's five mobile networks, a number of a range no one has yet, a landline, a toll-free number and wrong lengths in every language
