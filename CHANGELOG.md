@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- `hasMobileLength` no longer counts a trunk prefix such as Tanzania's 0 when a number is too short or long to be valid, so `0754 12345` isn't taken for a Tanzanian mobile number of a new range. It affected 53 countries, including Tanzania, Uganda and South Sudan, but not Kenya. In Rust `has_mobile_length`, in Go `HasMobilePhoneLength`
+- Tests Tanzania's five mobile networks, a number of a range no one has yet, a landline, a toll-free number and wrong lengths in every language
+
 ## 0.3.0 (2026-12-18)
 
 - Go and Rust answer from the same release of Google's phone data as PHP, libphonenumber-for-php 9.0.45, so they accept the numbers PHP accepts, such as Safaricom's 0180 to 0184. Go uses country-utils' own copy of nyaruka/phonenumbers, built from that data, and Rust loads it instead of its port's older copy

@@ -83,11 +83,17 @@ pub fn has_mobile_length(number: &str, country: Option<&str>) -> Result<bool, Er
     let region = region(country)?;
     let Some(meta) = DATABASE.by_id(region.as_ref()) else { return Ok(false) };
     Ok(parse(number, region).is_some_and(|parsed| {
+        // A number too short or long to be valid keeps a trunk prefix such as Tanzania's 0, as the
+        // parser can't take it off. That prefix is not part of the number's length.
+        let significant = parsed.national().to_string();
+        let length = match meta.national_prefix() {
+            Some(prefix) if prefix.starts_with('0') && significant.starts_with(prefix) => {
+                significant.len() - prefix.len()
+            }
+            _ => significant.len(),
+        };
         parsed.code().value() == meta.country_code()
-            && meta
-                .descriptors()
-                .mobile()
-                .is_some_and(|mobile| mobile.possible_length().contains(&(parsed.national().to_string().len() as u16)))
+            && meta.descriptors().mobile().is_some_and(|mobile| mobile.possible_length().contains(&(length as u16)))
     }))
 }
 

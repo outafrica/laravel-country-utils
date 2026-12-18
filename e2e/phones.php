@@ -36,11 +36,41 @@ const MORE = [
     ['0712 3456', 'KE'],       // too short
     ['0712 3456789', 'KE'],    // too long
     ['+44 7400 123456', 'KE'], // a UK mobile is not Kenyan
-    ['0754 123456', 'TZ'],
+    ['0754 123456', 'TZ'],     // Vodacom
+    ['0744 123456', 'TZ'],     // Vodacom
+    ['0784 123456', 'TZ'],     // Airtel
+    ['0684 123456', 'TZ'],     // Airtel
+    ['0714 123456', 'TZ'],     // Yas, formerly Tigo
+    ['0654 123456', 'TZ'],     // Yas
+    ['0614 123456', 'TZ'],     // Viettel, sold as Halotel
+    ['0734 123456', 'TZ'],     // Tanzania Telecom (TTCL)
+    ['0641 234567', 'TZ'],     // not given to anyone yet: a mobile length, not valid
+    ['+255 754 123 456', 'TZ'],
+    ['022 2123456', 'TZ'],     // a Dar es Salaam landline: valid, not mobile
+    ['0800 123456', 'TZ'],     // toll-free: valid, not mobile
+    ['0754 12345', 'TZ'],      // too short: the 0 must not count towards the length
+    ['0754 1234567', 'TZ'],    // too long
+    ['+254 712 345 678', 'TZ'], // a Kenyan mobile is not Tanzanian
     ['0772 123456', 'UG'],
+    ['0772 12345', 'UG'],      // too short: the 0 must not count towards the length
     ['0788 123456', 'RW'],
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
+
+/**
+ * The length of the number's significant digits. When a number is too short or long to be valid,
+ * the parser can't take off a trunk prefix such as Tanzania's 0, so it keeps it as a leading zero;
+ * that prefix is not counted.
+ */
+function significantLength(PhoneNumberUtil $util, PhoneNumber $parsed, string $country): int
+{
+    $significant = $util->getNationalSignificantNumber($parsed);
+    $prefix = (string) $util->getMetadataForRegion($country)?->getNationalPrefix();
+
+    return str_starts_with($prefix, '0') && str_starts_with($significant, $prefix)
+        ? strlen($significant) - strlen($prefix)
+        : strlen($significant);
+}
 
 $util = PhoneNumberUtil::getInstance();
 $carriers = PhoneNumberToCarrierMapper::getInstance();
@@ -66,7 +96,7 @@ $case = function (string $number, string $country) use ($util, $carriers, $parse
         'mobile' => $valid && in_array($util->getNumberType($parsed), [PhoneNumberType::MOBILE, PhoneNumberType::FIXED_LINE_OR_MOBILE], true),
         'mobile_length' => $parsed !== null
             && $parsed->getCountryCode() === $util->getCountryCodeForRegion($country)
-            && in_array(strlen($util->getNationalSignificantNumber($parsed)), $lengths, true),
+            && in_array(significantLength($util, $parsed, $country), $lengths, true),
     ];
     if ($parsed === null || ! $util->isValidNumber($parsed)) {
         return $case;

@@ -105,7 +105,13 @@ func HasMobilePhoneLength(number, country string) (bool, error) {
 	if len(lengths) == 0 {
 		lengths = meta.GetGeneralDesc().GetPossibleLength()
 	}
-	length := int32(len(phonenumbers.GetNationalSignificantNumber(parsed)))
+	// A number too short or long to be valid keeps a trunk prefix such as Tanzania's 0, as the
+	// parser can't take it off. That prefix is not part of the number's length.
+	significant := phonenumbers.GetNationalSignificantNumber(parsed)
+	length := int32(len(significant))
+	if prefix := meta.GetNationalPrefix(); strings.HasPrefix(prefix, "0") && strings.HasPrefix(significant, prefix) {
+		length -= int32(len(prefix))
+	}
 	for _, l := range lengths {
 		if l == length {
 			return true, nil
