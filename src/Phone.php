@@ -88,8 +88,15 @@ class Phone
             return false;
         }
         $lengths = $mobile->getPossibleLength() ?: $general->getPossibleLength();
+        // A number too short or long to be valid keeps a trunk prefix such as Tanzania's 0, as the
+        // parser can't take it off. That prefix is not part of the number's length.
+        $significant = $this->util->getNationalSignificantNumber($parsed);
+        $prefix = (string) $metadata->getNationalPrefix();
+        $length = str_starts_with($prefix, '0') && str_starts_with($significant, $prefix)
+            ? strlen($significant) - strlen($prefix)
+            : strlen($significant);
 
-        return in_array(strlen($this->util->getNationalSignificantNumber($parsed)), $lengths, true);
+        return in_array($length, $lengths, true);
     }
 
     /**
