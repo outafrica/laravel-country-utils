@@ -306,8 +306,10 @@ func parsePossibleLengthStringToSet(possibleLengthString string) map[int32]bool 
 			if len(minMax) != 2 {
 				panic(fmt.Sprintf("Ranges must have exactly one - character: missing for %s.", possibleLengthString))
 			}
-			min, _ := strconv.Atoi(minMax[0])
-			max, _ := strconv.Atoi(minMax[1])
+			// laravel-country-utils: parsed as 32-bit numbers, the type they are kept as.
+			min64, _ := strconv.ParseInt(minMax[0], 10, 32)
+			max64, _ := strconv.ParseInt(minMax[1], 10, 32)
+			min, max := int32(min64), int32(max64)
 
 			// We don't even accept [6-7] since we prefer the shorter 6,7 variant; for a range to be in
 			// use the hyphen needs to replace at least one digit.
@@ -316,10 +318,10 @@ func parsePossibleLengthStringToSet(possibleLengthString string) map[int32]bool 
 			}
 
 			for j := min; j <= max; j++ {
-				lengthSet[int32(j)] = true
+				lengthSet[j] = true
 			}
 		} else {
-			length, _ := strconv.Atoi(lengthSubstring)
+			length, _ := strconv.ParseInt(lengthSubstring, 10, 32)
 			lengthSet[int32(length)] = true
 		}
 	}

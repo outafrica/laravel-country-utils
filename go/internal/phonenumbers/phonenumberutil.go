@@ -2348,7 +2348,8 @@ func maybeExtractCountryCode(
 			return 0, ErrTooShortAfterIDD
 		}
 		potentialCountryCode := extractCountryCode(fullNumber, nationalNumber)
-		if potentialCountryCode != 0 {
+		// laravel-country-utils: a country code has at most three digits; the bound says so.
+		if potentialCountryCode > 0 && potentialCountryCode <= 999 {
 			phoneNumber.CountryCode = proto.Int32(int32(potentialCountryCode))
 			return potentialCountryCode, nil
 		}

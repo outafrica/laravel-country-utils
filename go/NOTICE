@@ -13,6 +13,7 @@ Go phone code
   go/internal/phonenumbers/ is a copy of nyaruka/phonenumbers v1.8.1, Copyright Trey Tacon and
   Nyaruka, under the MIT licence (go/internal/phonenumbers/LICENSE). Changes: its protobuf
   package is renamed countryutils.phonenumbers, it embeds only the number and region data,
-  countryutils.go and cmd/builddata are added, and its national prefix formatting reads the
-  rule's $1 as the format's first group, as Google's code does.
+  countryutils.go and cmd/builddata are added, its national prefix formatting reads the
+  rule's $1 as the format's first group, as Google's code does, and its number parsing bounds
+  three integer conversions to 32 bits.
   https://github.com/nyaruka/phonenumbers
