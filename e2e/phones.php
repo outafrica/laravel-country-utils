@@ -321,6 +321,15 @@ const MORE = [
     ['90 12 34 5', 'TG'],      // a digit short
     ['90 12 34 567', 'TG'],    // too long
     ['+227 96 12 34 56', 'TG'], // a Nigerien mobile is not from Togo
+    ['01 96 12 34 56', 'BJ'],  // MTN
+    ['01 94 12 34 56', 'BJ'],  // Moov
+    ['01 40 12 34 56', 'BJ'],  // Celtiis
+    ['01 30 12 34 56', 'BJ'],  // not a valid range
+    ['96 12 34 56', 'BJ'],     // the old eight-digit form, without 01, is no longer valid
+    ['+229 01 96 12 34 56', 'BJ'], // the leading 01 stays after +229
+    ['01 96 12 34 5', 'BJ'],   // a digit short
+    ['01 96 12 34 567', 'BJ'], // too long
+    ['+228 99 12 34 56', 'BJ'], // a Togolese mobile is not from Benin
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
