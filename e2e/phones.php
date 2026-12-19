@@ -110,6 +110,18 @@ const MORE = [
     ['0912 345 67', 'SS'],     // too short: the 0 doesn't count
     ['0912 345 6789', 'SS'],   // too long
     ['+256 772 123 456', 'SS'], // a Ugandan mobile is not South Sudanese
+    ['0812 345 678', 'CD'],    // Vodacom
+    ['0822 345 678', 'CD'],    // Vodacom
+    ['0842 345 678', 'CD'],    // Orange
+    ['0892 345 678', 'CD'],    // Orange
+    ['0972 345 678', 'CD'],    // Airtel
+    ['0992 345 678', 'CD'],    // Airtel
+    ['0902 345 678', 'CD'],    // Africell
+    ['0932 345 678', 'CD'],    // not given to anyone yet: a mobile length, not valid
+    ['+243 812 345 678', 'CD'],
+    ['0812 345 67', 'CD'],     // too short: the 0 doesn't count
+    ['0812 345 6789', 'CD'],   // too long
+    ['+250 788 123 456', 'CD'], // a Rwandan mobile is not Congolese
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
