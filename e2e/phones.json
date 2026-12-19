@@ -16373,6 +16373,105 @@
         "carrier": "Vodacom"
     },
     {
+        "number": "033 12 345 67",
+        "country": "MG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+261331234567",
+        "international": "+261 33 12 345 67",
+        "national": "033 12 345 67",
+        "rfc3966": "tel:+261-33-12-345-67",
+        "country_of": "MG",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "034 12 345 67",
+        "country": "MG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+261341234567",
+        "international": "+261 34 12 345 67",
+        "national": "034 12 345 67",
+        "rfc3966": "tel:+261-34-12-345-67",
+        "country_of": "MG",
+        "carrier": "Yas"
+    },
+    {
+        "number": "037 12 345 67",
+        "country": "MG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+261371234567",
+        "international": "+261 37 12 345 67",
+        "national": "037 12 345 67",
+        "rfc3966": "tel:+261-37-12-345-67",
+        "country_of": "MG",
+        "carrier": "Orange"
+    },
+    {
+        "number": "038 12 345 67",
+        "country": "MG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+261381234567",
+        "international": "+261 38 12 345 67",
+        "national": "038 12 345 67",
+        "rfc3966": "tel:+261-38-12-345-67",
+        "country_of": "MG",
+        "carrier": "Yas"
+    },
+    {
+        "number": "031 12 345 67",
+        "country": "MG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+261 34 12 345 67",
+        "country": "MG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+261341234567",
+        "international": "+261 34 12 345 67",
+        "national": "034 12 345 67",
+        "rfc3966": "tel:+261-34-12-345-67",
+        "country_of": "MG",
+        "carrier": "Yas"
+    },
+    {
+        "number": "034 12 345 6",
+        "country": "MG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "034 12 345 678",
+        "country": "MG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+263 77 123 4567",
+        "country": "MG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+263771234567",
+        "international": "+263 77 123 4567",
+        "national": "077 123 4567",
+        "rfc3966": "tel:+263-77-123-4567",
+        "country_of": "ZW",
+        "carrier": "Econet"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
