@@ -17978,6 +17978,138 @@
         "carrier": "Moov"
     },
     {
+        "number": "6 77 12 34 56",
+        "country": "CM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+237677123456",
+        "international": "+237 6 77 12 34 56",
+        "national": "6 77 12 34 56",
+        "rfc3966": "tel:+237-6-77-12-34-56",
+        "country_of": "CM",
+        "carrier": "MTN Cameroon"
+    },
+    {
+        "number": "6 53 12 34 56",
+        "country": "CM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+237653123456",
+        "international": "+237 6 53 12 34 56",
+        "national": "6 53 12 34 56",
+        "rfc3966": "tel:+237-6-53-12-34-56",
+        "country_of": "CM",
+        "carrier": "MTN Cameroon"
+    },
+    {
+        "number": "6 55 12 34 56",
+        "country": "CM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+237655123456",
+        "international": "+237 6 55 12 34 56",
+        "national": "6 55 12 34 56",
+        "rfc3966": "tel:+237-6-55-12-34-56",
+        "country_of": "CM",
+        "carrier": "Orange"
+    },
+    {
+        "number": "6 99 12 34 56",
+        "country": "CM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+237699123456",
+        "international": "+237 6 99 12 34 56",
+        "national": "6 99 12 34 56",
+        "rfc3966": "tel:+237-6-99-12-34-56",
+        "country_of": "CM",
+        "carrier": "Orange"
+    },
+    {
+        "number": "6 85 12 34 56",
+        "country": "CM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+237685123456",
+        "international": "+237 6 85 12 34 56",
+        "national": "6 85 12 34 56",
+        "rfc3966": "tel:+237-6-85-12-34-56",
+        "country_of": "CM",
+        "carrier": "NEXTTEL"
+    },
+    {
+        "number": "6 20 12 34 56",
+        "country": "CM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+237620123456",
+        "international": "+237 6 20 12 34 56",
+        "national": "6 20 12 34 56",
+        "rfc3966": "tel:+237-6-20-12-34-56",
+        "country_of": "CM",
+        "carrier": "Camtel"
+    },
+    {
+        "number": "5 12 34 56 78",
+        "country": "CM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "77 12 34 56",
+        "country": "CM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+237 6 77 12 34 56",
+        "country": "CM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+237677123456",
+        "international": "+237 6 77 12 34 56",
+        "national": "6 77 12 34 56",
+        "rfc3966": "tel:+237-6-77-12-34-56",
+        "country_of": "CM",
+        "carrier": "MTN Cameroon"
+    },
+    {
+        "number": "6 77 12 34 5",
+        "country": "CM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "6 77 12 34 567",
+        "country": "CM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+229 01 96 12 34 56",
+        "country": "CM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2290196123456",
+        "international": "+229 01 96 12 34 56",
+        "national": "01 96 12 34 56",
+        "rfc3966": "tel:+229-01-96-12-34-56",
+        "country_of": "BJ",
+        "carrier": "MTN"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

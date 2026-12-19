@@ -330,6 +330,18 @@ const MORE = [
     ['01 96 12 34 5', 'BJ'],   // a digit short
     ['01 96 12 34 567', 'BJ'], // too long
     ['+228 99 12 34 56', 'BJ'], // a Togolese mobile is not from Benin
+    ['6 77 12 34 56', 'CM'],   // MTN Cameroon
+    ['6 53 12 34 56', 'CM'],   // MTN Cameroon: 650 to 654
+    ['6 55 12 34 56', 'CM'],   // Orange: 655 to 659, in the same 65 block
+    ['6 99 12 34 56', 'CM'],   // Orange
+    ['6 85 12 34 56', 'CM'],   // NEXTTEL
+    ['6 20 12 34 56', 'CM'],   // Camtel
+    ['5 12 34 56 78', 'CM'],   // not a valid range
+    ['77 12 34 56', 'CM'],     // the old eight-digit form, without 6, is no longer valid
+    ['+237 6 77 12 34 56', 'CM'], // no trunk 0: the same nine digits after +237
+    ['6 77 12 34 5', 'CM'],    // a digit short
+    ['6 77 12 34 567', 'CM'],  // too long
+    ['+229 01 96 12 34 56', 'CM'], // a Beninese mobile is not from Cameroon
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
