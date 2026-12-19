@@ -297,6 +297,14 @@ const MORE = [
     ['76 12 34 5', 'BF'],      // a digit short
     ['76 12 34 567', 'BF'],    // too long
     ['+223 76 12 34 56', 'BF'], // a Malian mobile is not from Burkina Faso
+    ['620 12 34 56', 'GN'],    // Orange
+    ['661 23 45 67', 'GN'],    // Areeba (MTN)
+    ['655 12 34 56', 'GN'],    // Cellcom
+    ['500 12 34 56', 'GN'],    // not a valid range
+    ['+224 620 12 34 56', 'GN'], // no trunk 0: the same nine digits after +224
+    ['620 12 34 5', 'GN'],     // a digit short
+    ['620 12 34 567', 'GN'],   // too long
+    ['+226 76 12 34 56', 'GN'], // a Burkinabè mobile is not from Guinea
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
