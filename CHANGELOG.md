@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.0 (2026-12-19)
 
 - Gives each country its continent and region, the United Nations' M49 groups, such as Africa and Eastern Africa, and lists the countries of a continent or region. In PHP `$country->continent`, `$country->region`, `Countries::continents()`, `regions()`, `inContinent()` and `inRegion()`; in Rust `continents`, `regions`, `in_continent` and `in_region`; in Go `Continents`, `Regions`, `InContinent` and `InRegion`
 - A new migration adds `continent` and `region` columns to the countries table, and `country-utils:seed` fills them. Run `php artisan country-utils:publish` and `php artisan migrate`, then seed again
