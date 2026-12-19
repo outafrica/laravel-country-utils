@@ -255,6 +255,15 @@ const MORE = [
     ['076 123 45', 'SL'],      // a digit short
     ['076 123 4567', 'SL'],    // too long
     ['+231 77 123 4567', 'SL'], // a Liberian mobile is not from Sierra Leone
+    ['770 1234', 'GM'],        // Africell
+    ['310 1234', 'GM'],        // QCell
+    ['990 1234', 'GM'],        // Gamcel
+    ['610 1234', 'GM'],        // Comium
+    ['800 1234', 'GM'],        // a fixed line, not a mobile
+    ['+220 770 1234', 'GM'],   // no trunk 0: the same seven digits after +220
+    ['770 123', 'GM'],         // a digit short
+    ['770 12345', 'GM'],       // too long
+    ['+232 76 123 456', 'GM'], // a Sierra Leonean mobile is not from The Gambia
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
