@@ -17713,6 +17713,92 @@
         "carrier": "Orange"
     },
     {
+        "number": "96 12 34 56",
+        "country": "NE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22796123456",
+        "international": "+227 96 12 34 56",
+        "national": "96 12 34 56",
+        "rfc3966": "tel:+227-96-12-34-56",
+        "country_of": "NE",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "90 12 34 56",
+        "country": "NE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22790123456",
+        "international": "+227 90 12 34 56",
+        "national": "90 12 34 56",
+        "rfc3966": "tel:+227-90-12-34-56",
+        "country_of": "NE",
+        "carrier": "Orange"
+    },
+    {
+        "number": "94 12 34 56",
+        "country": "NE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22794123456",
+        "international": "+227 94 12 34 56",
+        "national": "94 12 34 56",
+        "rfc3966": "tel:+227-94-12-34-56",
+        "country_of": "NE",
+        "carrier": "Moov"
+    },
+    {
+        "number": "30 12 34 56",
+        "country": "NE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+227 96 12 34 56",
+        "country": "NE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22796123456",
+        "international": "+227 96 12 34 56",
+        "national": "96 12 34 56",
+        "rfc3966": "tel:+227-96-12-34-56",
+        "country_of": "NE",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "96 12 34 5",
+        "country": "NE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "96 12 34 567",
+        "country": "NE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+223 76 12 34 56",
+        "country": "NE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+22376123456",
+        "international": "+223 76 12 34 56",
+        "national": "76 12 34 56",
+        "rfc3966": "tel:+223-76-12-34-56",
+        "country_of": "ML",
+        "carrier": "Orange"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
