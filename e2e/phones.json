@@ -17363,6 +17363,92 @@
         "carrier": "Africell"
     },
     {
+        "number": "07 07 12 34 56",
+        "country": "CI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2250707123456",
+        "international": "+225 07 07 12 3456",
+        "national": "07 07 12 3456",
+        "rfc3966": "tel:+225-07-07-12-3456",
+        "country_of": "CI",
+        "carrier": "Orange"
+    },
+    {
+        "number": "05 05 12 34 56",
+        "country": "CI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2250505123456",
+        "international": "+225 05 05 12 3456",
+        "national": "05 05 12 3456",
+        "rfc3966": "tel:+225-05-05-12-3456",
+        "country_of": "CI",
+        "carrier": "MTN"
+    },
+    {
+        "number": "01 01 12 34 56",
+        "country": "CI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2250101123456",
+        "international": "+225 01 01 12 3456",
+        "national": "01 01 12 3456",
+        "rfc3966": "tel:+225-01-01-12-3456",
+        "country_of": "CI",
+        "carrier": "Moov"
+    },
+    {
+        "number": "09 01 12 34 56",
+        "country": "CI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+225 07 07 12 34 56",
+        "country": "CI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2250707123456",
+        "international": "+225 07 07 12 3456",
+        "national": "07 07 12 3456",
+        "rfc3966": "tel:+225-07-07-12-3456",
+        "country_of": "CI",
+        "carrier": "Orange"
+    },
+    {
+        "number": "07 07 12 34 5",
+        "country": "CI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "07 07 12 34 567",
+        "country": "CI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+221 77 123 45 67",
+        "country": "CI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+221771234567",
+        "international": "+221 77 123 45 67",
+        "national": "77 123 45 67",
+        "rfc3966": "tel:+221-77-123-45-67",
+        "country_of": "SN",
+        "carrier": "Orange"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
