@@ -16565,6 +16565,105 @@
         "carrier": "Yas"
     },
     {
+        "number": "7812 3456",
+        "country": "SZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26878123456",
+        "international": "+268 7812 3456",
+        "national": "7812 3456",
+        "rfc3966": "tel:+268-7812-3456",
+        "country_of": "SZ",
+        "carrier": "Swazi MTN"
+    },
+    {
+        "number": "7912 3456",
+        "country": "SZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26879123456",
+        "international": "+268 7912 3456",
+        "national": "7912 3456",
+        "rfc3966": "tel:+268-7912-3456",
+        "country_of": "SZ",
+        "carrier": "Eswatini Mobile"
+    },
+    {
+        "number": "7512 3456",
+        "country": "SZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26875123456",
+        "international": "+268 7512 3456",
+        "national": "7512 3456",
+        "rfc3966": "tel:+268-7512-3456",
+        "country_of": "SZ",
+        "carrier": "Eswatini Mobile"
+    },
+    {
+        "number": "7712 3456",
+        "country": "SZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26877123456",
+        "international": "+268 7712 3456",
+        "national": "7712 3456",
+        "rfc3966": "tel:+268-7712-3456",
+        "country_of": "SZ",
+        "carrier": "SPTC"
+    },
+    {
+        "number": "7412 3456",
+        "country": "SZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+268 7612 3456",
+        "country": "SZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26876123456",
+        "international": "+268 7612 3456",
+        "national": "7612 3456",
+        "rfc3966": "tel:+268-7612-3456",
+        "country_of": "SZ",
+        "carrier": "Swazi MTN"
+    },
+    {
+        "number": "7812 345",
+        "country": "SZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "7812 34567",
+        "country": "SZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+266 5812 3456",
+        "country": "SZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+26658123456",
+        "international": "+266 5812 3456",
+        "national": "5812 3456",
+        "rfc3966": "tel:+266-5812-3456",
+        "country_of": "LS",
+        "carrier": "Vodacom Lesotho (Pty) Ltd"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
