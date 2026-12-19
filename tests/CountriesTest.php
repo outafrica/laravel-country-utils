@@ -114,4 +114,15 @@ class CountriesTest extends TestCase
         $this->assertSame('Kenya', CountriesFacade::get('KE')->name);
         $this->assertSame(url('flags/ke.svg'), CountriesFacade::get('KE')->flagUrl());
     }
+
+    #[Test]
+    public function the_facade_lists_a_regions_countries_and_names_a_wrong_region(): void
+    {
+        $this->assertSame('KE', array_key_first(array_filter(CountriesFacade::inRegion('Eastern Africa'), fn ($country) => $country->iso2 === 'KE')));
+        $this->assertSame(['Africa', 'Americas', 'Asia', 'Europe', 'Oceania'], CountriesFacade::continents());
+
+        $this->expectException(InvalidArgumentException::class);
+        $this->expectExceptionMessage('There is no region called `Sub-Saharan Africa`.');
+        CountriesFacade::inRegion('Sub-Saharan Africa');
+    }
 }

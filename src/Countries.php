@@ -57,6 +57,86 @@ class Countries
     }
 
     /**
+     * The continents, UN M49's regions, in alphabetical order: Africa, Americas, Asia, Europe and
+     * Oceania.
+     *
+     * @return list<string>
+     */
+    public function continents(): array
+    {
+        return $this->names(fn (Country $country) => $country->continent);
+    }
+
+    /**
+     * The regions, alphabetically: all of them, or a continent's, such as "Eastern Africa" for
+     * Africa.
+     *
+     * @return list<string>
+     *
+     * @throws InvalidArgumentException for a continent that isn't one
+     */
+    public function regions(?string $continent = null): array
+    {
+        $countries = $continent === null ? $this->all() : $this->inContinent($continent);
+
+        return $this->names(fn (Country $country) => $country->region, $countries);
+    }
+
+    /**
+     * The countries of a continent, such as "Africa", in any case, keyed by alpha-2 code in the
+     * order of the list.
+     *
+     * @return array<string, Country>
+     *
+     * @throws InvalidArgumentException for a continent that isn't one
+     */
+    public function inContinent(string $continent): array
+    {
+        return $this->within('continent', $continent, fn (Country $country) => $country->continent);
+    }
+
+    /**
+     * The countries of a region, such as "Eastern Africa", in any case, keyed by alpha-2 code in
+     * the order of the list.
+     *
+     * @return array<string, Country>
+     *
+     * @throws InvalidArgumentException for a region that isn't one
+     */
+    public function inRegion(string $region): array
+    {
+        return $this->within('region', $region, fn (Country $country) => $country->region);
+    }
+
+    /**
+     * @param  callable(Country): string  $name
+     * @param  array<string, Country>|null  $countries
+     * @return list<string>
+     */
+    private function names(callable $name, ?array $countries = null): array
+    {
+        $names = array_values(array_unique(array_map($name, array_values($countries ?? $this->all()))));
+        sort($names, SORT_STRING);
+
+        return $names;
+    }
+
+    /**
+     * @param  callable(Country): string  $name
+     * @return array<string, Country>
+     */
+    private function within(string $kind, string $wanted, callable $name): array
+    {
+        $key = strtolower(trim($wanted));
+        $found = array_filter($this->all(), fn (Country $country) => strtolower($name($country)) === $key);
+        if ($found === []) {
+            throw new InvalidArgumentException("There is no {$kind} called `{$wanted}`.");
+        }
+
+        return $found;
+    }
+
+    /**
      * The ISO 4217 minor units of a currency that a country in the list uses, such as 0 for
      * "JPY", or null for any other code.
      */
@@ -81,10 +161,11 @@ class Countries
 
         $countries = [];
         foreach ($rows as $row) {
-            /** @var array{iso2: string, iso3: string, name: string, phone_code: string, calling_code: string, currency_code: string, currency_name: string, currency_decimals: int, flag: string} $row */
+            /** @var array{iso2: string, iso3: string, name: string, phone_code: string, calling_code: string, currency_code: string, currency_name: string, currency_decimals: int, continent: string, region: string, flag: string} $row */
             $country = new Country(
                 $row['iso2'], $row['iso3'], $row['name'], $row['phone_code'], $row['calling_code'],
                 $row['currency_code'], $row['currency_name'], $row['currency_decimals'], $row['flag'],
+                $row['continent'], $row['region'],
             );
             $countries[$country->iso2] = $country;
             $this->alpha3[$country->iso3] = $country->iso2;

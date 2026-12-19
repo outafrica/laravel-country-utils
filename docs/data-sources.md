@@ -32,3 +32,22 @@ length for its country that the data doesn't know yet answers with a warning, ne
   2026, CA/SRM/S&N/NNP/DEC/2026). The regulator's own plan, but slower than Google's data: on
   2026-12-18 it didn't yet list Safaricom's 0180 to 0184. Using regulators' plans would also mean
   keeping our own ranges for every country. Not used (maintainer, 2026-12-18).
+
+## Continents and regions: the UN's M49
+
+- **Status:** approved by the maintainer, 2026-12-19.
+- **What:** the United Nations Statistics Division's Standard country or area codes for statistical
+  use (M49), as its overview table shows them
+  (https://unstats.un.org/unsd/methodology/m49/overview/). A country's continent is M49's region
+  (Africa, Americas, Asia, Europe, Oceania); its region is M49's intermediate region where there is
+  one, such as Eastern Africa or South America, and its sub-region otherwise, such as Northern
+  America or Western Asia.
+- **Not in M49 on their own:** Ascension Island (`AC`) and Tristan da Cunha (`TA`) take Saint
+  Helena's groups, as they are part of Saint Helena, Ascension and Tristan da Cunha; Kosovo (`XK`)
+  takes Serbia's; Taiwan (`TW`) is given Asia and Eastern Asia, where it is.
+- **How it was read:** from the table on that page, on 2026-12-19, into `data/countries.json` and
+  its copies. M49's own files aren't shipped.
+- **Licence:** only the group each country is in is used, with credit to the United Nations
+  Statistics Division here and in the README; none of UNSD's text or files is copied.
+- **Rhythm:** M49's groups rarely change. There is no automatic check; read the table again if UNSD
+  announces a change.

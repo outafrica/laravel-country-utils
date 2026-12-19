@@ -32,6 +32,10 @@ pub struct Country {
     pub currency_name: String,
     /// The currency's ISO 4217 minor units: 2 for `KES`, 0 for `JPY`, 3 for `KWD`.
     pub currency_decimals: u32,
+    /// The UN M49 region: `Africa`, `Americas`, `Asia`, `Europe` or `Oceania`.
+    pub continent: String,
+    /// The most specific UN M49 group, such as `Eastern Africa` or `South America`.
+    pub region: String,
     /// The flag's file name in the package's `public/flags`, such as `ke.svg`.
     pub flag: String,
 }
@@ -58,13 +62,54 @@ pub fn find(code: &str) -> Option<&'static Country> {
     }
 }
 
-/// Why a phone number or amount could not be handled.
+/// The continents, UN M49's regions, in alphabetical order: Africa, Americas, Asia, Europe and
+/// Oceania.
+pub fn continents() -> Vec<&'static str> {
+    names(all().iter(), |country| &country.continent)
+}
+
+/// The regions, alphabetically: all of them, or a continent's, such as `Eastern Africa` for Africa.
+pub fn regions(continent: Option<&str>) -> Result<Vec<&'static str>, Error> {
+    Ok(match continent {
+        None => names(all().iter(), |country| &country.region),
+        Some(continent) => names(in_continent(continent)?.into_iter(), |country| &country.region),
+    })
+}
+
+/// The countries of a continent, such as `Africa`, in any case, in the order of the list.
+pub fn in_continent(continent: &str) -> Result<Vec<&'static Country>, Error> {
+    within(continent, |country| &country.continent).ok_or_else(|| Error::UnknownContinent(continent.to_string()))
+}
+
+/// The countries of a region, such as `Eastern Africa`, in any case, in the order of the list.
+pub fn in_region(region: &str) -> Result<Vec<&'static Country>, Error> {
+    within(region, |country| &country.region).ok_or_else(|| Error::UnknownRegion(region.to_string()))
+}
+
+fn names(countries: impl Iterator<Item = &'static Country>, name: fn(&Country) -> &String) -> Vec<&'static str> {
+    let mut names: Vec<&'static str> = countries.map(|country| name(country).as_str()).collect();
+    names.sort_unstable();
+    names.dedup();
+    names
+}
+
+fn within(wanted: &str, name: fn(&Country) -> &String) -> Option<Vec<&'static Country>> {
+    let key = wanted.trim().to_lowercase();
+    let found: Vec<_> = all().iter().filter(|country| name(country).to_lowercase() == key).collect();
+    (!found.is_empty()).then_some(found)
+}
+
+/// Why a country, phone number or amount could not be found or handled.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum Error {
     /// No country was given, and `COUNTRY_UTILS_DEFAULT_COUNTRY` isn't set.
     NoCountry,
     /// The code is not a country's.
     UnknownCountry(String),
+    /// No country is in a continent of this name.
+    UnknownContinent(String),
+    /// No country is in a region of this name.
+    UnknownRegion(String),
     /// The text is not an ISO 4217 currency code.
     UnknownCurrency(String),
     /// The text is not a number, or is too large.
@@ -78,6 +123,8 @@ impl std::fmt::Display for Error {
         match self {
             Error::NoCountry => write!(f, "give a country, or set {DEFAULT_COUNTRY}"),
             Error::UnknownCountry(code) => write!(f, "there is no country with the code `{code}`"),
+            Error::UnknownContinent(name) => write!(f, "there is no continent called `{name}`"),
+            Error::UnknownRegion(name) => write!(f, "there is no region called `{name}`"),
             Error::UnknownCurrency(code) => write!(f, "`{code}` is not an ISO 4217 currency code"),
             Error::NotANumber(text) => write!(f, "`{text}` is not a number"),
             Error::TooManyDecimals(decimals) => write!(f, "{decimals} decimals is more than 20"),

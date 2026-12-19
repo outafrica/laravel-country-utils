@@ -88,3 +88,44 @@ fn phone_numbers_match_libphonenumber() {
     }
     assert!(wrong.is_empty(), "{} differences:\n{}", wrong.len(), wrong.join("\n"));
 }
+
+#[derive(Deserialize)]
+struct ContinentCase {
+    call: String,
+    name: Option<String>,
+    expected: Option<Vec<String>>,
+    #[serde(default)]
+    error: bool,
+    continent: Option<String>,
+    region: Option<String>,
+}
+
+#[test]
+fn continents_and_regions_are_un_m49s() {
+    let Some(cases) = read::<Vec<ContinentCase>>("continents.json") else { return };
+    let codes = |list: Vec<&laravel_country_utils::Country>| list.iter().map(|c| c.iso2.clone()).collect::<Vec<_>>();
+    let mut wrong = Vec::new();
+    for case in cases {
+        let name = case.name.as_deref();
+        if case.call == "country" {
+            let country = laravel_country_utils::find(name.unwrap()).unwrap();
+            if Some(&country.continent) != case.continent.as_ref() || Some(&country.region) != case.region.as_ref() {
+                wrong.push(format!("{name:?}: {} {}", country.continent, country.region));
+            }
+            continue;
+        }
+        let got: Result<Vec<String>, _> = match case.call.as_str() {
+            "continents" => Ok(laravel_country_utils::continents().into_iter().map(String::from).collect()),
+            "regions" => laravel_country_utils::regions(name).map(|r| r.into_iter().map(String::from).collect()),
+            "in_continent" => laravel_country_utils::in_continent(name.unwrap()).map(codes),
+            "in_region" => laravel_country_utils::in_region(name.unwrap()).map(codes),
+            other => panic!("unknown call {other}"),
+        };
+        match (got, case.error) {
+            (Err(_), true) => {}
+            (Ok(got), false) if Some(&got) == case.expected.as_ref() => {}
+            (got, _) => wrong.push(format!("{} {name:?}: {got:?}", case.call)),
+        }
+    }
+    assert!(wrong.is_empty(), "{}", wrong.join("\n"));
+}
