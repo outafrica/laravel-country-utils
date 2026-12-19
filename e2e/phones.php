@@ -84,6 +84,19 @@ const MORE = [
     ['0788 12345', 'RW'],      // too short: the 0 must not count towards the length
     ['0788 1234567', 'RW'],    // too long
     ['+256 772 123 456', 'RW'], // a Ugandan mobile is not Rwandan
+    ['69 12 34 56', 'BI'],     // Lumitel
+    ['61 12 34 56', 'BI'],     // Lumitel
+    ['79 12 34 56', 'BI'],     // Leo (Econet)
+    ['71 12 34 56', 'BI'],     // Leo
+    ['29 12 34 56', 'BI'],     // Leo
+    ['77 12 34 56', 'BI'],     // Onatel
+    ['75 12 34 56', 'BI'],     // Smart Mobile
+    ['73 12 34 56', 'BI'],     // not given to anyone yet: a mobile length, not valid
+    ['+257 79 12 34 56', 'BI'],
+    ['22 22 12 34', 'BI'],     // a Bujumbura landline: valid, not mobile
+    ['7912 345', 'BI'],        // too short: Burundi has no trunk prefix
+    ['79 12 34 567', 'BI'],    // too long
+    ['+250 788 123 456', 'BI'], // a Rwandan mobile is not Burundian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
