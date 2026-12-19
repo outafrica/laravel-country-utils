@@ -281,6 +281,14 @@ const MORE = [
     ['07 07 12 34 5', 'CI'],   // a digit short
     ['07 07 12 34 567', 'CI'], // too long
     ['+221 77 123 45 67', 'CI'], // a Senegalese mobile is not from Côte d'Ivoire
+    ['76 12 34 56', 'ML'],     // Orange
+    ['66 12 34 56', 'ML'],     // Sotelma (Malitel)
+    ['50 12 34 56', 'ML'],     // Atel (Telecel)
+    ['40 12 34 56', 'ML'],     // a fixed line, not a mobile
+    ['+223 76 12 34 56', 'ML'], // no trunk 0: the same eight digits after +223
+    ['76 12 34 5', 'ML'],      // a digit short
+    ['76 12 34 567', 'ML'],    // too long
+    ['+225 07 07 12 34 56', 'ML'], // an Ivorian mobile is not from Mali
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
