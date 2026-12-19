@@ -155,6 +155,15 @@ const MORE = [
     ['0966 123 45', 'ZM'],     // a digit short
     ['0966 123 4567', 'ZM'],   // too long
     ['+251 911 234 567', 'ZM'], // an Ethiopian mobile is not Zambian
+    ['0888 123 456', 'MW'],    // TNM
+    ['0899 123 456', 'MW'],    // TNM
+    ['0991 234 567', 'MW'],    // Airtel
+    ['0981 234 567', 'MW'],    // Airtel
+    ['0911 234 567', 'MW'],    // not given to anyone yet: a mobile length, not valid
+    ['+265 991 234 567', 'MW'],
+    ['0991 234 56', 'MW'],     // a digit short
+    ['0991 234 5678', 'MW'],   // too long
+    ['+260 966 123 456', 'MW'], // a Zambian mobile is not Malawian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

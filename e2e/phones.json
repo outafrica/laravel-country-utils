@@ -16069,6 +16069,105 @@
         "carrier": "Ethio Telecom"
     },
     {
+        "number": "0888 123 456",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265888123456",
+        "international": "+265 888 12 34 56",
+        "national": "0888 12 34 56",
+        "rfc3966": "tel:+265-888-12-34-56",
+        "country_of": "MW",
+        "carrier": "TNM"
+    },
+    {
+        "number": "0899 123 456",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265899123456",
+        "international": "+265 899 12 34 56",
+        "national": "0899 12 34 56",
+        "rfc3966": "tel:+265-899-12-34-56",
+        "country_of": "MW",
+        "carrier": "TNM"
+    },
+    {
+        "number": "0991 234 567",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265991234567",
+        "international": "+265 991 23 45 67",
+        "national": "0991 23 45 67",
+        "rfc3966": "tel:+265-991-23-45-67",
+        "country_of": "MW",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "0981 234 567",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265981234567",
+        "international": "+265 981 23 45 67",
+        "national": "0981 23 45 67",
+        "rfc3966": "tel:+265-981-23-45-67",
+        "country_of": "MW",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "0911 234 567",
+        "country": "MW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+265 991 234 567",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265991234567",
+        "international": "+265 991 23 45 67",
+        "national": "0991 23 45 67",
+        "rfc3966": "tel:+265-991-23-45-67",
+        "country_of": "MW",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "0991 234 56",
+        "country": "MW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0991 234 5678",
+        "country": "MW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+260 966 123 456",
+        "country": "MW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+260966123456",
+        "international": "+260 96 6123456",
+        "national": "096 6123456",
+        "rfc3966": "tel:+260-96-6123456",
+        "country_of": "ZM",
+        "carrier": "MTN"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
