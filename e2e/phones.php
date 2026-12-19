@@ -183,6 +183,15 @@ const MORE = [
     ['0771 234 56', 'ZW'],     // a digit short
     ['0771 234 5678', 'ZW'],   // too long
     ['+258 84 123 4567', 'ZW'], // a Mozambican mobile is not Zimbabwean
+    ['033 12 345 67', 'MG'],   // Airtel
+    ['034 12 345 67', 'MG'],   // Yas
+    ['037 12 345 67', 'MG'],   // Orange
+    ['038 12 345 67', 'MG'],   // Yas
+    ['031 12 345 67', 'MG'],   // not a mobile range
+    ['+261 34 12 345 67', 'MG'],
+    ['034 12 345 6', 'MG'],    // a digit short
+    ['034 12 345 678', 'MG'],  // too long
+    ['+263 77 123 4567', 'MG'], // a Zimbabwean mobile is not Malagasy
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
