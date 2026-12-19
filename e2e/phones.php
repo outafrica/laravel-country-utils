@@ -313,6 +313,14 @@ const MORE = [
     ['96 12 34 5', 'NE'],      // a digit short
     ['96 12 34 567', 'NE'],    // too long
     ['+223 76 12 34 56', 'NE'], // a Malian mobile is not from Niger
+    ['91 23 45 67', 'TG'],     // Togo Telecom
+    ['99 12 34 56', 'TG'],     // Moov
+    ['70 12 34 56', 'TG'],     // Togo Telecom
+    ['30 12 34 56', 'TG'],     // not a valid range
+    ['+228 99 12 34 56', 'TG'], // no trunk 0: the same eight digits after +228
+    ['90 12 34 5', 'TG'],      // a digit short
+    ['90 12 34 567', 'TG'],    // too long
+    ['+227 96 12 34 56', 'TG'], // a Nigerien mobile is not from Togo
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

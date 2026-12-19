@@ -17799,6 +17799,92 @@
         "carrier": "Orange"
     },
     {
+        "number": "91 23 45 67",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22891234567",
+        "international": "+228 91 23 45 67",
+        "national": "91 23 45 67",
+        "rfc3966": "tel:+228-91-23-45-67",
+        "country_of": "TG",
+        "carrier": "Togo Telecom"
+    },
+    {
+        "number": "99 12 34 56",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22899123456",
+        "international": "+228 99 12 34 56",
+        "national": "99 12 34 56",
+        "rfc3966": "tel:+228-99-12-34-56",
+        "country_of": "TG",
+        "carrier": "Moov"
+    },
+    {
+        "number": "70 12 34 56",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22870123456",
+        "international": "+228 70 12 34 56",
+        "national": "70 12 34 56",
+        "rfc3966": "tel:+228-70-12-34-56",
+        "country_of": "TG",
+        "carrier": "Togo Telecom"
+    },
+    {
+        "number": "30 12 34 56",
+        "country": "TG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+228 99 12 34 56",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22899123456",
+        "international": "+228 99 12 34 56",
+        "national": "99 12 34 56",
+        "rfc3966": "tel:+228-99-12-34-56",
+        "country_of": "TG",
+        "carrier": "Moov"
+    },
+    {
+        "number": "90 12 34 5",
+        "country": "TG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "90 12 34 567",
+        "country": "TG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+227 96 12 34 56",
+        "country": "TG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+22796123456",
+        "international": "+227 96 12 34 56",
+        "national": "96 12 34 56",
+        "rfc3966": "tel:+227-96-12-34-56",
+        "country_of": "NE",
+        "carrier": "Airtel"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
