@@ -342,6 +342,18 @@ const MORE = [
     ['6 77 12 34 5', 'CM'],    // a digit short
     ['6 77 12 34 567', 'CM'],  // too long
     ['+229 01 96 12 34 56', 'CM'], // a Beninese mobile is not from Cameroon
+    ['077 12 34 56', 'GA'],    // Airtel
+    ['074 12 34 56', 'GA'],    // Airtel
+    ['062 12 34 56', 'GA'],    // Libertis
+    ['065 12 34 56', 'GA'],    // Moov: 65, inside Libertis's 6 block
+    ['066 12 34 56', 'GA'],    // Libertis
+    ['050 12 34 56', 'GA'],    // not a valid range
+    ['+241 77 12 34 56', 'GA'], // the trunk 0 is dropped after +241
+    ['+241 077 12 34 56', 'GA'], // and read the same if it is kept
+    ['07 12 34 56', 'GA'],     // the older eight-digit form is still valid: Airtel
+    ['077 12 34 5', 'GA'],     // a digit short, so read as the older form 07 71 23 45
+    ['077 12 34 567', 'GA'],   // too long
+    ['+237 6 77 12 34 56', 'GA'], // a Cameroonian mobile is not from Gabon
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
