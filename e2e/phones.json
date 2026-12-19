@@ -16168,6 +16168,112 @@
         "carrier": "MTN"
     },
     {
+        "number": "84 123 4567",
+        "country": "MZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+258841234567",
+        "international": "+258 84 123 4567",
+        "national": "84 123 4567",
+        "rfc3966": "tel:+258-84-123-4567",
+        "country_of": "MZ",
+        "carrier": "Vodacom"
+    },
+    {
+        "number": "85 123 4567",
+        "country": "MZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+258851234567",
+        "international": "+258 85 123 4567",
+        "national": "85 123 4567",
+        "rfc3966": "tel:+258-85-123-4567",
+        "country_of": "MZ",
+        "carrier": "Vodacom"
+    },
+    {
+        "number": "86 123 4567",
+        "country": "MZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+258861234567",
+        "international": "+258 86 123 4567",
+        "national": "86 123 4567",
+        "rfc3966": "tel:+258-86-123-4567",
+        "country_of": "MZ",
+        "carrier": "Movitel"
+    },
+    {
+        "number": "87 123 4567",
+        "country": "MZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+258871234567",
+        "international": "+258 87 123 4567",
+        "national": "87 123 4567",
+        "rfc3966": "tel:+258-87-123-4567",
+        "country_of": "MZ",
+        "carrier": "Movitel"
+    },
+    {
+        "number": "81 123 4567",
+        "country": "MZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "084 123 4567",
+        "country": "MZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+258 84 123 4567",
+        "country": "MZ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+258841234567",
+        "international": "+258 84 123 4567",
+        "national": "84 123 4567",
+        "rfc3966": "tel:+258-84-123-4567",
+        "country_of": "MZ",
+        "carrier": "Vodacom"
+    },
+    {
+        "number": "84 123 456",
+        "country": "MZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "84 123 45678",
+        "country": "MZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+265 991 234 567",
+        "country": "MZ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+265991234567",
+        "international": "+265 991 23 45 67",
+        "national": "0991 23 45 67",
+        "rfc3966": "tel:+265-991-23-45-67",
+        "country_of": "MW",
+        "carrier": "Airtel"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

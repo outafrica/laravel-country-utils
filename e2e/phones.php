@@ -164,6 +164,16 @@ const MORE = [
     ['0991 234 56', 'MW'],     // a digit short
     ['0991 234 5678', 'MW'],   // too long
     ['+260 966 123 456', 'MW'], // a Zambian mobile is not Malawian
+    ['84 123 4567', 'MZ'],     // Vodacom: no trunk 0 in Mozambique
+    ['85 123 4567', 'MZ'],     // Vodacom
+    ['86 123 4567', 'MZ'],     // Movitel
+    ['87 123 4567', 'MZ'],     // Movitel
+    ['81 123 4567', 'MZ'],     // not given to anyone: a mobile length, not valid
+    ['084 123 4567', 'MZ'],    // a trunk 0 Mozambique doesn't use
+    ['+258 84 123 4567', 'MZ'],
+    ['84 123 456', 'MZ'],      // a digit short
+    ['84 123 45678', 'MZ'],    // too long
+    ['+265 991 234 567', 'MZ'], // a Malawian mobile is not Mozambican
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
