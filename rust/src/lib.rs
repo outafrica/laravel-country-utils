@@ -14,6 +14,9 @@ use serde::{Deserialize, Serialize};
 
 pub mod money;
 pub mod phone;
+mod regions;
+
+pub use regions::{Continent, Region};
 
 /// One country of the shared list.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -69,6 +72,7 @@ pub fn continents() -> Vec<&'static str> {
 }
 
 /// The regions, alphabetically: all of them, or a continent's, such as `Eastern Africa` for Africa.
+/// For a [`Continent`], [`Continent::regions`] gives them as [`Region`]s.
 pub fn regions(continent: Option<&str>) -> Result<Vec<&'static str>, Error> {
     Ok(match continent {
         None => names(all().iter(), |country| &country.region),
@@ -76,13 +80,17 @@ pub fn regions(continent: Option<&str>) -> Result<Vec<&'static str>, Error> {
     })
 }
 
-/// The countries of a continent, such as `Africa`, in any case, in the order of the list.
-pub fn in_continent(continent: &str) -> Result<Vec<&'static Country>, Error> {
+/// The countries of a continent, such as [`Continent::Africa`] or `africa` in any case, in the order
+/// of the list.
+pub fn in_continent(continent: impl AsRef<str>) -> Result<Vec<&'static Country>, Error> {
+    let continent = continent.as_ref();
     within(continent, |country| &country.continent).ok_or_else(|| Error::UnknownContinent(continent.to_string()))
 }
 
-/// The countries of a region, such as `Eastern Africa`, in any case, in the order of the list.
-pub fn in_region(region: &str) -> Result<Vec<&'static Country>, Error> {
+/// The countries of a region, such as [`Region::EasternAfrica`] or `eastern africa` in any case, in
+/// the order of the list.
+pub fn in_region(region: impl AsRef<str>) -> Result<Vec<&'static Country>, Error> {
+    let region = region.as_ref();
     within(region, |country| &country.region).ok_or_else(|| Error::UnknownRegion(region.to_string()))
 }
 
@@ -148,6 +156,36 @@ fn country_or_default(country: Option<&str>) -> Result<String, Error> {
 
 #[cfg(test)]
 mod tests {
+    #[test]
+    fn the_enums_name_every_continent_and_region_in_the_list() {
+        let continents: Vec<_> = Continent::ALL.iter().map(|c| c.as_str()).collect();
+        let regions: Vec<_> = Region::ALL.iter().map(|r| r.as_str()).collect();
+        assert_eq!(continents, super::continents());
+        assert_eq!(regions, super::regions(None).unwrap());
+        for country in all() {
+            let region: Region = country.region.parse().unwrap();
+            assert_eq!(region.continent().as_str(), country.continent, "{}", country.iso2);
+        }
+        for continent in Continent::ALL {
+            let names: Vec<_> = continent.regions().iter().map(|r| r.as_str()).collect();
+            assert_eq!(names, super::regions(Some(continent.as_str())).unwrap());
+        }
+    }
+
+    #[test]
+    fn an_enum_finds_the_same_countries_as_its_name() {
+        for continent in Continent::ALL {
+            assert_eq!(in_continent(continent).unwrap(), in_continent(continent.as_str()).unwrap());
+            assert_eq!(continent.countries(), in_continent(continent.as_str()).unwrap());
+        }
+        for region in Region::ALL {
+            assert_eq!(in_region(region).unwrap(), in_region(region.as_str()).unwrap());
+        }
+        assert_eq!(Region::EasternAfrica.continent(), Continent::Africa);
+        assert_eq!("eastern africa".parse::<Region>(), Ok(Region::EasternAfrica));
+        assert!("Atlantis".parse::<Continent>().is_err());
+    }
+
     use super::*;
 
     #[test]

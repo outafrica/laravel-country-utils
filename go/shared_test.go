@@ -127,11 +127,11 @@ func TestContinentsAndRegionsAreUNM49s(t *testing.T) {
 		case "continents":
 			got = Continents()
 		case "regions":
-			got, err = Regions(name)
+			got, err = Regions(Continent(name))
 		case "in_continent":
-			got, err = codes(InContinent(name))
+			got, err = codes(InContinent(Continent(name)))
 		case "in_region":
-			got, err = codes(InRegion(name))
+			got, err = codes(InRegion(Region(name)))
 		default:
 			t.Fatalf("unknown call %s", c.Call)
 		}
