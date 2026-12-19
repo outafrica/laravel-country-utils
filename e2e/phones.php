@@ -354,6 +354,16 @@ const MORE = [
     ['077 12 34 5', 'GA'],     // a digit short, so read as the older form 07 71 23 45
     ['077 12 34 567', 'GA'],   // too long
     ['+237 6 77 12 34 56', 'GA'], // a Cameroonian mobile is not from Gabon
+    ['66 12 34 56', 'TD'],     // Airtel
+    ['85 12 34 56', 'TD'],     // Airtel
+    ['99 12 34 56', 'TD'],     // Moov
+    ['90 12 34 56', 'TD'],     // Moov
+    ['77 12 34 56', 'TD'],     // Sotel
+    ['50 12 34 56', 'TD'],     // not a valid range
+    ['+235 66 12 34 56', 'TD'], // no trunk 0: the same eight digits after +235
+    ['66 12 34 5', 'TD'],      // a digit short
+    ['66 12 34 567', 'TD'],    // too long
+    ['+241 77 12 34 56', 'TD'], // a Gabonese mobile is not from Chad
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

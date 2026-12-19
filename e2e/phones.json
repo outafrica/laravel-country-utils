@@ -18254,6 +18254,118 @@
         "carrier": "MTN Cameroon"
     },
     {
+        "number": "66 12 34 56",
+        "country": "TD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23566123456",
+        "international": "+235 66 12 34 56",
+        "national": "66 12 34 56",
+        "rfc3966": "tel:+235-66-12-34-56",
+        "country_of": "TD",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "85 12 34 56",
+        "country": "TD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23585123456",
+        "international": "+235 85 12 34 56",
+        "national": "85 12 34 56",
+        "rfc3966": "tel:+235-85-12-34-56",
+        "country_of": "TD",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "99 12 34 56",
+        "country": "TD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23599123456",
+        "international": "+235 99 12 34 56",
+        "national": "99 12 34 56",
+        "rfc3966": "tel:+235-99-12-34-56",
+        "country_of": "TD",
+        "carrier": "Moov"
+    },
+    {
+        "number": "90 12 34 56",
+        "country": "TD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23590123456",
+        "international": "+235 90 12 34 56",
+        "national": "90 12 34 56",
+        "rfc3966": "tel:+235-90-12-34-56",
+        "country_of": "TD",
+        "carrier": "Moov"
+    },
+    {
+        "number": "77 12 34 56",
+        "country": "TD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23577123456",
+        "international": "+235 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+235-77-12-34-56",
+        "country_of": "TD",
+        "carrier": "Sotel"
+    },
+    {
+        "number": "50 12 34 56",
+        "country": "TD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+235 66 12 34 56",
+        "country": "TD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23566123456",
+        "international": "+235 66 12 34 56",
+        "national": "66 12 34 56",
+        "rfc3966": "tel:+235-66-12-34-56",
+        "country_of": "TD",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "66 12 34 5",
+        "country": "TD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "66 12 34 567",
+        "country": "TD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+241 77 12 34 56",
+        "country": "TD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+24177123456",
+        "international": "+241 77 12 34 56",
+        "national": "077 12 34 56",
+        "rfc3966": "tel:+241-77-12-34-56",
+        "country_of": "GA",
+        "carrier": "Airtel"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
