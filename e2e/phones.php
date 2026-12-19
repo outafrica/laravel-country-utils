@@ -201,6 +201,15 @@ const MORE = [
     ['5812 345', 'LS'],        // a digit short
     ['5812 34567', 'LS'],      // too long
     ['+261 34 12 345 67', 'LS'], // a Malagasy mobile is not from Lesotho
+    ['7812 3456', 'SZ'],       // Swazi MTN
+    ['7912 3456', 'SZ'],       // Eswatini Mobile
+    ['7512 3456', 'SZ'],       // Eswatini Mobile
+    ['7712 3456', 'SZ'],       // SPTC
+    ['7412 3456', 'SZ'],       // not a mobile range
+    ['+268 7612 3456', 'SZ'],
+    ['7812 345', 'SZ'],        // a digit short
+    ['7812 34567', 'SZ'],      // too long
+    ['+266 5812 3456', 'SZ'],  // a Lesotho mobile is not from Eswatini
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
