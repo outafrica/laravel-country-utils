@@ -15845,6 +15845,105 @@
         "carrier": "Safaricom"
     },
     {
+        "number": "0911 234 567",
+        "country": "ET",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+251911234567",
+        "international": "+251 91 123 4567",
+        "national": "091 123 4567",
+        "rfc3966": "tel:+251-91-123-4567",
+        "country_of": "ET",
+        "carrier": "Ethio Telecom"
+    },
+    {
+        "number": "0812 345 678",
+        "country": "ET",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+251812345678",
+        "international": "+251 81 234 5678",
+        "national": "081 234 5678",
+        "rfc3966": "tel:+251-81-234-5678",
+        "country_of": "ET",
+        "carrier": "Ethio Telecom"
+    },
+    {
+        "number": "0701 234 567",
+        "country": "ET",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+251701234567",
+        "international": "+251 70 123 4567",
+        "national": "070 123 4567",
+        "rfc3966": "tel:+251-70-123-4567",
+        "country_of": "ET",
+        "carrier": "Safaricom"
+    },
+    {
+        "number": "0777 123 456",
+        "country": "ET",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+251777123456",
+        "international": "+251 77 712 3456",
+        "national": "077 712 3456",
+        "rfc3966": "tel:+251-77-712-3456",
+        "country_of": "ET",
+        "carrier": "Safaricom"
+    },
+    {
+        "number": "0741 234 567",
+        "country": "ET",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+251 911 234 567",
+        "country": "ET",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+251911234567",
+        "international": "+251 91 123 4567",
+        "national": "091 123 4567",
+        "rfc3966": "tel:+251-91-123-4567",
+        "country_of": "ET",
+        "carrier": "Ethio Telecom"
+    },
+    {
+        "number": "0911 234 56",
+        "country": "ET",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0911 234 5678",
+        "country": "ET",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+254 712 345 678",
+        "country": "ET",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+254712345678",
+        "international": "+254 712 345678",
+        "national": "0712 345678",
+        "rfc3966": "tel:+254-712-345678",
+        "country_of": "KE",
+        "carrier": "Safaricom"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

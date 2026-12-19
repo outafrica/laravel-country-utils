@@ -135,6 +135,15 @@ const MORE = [
     ['061 234 56789', 'SO'],   // too long
     ['040 12345', 'SO'],       // a landline
     ['+254 712 345 678', 'SO'], // a Kenyan mobile is not Somali
+    ['0911 234 567', 'ET'],    // Ethio Telecom
+    ['0812 345 678', 'ET'],    // Ethio Telecom
+    ['0701 234 567', 'ET'],    // Safaricom
+    ['0777 123 456', 'ET'],    // Safaricom
+    ['0741 234 567', 'ET'],    // not given to anyone yet: a mobile length, not valid
+    ['+251 911 234 567', 'ET'],
+    ['0911 234 56', 'ET'],     // a digit short
+    ['0911 234 5678', 'ET'],   // too long
+    ['+254 712 345 678', 'ET'], // a Kenyan mobile is not Ethiopian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
