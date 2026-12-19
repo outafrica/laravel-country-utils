@@ -122,6 +122,19 @@ const MORE = [
     ['0812 345 67', 'CD'],     // too short: the 0 doesn't count
     ['0812 345 6789', 'CD'],   // too long
     ['+250 788 123 456', 'CD'], // a Rwandan mobile is not Congolese
+    ['061 234 5678', 'SO'],    // Hormuud
+    ['077 234 5678', 'SO'],    // Hormuud
+    ['063 234 5678', 'SO'],    // Telesom
+    ['090 234 5678', 'SO'],    // Golis Telecom
+    ['062 234 5678', 'SO'],    // Somtel
+    ['065 234 5678', 'SO'],    // Somtel
+    ['071 234 5678', 'SO'],    // Amtel
+    ['+252 61 234 5678', 'SO'],
+    ['061 234 567', 'SO'],     // eight digits: Google still accepts the older length
+    ['061 234', 'SO'],         // too short
+    ['061 234 56789', 'SO'],   // too long
+    ['040 12345', 'SO'],       // a landline
+    ['+254 712 345 678', 'SO'], // a Kenyan mobile is not Somali
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
