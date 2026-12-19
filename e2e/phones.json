@@ -16472,6 +16472,99 @@
         "carrier": "Econet"
     },
     {
+        "number": "5812 3456",
+        "country": "LS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26658123456",
+        "international": "+266 5812 3456",
+        "national": "5812 3456",
+        "rfc3966": "tel:+266-5812-3456",
+        "country_of": "LS",
+        "carrier": "Vodacom Lesotho (Pty) Ltd"
+    },
+    {
+        "number": "6212 3456",
+        "country": "LS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26662123456",
+        "international": "+266 6212 3456",
+        "national": "6212 3456",
+        "rfc3966": "tel:+266-6212-3456",
+        "country_of": "LS",
+        "carrier": "Econet Ezi-Cel Lesotho"
+    },
+    {
+        "number": "6812 3456",
+        "country": "LS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26668123456",
+        "international": "+266 6812 3456",
+        "national": "6812 3456",
+        "rfc3966": "tel:+266-6812-3456",
+        "country_of": "LS",
+        "carrier": "Econet Ezi-Cel Lesotho"
+    },
+    {
+        "number": "7123 4567",
+        "country": "LS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "05812 3456",
+        "country": "LS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+266 5812 3456",
+        "country": "LS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26658123456",
+        "international": "+266 5812 3456",
+        "national": "5812 3456",
+        "rfc3966": "tel:+266-5812-3456",
+        "country_of": "LS",
+        "carrier": "Vodacom Lesotho (Pty) Ltd"
+    },
+    {
+        "number": "5812 345",
+        "country": "LS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "5812 34567",
+        "country": "LS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+261 34 12 345 67",
+        "country": "LS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+261341234567",
+        "international": "+261 34 12 345 67",
+        "national": "034 12 345 67",
+        "rfc3966": "tel:+261-34-12-345-67",
+        "country_of": "MG",
+        "carrier": "Yas"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

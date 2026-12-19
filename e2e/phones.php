@@ -192,6 +192,15 @@ const MORE = [
     ['034 12 345 6', 'MG'],    // a digit short
     ['034 12 345 678', 'MG'],  // too long
     ['+263 77 123 4567', 'MG'], // a Zimbabwean mobile is not Malagasy
+    ['5812 3456', 'LS'],       // Vodacom
+    ['6212 3456', 'LS'],       // Econet
+    ['6812 3456', 'LS'],       // Econet
+    ['7123 4567', 'LS'],       // not a mobile range
+    ['05812 3456', 'LS'],      // Lesotho has no trunk 0
+    ['+266 5812 3456', 'LS'],
+    ['5812 345', 'LS'],        // a digit short
+    ['5812 34567', 'LS'],      // too long
+    ['+261 34 12 345 67', 'LS'], // a Malagasy mobile is not from Lesotho
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
