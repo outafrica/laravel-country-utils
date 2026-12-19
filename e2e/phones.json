@@ -17264,6 +17264,105 @@
         "carrier": "Orange"
     },
     {
+        "number": "77 123 45 67",
+        "country": "SN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+221771234567",
+        "international": "+221 77 123 45 67",
+        "national": "77 123 45 67",
+        "rfc3966": "tel:+221-77-123-45-67",
+        "country_of": "SN",
+        "carrier": "Orange"
+    },
+    {
+        "number": "78 123 45 67",
+        "country": "SN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+221781234567",
+        "international": "+221 78 123 45 67",
+        "national": "78 123 45 67",
+        "rfc3966": "tel:+221-78-123-45-67",
+        "country_of": "SN",
+        "carrier": "Orange"
+    },
+    {
+        "number": "76 123 45 67",
+        "country": "SN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+221761234567",
+        "international": "+221 76 123 45 67",
+        "national": "76 123 45 67",
+        "rfc3966": "tel:+221-76-123-45-67",
+        "country_of": "SN",
+        "carrier": "Yas"
+    },
+    {
+        "number": "75 123 45 67",
+        "country": "SN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+221751234567",
+        "international": "+221 75 123 45 67",
+        "national": "75 123 45 67",
+        "rfc3966": "tel:+221-75-123-45-67",
+        "country_of": "SN",
+        "carrier": "Promobile"
+    },
+    {
+        "number": "74 123 45 67",
+        "country": "SN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+221 77 123 45 67",
+        "country": "SN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+221771234567",
+        "international": "+221 77 123 45 67",
+        "national": "77 123 45 67",
+        "rfc3966": "tel:+221-77-123-45-67",
+        "country_of": "SN",
+        "carrier": "Orange"
+    },
+    {
+        "number": "77 123 45 6",
+        "country": "SN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "77 123 45 678",
+        "country": "SN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+220 770 1234",
+        "country": "SN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2207701234",
+        "international": "+220 770 1234",
+        "national": "770 1234",
+        "rfc3966": "tel:+220-770-1234",
+        "country_of": "GM",
+        "carrier": "Africell"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
