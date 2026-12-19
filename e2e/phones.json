@@ -16763,6 +16763,105 @@
         "carrier": "Swazi MTN"
     },
     {
+        "number": "74 123 456",
+        "country": "BW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26774123456",
+        "international": "+267 74 123 456",
+        "national": "74 123 456",
+        "rfc3966": "tel:+267-74-123-456",
+        "country_of": "BW",
+        "carrier": "Mascom"
+    },
+    {
+        "number": "72 123 456",
+        "country": "BW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26772123456",
+        "international": "+267 72 123 456",
+        "national": "72 123 456",
+        "rfc3966": "tel:+267-72-123-456",
+        "country_of": "BW",
+        "carrier": "Orange"
+    },
+    {
+        "number": "73 123 456",
+        "country": "BW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26773123456",
+        "international": "+267 73 123 456",
+        "national": "73 123 456",
+        "rfc3966": "tel:+267-73-123-456",
+        "country_of": "BW",
+        "carrier": "BTC Mobile"
+    },
+    {
+        "number": "75 412 345",
+        "country": "BW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26775412345",
+        "international": "+267 75 412 345",
+        "national": "75 412 345",
+        "rfc3966": "tel:+267-75-412-345",
+        "country_of": "BW",
+        "carrier": "Mascom"
+    },
+    {
+        "number": "79 281 234",
+        "country": "BW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+267 72 123 456",
+        "country": "BW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+26772123456",
+        "international": "+267 72 123 456",
+        "national": "72 123 456",
+        "rfc3966": "tel:+267-72-123-456",
+        "country_of": "BW",
+        "carrier": "Orange"
+    },
+    {
+        "number": "72 123 45",
+        "country": "BW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "72 123 4567",
+        "country": "BW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+242 06 612 3456",
+        "country": "BW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+242066123456",
+        "international": "+242 06 612 3456",
+        "national": "06 612 3456",
+        "rfc3966": "tel:+242-06-612-3456",
+        "country_of": "CG",
+        "carrier": "MTN"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
