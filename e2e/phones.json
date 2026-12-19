@@ -16862,6 +16862,105 @@
         "carrier": "MTN"
     },
     {
+        "number": "024 123 4567",
+        "country": "GH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+233241234567",
+        "international": "+233 24 123 4567",
+        "national": "024 123 4567",
+        "rfc3966": "tel:+233-24-123-4567",
+        "country_of": "GH",
+        "carrier": "MTN"
+    },
+    {
+        "number": "020 123 4567",
+        "country": "GH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+233201234567",
+        "international": "+233 20 123 4567",
+        "national": "020 123 4567",
+        "rfc3966": "tel:+233-20-123-4567",
+        "country_of": "GH",
+        "carrier": "Telecel"
+    },
+    {
+        "number": "027 123 4567",
+        "country": "GH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+233271234567",
+        "international": "+233 27 123 4567",
+        "national": "027 123 4567",
+        "rfc3966": "tel:+233-27-123-4567",
+        "country_of": "GH",
+        "carrier": "at"
+    },
+    {
+        "number": "059 123 4567",
+        "country": "GH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+233591234567",
+        "international": "+233 59 123 4567",
+        "national": "059 123 4567",
+        "rfc3966": "tel:+233-59-123-4567",
+        "country_of": "GH",
+        "carrier": "MTN"
+    },
+    {
+        "number": "052 123 4567",
+        "country": "GH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+233 24 123 4567",
+        "country": "GH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+233241234567",
+        "international": "+233 24 123 4567",
+        "national": "024 123 4567",
+        "rfc3966": "tel:+233-24-123-4567",
+        "country_of": "GH",
+        "carrier": "MTN"
+    },
+    {
+        "number": "024 123 456",
+        "country": "GH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "024 123 45678",
+        "country": "GH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+267 72 123 456",
+        "country": "GH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+26772123456",
+        "international": "+267 72 123 456",
+        "national": "72 123 456",
+        "rfc3966": "tel:+267-72-123-456",
+        "country_of": "BW",
+        "carrier": "Orange"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
