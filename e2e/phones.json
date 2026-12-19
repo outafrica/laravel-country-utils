@@ -17627,6 +17627,92 @@
         "carrier": "Orange"
     },
     {
+        "number": "620 12 34 56",
+        "country": "GN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+224620123456",
+        "international": "+224 620 12 34 56",
+        "national": "620 12 34 56",
+        "rfc3966": "tel:+224-620-12-34-56",
+        "country_of": "GN",
+        "carrier": "Orange"
+    },
+    {
+        "number": "661 23 45 67",
+        "country": "GN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+224661234567",
+        "international": "+224 661 23 45 67",
+        "national": "661 23 45 67",
+        "rfc3966": "tel:+224-661-23-45-67",
+        "country_of": "GN",
+        "carrier": "Areeba"
+    },
+    {
+        "number": "655 12 34 56",
+        "country": "GN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+224655123456",
+        "international": "+224 655 12 34 56",
+        "national": "655 12 34 56",
+        "rfc3966": "tel:+224-655-12-34-56",
+        "country_of": "GN",
+        "carrier": "Cellcom"
+    },
+    {
+        "number": "500 12 34 56",
+        "country": "GN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+224 620 12 34 56",
+        "country": "GN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+224620123456",
+        "international": "+224 620 12 34 56",
+        "national": "620 12 34 56",
+        "rfc3966": "tel:+224-620-12-34-56",
+        "country_of": "GN",
+        "carrier": "Orange"
+    },
+    {
+        "number": "620 12 34 5",
+        "country": "GN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "620 12 34 567",
+        "country": "GN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+226 76 12 34 56",
+        "country": "GN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+22676123456",
+        "international": "+226 76 12 34 56",
+        "national": "76 12 34 56",
+        "rfc3966": "tel:+226-76-12-34-56",
+        "country_of": "BF",
+        "carrier": "Orange"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
