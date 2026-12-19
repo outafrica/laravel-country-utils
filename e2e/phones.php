@@ -289,6 +289,14 @@ const MORE = [
     ['76 12 34 5', 'ML'],      // a digit short
     ['76 12 34 567', 'ML'],    // too long
     ['+225 07 07 12 34 56', 'ML'], // an Ivorian mobile is not from Mali
+    ['76 12 34 56', 'BF'],     // Orange
+    ['71 23 45 67', 'BF'],     // Moov Africa
+    ['78 12 34 56', 'BF'],     // Telecel Faso
+    ['30 12 34 56', 'BF'],     // not a valid range
+    ['+226 76 12 34 56', 'BF'], // no trunk 0: the same eight digits after +226
+    ['76 12 34 5', 'BF'],      // a digit short
+    ['76 12 34 567', 'BF'],    // too long
+    ['+223 76 12 34 56', 'BF'], // a Malian mobile is not from Burkina Faso
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
