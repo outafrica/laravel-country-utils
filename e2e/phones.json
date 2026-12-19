@@ -16664,6 +16664,105 @@
         "carrier": "Vodacom Lesotho (Pty) Ltd"
     },
     {
+        "number": "06 612 3456",
+        "country": "CG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+242066123456",
+        "international": "+242 06 612 3456",
+        "national": "06 612 3456",
+        "rfc3966": "tel:+242-06-612-3456",
+        "country_of": "CG",
+        "carrier": "MTN"
+    },
+    {
+        "number": "05 512 3456",
+        "country": "CG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+242055123456",
+        "international": "+242 05 512 3456",
+        "national": "05 512 3456",
+        "rfc3966": "tel:+242-05-512-3456",
+        "country_of": "CG",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "04 412 3456",
+        "country": "CG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+242044123456",
+        "international": "+242 04 412 3456",
+        "national": "04 412 3456",
+        "rfc3966": "tel:+242-04-412-3456",
+        "country_of": "CG",
+        "carrier": "Warid"
+    },
+    {
+        "number": "01 123 4567",
+        "country": "CG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+242011234567",
+        "international": "+242 01 123 4567",
+        "national": "01 123 4567",
+        "rfc3966": "tel:+242-01-123-4567",
+        "country_of": "CG",
+        "carrier": "Equateur Telecom"
+    },
+    {
+        "number": "03 123 4567",
+        "country": "CG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+242 06 612 3456",
+        "country": "CG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+242066123456",
+        "international": "+242 06 612 3456",
+        "national": "06 612 3456",
+        "rfc3966": "tel:+242-06-612-3456",
+        "country_of": "CG",
+        "carrier": "MTN"
+    },
+    {
+        "number": "06 612 345",
+        "country": "CG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06 612 34567",
+        "country": "CG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+268 7812 3456",
+        "country": "CG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+26878123456",
+        "international": "+268 7812 3456",
+        "national": "7812 3456",
+        "rfc3966": "tel:+268-7812-3456",
+        "country_of": "SZ",
+        "carrier": "Swazi MTN"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
