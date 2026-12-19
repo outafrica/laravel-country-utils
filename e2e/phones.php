@@ -305,6 +305,14 @@ const MORE = [
     ['620 12 34 5', 'GN'],     // a digit short
     ['620 12 34 567', 'GN'],   // too long
     ['+226 76 12 34 56', 'GN'], // a Burkinabè mobile is not from Guinea
+    ['96 12 34 56', 'NE'],     // Airtel
+    ['90 12 34 56', 'NE'],     // Orange
+    ['94 12 34 56', 'NE'],     // Moov
+    ['30 12 34 56', 'NE'],     // not a valid range
+    ['+227 96 12 34 56', 'NE'], // no trunk 0: the same eight digits after +227
+    ['96 12 34 5', 'NE'],      // a digit short
+    ['96 12 34 567', 'NE'],    // too long
+    ['+223 76 12 34 56', 'NE'], // a Malian mobile is not from Niger
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
