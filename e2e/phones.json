@@ -16961,6 +16961,105 @@
         "carrier": "Orange"
     },
     {
+        "number": "0771 234 567",
+        "country": "LR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+231771234567",
+        "international": "+231 77 123 4567",
+        "national": "077 123 4567",
+        "rfc3966": "tel:+231-77-123-4567",
+        "country_of": "LR",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0760 123 456",
+        "country": "LR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+231760123456",
+        "international": "+231 76 012 3456",
+        "national": "076 012 3456",
+        "rfc3966": "tel:+231-76-012-3456",
+        "country_of": "LR",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0886 123 456",
+        "country": "LR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+231886123456",
+        "international": "+231 88 612 3456",
+        "national": "088 612 3456",
+        "rfc3966": "tel:+231-88-612-3456",
+        "country_of": "LR",
+        "carrier": "Lonestar Cell"
+    },
+    {
+        "number": "0555 123 456",
+        "country": "LR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+231555123456",
+        "international": "+231 55 512 3456",
+        "national": "055 512 3456",
+        "rfc3966": "tel:+231-55-512-3456",
+        "country_of": "LR",
+        "carrier": "Lonestar Cell"
+    },
+    {
+        "number": "0751 234 567",
+        "country": "LR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+231 88 612 3456",
+        "country": "LR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+231886123456",
+        "international": "+231 88 612 3456",
+        "national": "088 612 3456",
+        "rfc3966": "tel:+231-88-612-3456",
+        "country_of": "LR",
+        "carrier": "Lonestar Cell"
+    },
+    {
+        "number": "0886 123 45",
+        "country": "LR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0886 123 4567",
+        "country": "LR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+233 24 123 4567",
+        "country": "LR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+233241234567",
+        "international": "+233 24 123 4567",
+        "national": "024 123 4567",
+        "rfc3966": "tel:+233-24-123-4567",
+        "country_of": "GH",
+        "carrier": "MTN"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

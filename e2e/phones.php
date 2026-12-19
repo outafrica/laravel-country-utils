@@ -237,6 +237,15 @@ const MORE = [
     ['024 123 456', 'GH'],     // a digit short
     ['024 123 45678', 'GH'],   // too long
     ['+267 72 123 456', 'GH'], // a Botswana mobile is not from Ghana
+    ['0771 234 567', 'LR'],    // Orange
+    ['0760 123 456', 'LR'],    // Orange
+    ['0886 123 456', 'LR'],    // Lonestar Cell
+    ['0555 123 456', 'LR'],    // Lonestar Cell
+    ['0751 234 567', 'LR'],    // not a mobile range
+    ['+231 88 612 3456', 'LR'], // the trunk 0 is dropped after +231
+    ['0886 123 45', 'LR'],     // a digit short
+    ['0886 123 4567', 'LR'],   // too long
+    ['+233 24 123 4567', 'LR'], // a Ghanaian mobile is not from Liberia
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
