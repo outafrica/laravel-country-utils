@@ -51,8 +51,27 @@ const MORE = [
     ['0754 12345', 'TZ'],      // too short: the 0 must not count towards the length
     ['0754 1234567', 'TZ'],    // too long
     ['+254 712 345 678', 'TZ'], // a Kenyan mobile is not Tanzanian
-    ['0772 123456', 'UG'],
+    ['0772 123456', 'UG'],     // MTN
+    ['0762 123456', 'UG'],     // MTN
+    ['0724 123456', 'UG'],     // MTN
+    ['0752 123456', 'UG'],     // Airtel
+    ['0702 123456', 'UG'],     // Airtel
+    ['0731 123456', 'UG'],     // Airtel
+    ['0712 123456', 'UG'],     // UTL
+    ['0727 123456', 'UG'],     // LycaMobile
+    ['0721 012345', 'UG'],     // Savanna: 07210 within LycaMobile's 0721
+    ['0724 012345', 'UG'],     // Hamilton Telecom: 07240 within MTN's 0724
+    ['0720 123456', 'UG'],     // Smile
+    ['0734 012345', 'UG'],     // Roke Telkom, which holds only 07340
+    ['0728 012345', 'UG'],     // Talkio, which holds only 07280
+    ['0799 123456', 'UG'],     // Africell, which left Uganda in 2021
+    ['0722 123456', 'UG'],     // not given to anyone yet: a mobile length, not valid
+    ['+256 772 123 456', 'UG'],
+    ['0414 123456', 'UG'],     // a Kampala landline: valid, not mobile
+    ['0800 123456', 'UG'],     // toll-free: valid, not mobile
     ['0772 12345', 'UG'],      // too short: the 0 must not count towards the length
+    ['0772 1234567', 'UG'],    // too long
+    ['+254 712 345 678', 'UG'], // a Kenyan mobile is not Ugandan
     ['0788 123456', 'RW'],
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
