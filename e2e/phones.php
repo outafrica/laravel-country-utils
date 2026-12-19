@@ -72,7 +72,18 @@ const MORE = [
     ['0772 12345', 'UG'],      // too short: the 0 must not count towards the length
     ['0772 1234567', 'UG'],    // too long
     ['+254 712 345 678', 'UG'], // a Kenyan mobile is not Ugandan
-    ['0788 123456', 'RW'],
+    ['0788 123456', 'RW'],     // MTN
+    ['0790 123456', 'RW'],     // MTN
+    ['0722 123456', 'RW'],     // Airtel
+    ['0732 123456', 'RW'],     // Airtel
+    ['0772 123456', 'RW'],     // KtRN
+    ['0752 123456', 'RW'],     // not given to anyone yet: a mobile length, not valid
+    ['+250 788 123 456', 'RW'],
+    ['0252 123456', 'RW'],     // a Kigali landline: valid, not mobile
+    ['0800 123456', 'RW'],     // toll-free: valid, not mobile
+    ['0788 12345', 'RW'],      // too short: the 0 must not count towards the length
+    ['0788 1234567', 'RW'],    // too long
+    ['+256 772 123 456', 'RW'], // a Ugandan mobile is not Rwandan
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
