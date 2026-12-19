@@ -306,7 +306,7 @@ const MORE = [
     ['620 12 34 567', 'GN'],   // too long
     ['+226 76 12 34 56', 'GN'], // a Burkinabè mobile is not from Guinea
     ['96 12 34 56', 'NE'],     // Airtel
-    ['90 12 34 56', 'NE'],     // Orange (now Zamani Telecom)
+    ['90 12 34 56', 'NE'],     // Orange
     ['94 12 34 56', 'NE'],     // Moov
     ['30 12 34 56', 'NE'],     // not a valid range
     ['+227 96 12 34 56', 'NE'], // no trunk 0: the same eight digits after +227
