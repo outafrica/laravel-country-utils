@@ -52,4 +52,37 @@ class SharedCasesTest extends TestCase
             $this->assertSame($case['carrier'], $phone->carrier($case['number'], $case['country']), $message);
         }
     }
+
+    #[Test]
+    public function continents_and_regions_are_un_m49s(): void
+    {
+        /** @var list<array{call: string, name?: string, expected?: list<string>, error?: bool, continent?: string, region?: string}> $cases */
+        $cases = json_decode((string) file_get_contents(__DIR__.'/../e2e/continents.json'), true);
+        $countries = new Countries;
+
+        foreach ($cases as $case) {
+            $message = $case['call'].' '.var_export($case['name'] ?? null, true);
+            if ($case['call'] === 'country') {
+                $country = $countries->get((string) $case['name']);
+                $this->assertSame([$case['continent'] ?? '', $case['region'] ?? ''], [$country->continent, $country->region], $message);
+
+                continue;
+            }
+            try {
+                $got = match ($case['call']) {
+                    'continents' => $countries->continents(),
+                    'regions' => $countries->regions($case['name'] ?? null),
+                    'in_continent' => array_keys($countries->inContinent((string) $case['name'])),
+                    'in_region' => array_keys($countries->inRegion((string) $case['name'])),
+                    default => $this->fail("unknown call {$case['call']}"),
+                };
+            } catch (\InvalidArgumentException) {
+                $this->assertTrue($case['error'] ?? false, $message.' threw');
+
+                continue;
+            }
+            $this->assertFalse($case['error'] ?? false, $message.' should throw');
+            $this->assertSame($case['expected'] ?? null, $got, $message);
+        }
+    }
 }

@@ -23,6 +23,8 @@ class CommandsTest extends TestCase
         $this->assertSame('KES', $kenya->currency_code);
         $this->assertSame(2, (int) $kenya->currency_decimals);
         $this->assertSame(0, (int) Country::query()->where('iso2', 'JP')->value('currency_decimals'));
+        $this->assertSame(['Africa', 'Eastern Africa'], [$kenya->continent, $kenya->region]);
+        $this->assertSame(61, Country::query()->where('continent', 'Africa')->count());
         $this->assertStringEndsWith('/vendor/country-utils/flags/ke.svg', $kenya->flagUrl());
     }
 

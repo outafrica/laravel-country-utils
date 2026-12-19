@@ -3,6 +3,7 @@ package countryutils
 import (
 	"encoding/json"
 	"os"
+	"slices"
 	"testing"
 )
 
@@ -87,6 +88,59 @@ func TestPhoneNumbersMatchLibphonenumber(t *testing.T) {
 		}
 		if got, _ := Carrier(c.Number, c.Country, ""); got != want {
 			t.Errorf("%s in %s: carrier %q, want %q", c.Number, c.Country, got, want)
+		}
+	}
+}
+
+func TestContinentsAndRegionsAreUNM49s(t *testing.T) {
+	var cases []struct {
+		Call      string   `json:"call"`
+		Name      *string  `json:"name"`
+		Expected  []string `json:"expected"`
+		Error     bool     `json:"error"`
+		Continent string   `json:"continent"`
+		Region    string   `json:"region"`
+	}
+	readCases(t, "continents.json", &cases)
+	codes := func(list []Country, err error) ([]string, error) {
+		var out []string
+		for _, c := range list {
+			out = append(out, c.ISO2)
+		}
+		return out, err
+	}
+	for _, c := range cases {
+		name := ""
+		if c.Name != nil {
+			name = *c.Name
+		}
+		if c.Call == "country" {
+			country, _ := Find(name)
+			if country.Continent != c.Continent || country.Region != c.Region {
+				t.Errorf("%s: %q %q, want %q %q", name, country.Continent, country.Region, c.Continent, c.Region)
+			}
+			continue
+		}
+		var got []string
+		var err error
+		switch c.Call {
+		case "continents":
+			got = Continents()
+		case "regions":
+			got, err = Regions(name)
+		case "in_continent":
+			got, err = codes(InContinent(name))
+		case "in_region":
+			got, err = codes(InRegion(name))
+		default:
+			t.Fatalf("unknown call %s", c.Call)
+		}
+		if (err != nil) != c.Error {
+			t.Errorf("%s %q: error %v, want error %v", c.Call, name, err, c.Error)
+			continue
+		}
+		if !c.Error && !slices.Equal(got, c.Expected) {
+			t.Errorf("%s %q: %v, want %v", c.Call, name, got, c.Expected)
 		}
 	}
 }

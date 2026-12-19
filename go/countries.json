@@ -8,6 +8,8 @@
         "currency_code": "AFN",
         "currency_name": "Afghani",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "af.svg"
     },
     {
@@ -19,6 +21,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "ax.svg"
     },
     {
@@ -30,6 +34,8 @@
         "currency_code": "ALL",
         "currency_name": "Lek",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "al.svg"
     },
     {
@@ -41,6 +47,8 @@
         "currency_code": "DZD",
         "currency_name": "Algerian Dinar",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Northern Africa",
         "flag": "dz.svg"
     },
     {
@@ -52,6 +60,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "as.svg"
     },
     {
@@ -63,6 +73,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "ad.svg"
     },
     {
@@ -74,6 +86,8 @@
         "currency_code": "AOA",
         "currency_name": "Kwanza",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "ao.svg"
     },
     {
@@ -85,6 +99,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "ai.svg"
     },
     {
@@ -96,6 +112,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "ag.svg"
     },
     {
@@ -107,6 +125,8 @@
         "currency_code": "ARS",
         "currency_name": "Argentine Peso",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "ar.svg"
     },
     {
@@ -118,6 +138,8 @@
         "currency_code": "AMD",
         "currency_name": "Armenian Dram",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "am.svg"
     },
     {
@@ -129,6 +151,8 @@
         "currency_code": "AWG",
         "currency_name": "Aruban Florin",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "aw.svg"
     },
     {
@@ -140,6 +164,8 @@
         "currency_code": "SHP",
         "currency_name": "Saint Helena Pound",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "ac.svg"
     },
     {
@@ -151,6 +177,8 @@
         "currency_code": "AUD",
         "currency_name": "Australian Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Australia and New Zealand",
         "flag": "au.svg"
     },
     {
@@ -162,6 +190,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "at.svg"
     },
     {
@@ -173,6 +203,8 @@
         "currency_code": "AZN",
         "currency_name": "Azerbaijan Manat",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "az.svg"
     },
     {
@@ -184,6 +216,8 @@
         "currency_code": "BSD",
         "currency_name": "Bahamian Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "bs.svg"
     },
     {
@@ -195,6 +229,8 @@
         "currency_code": "BHD",
         "currency_name": "Bahraini Dinar",
         "currency_decimals": 3,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "bh.svg"
     },
     {
@@ -206,6 +242,8 @@
         "currency_code": "BDT",
         "currency_name": "Taka",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "bd.svg"
     },
     {
@@ -217,6 +255,8 @@
         "currency_code": "BBD",
         "currency_name": "Barbados Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "bb.svg"
     },
     {
@@ -228,6 +268,8 @@
         "currency_code": "BYN",
         "currency_name": "Belarusian Ruble",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "by.svg"
     },
     {
@@ -239,6 +281,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "be.svg"
     },
     {
@@ -250,6 +294,8 @@
         "currency_code": "BZD",
         "currency_name": "Belize Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "bz.svg"
     },
     {
@@ -261,6 +307,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "bj.svg"
     },
     {
@@ -272,6 +320,8 @@
         "currency_code": "BMD",
         "currency_name": "Bermudian Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Northern America",
         "flag": "bm.svg"
     },
     {
@@ -283,6 +333,8 @@
         "currency_code": "BTN",
         "currency_name": "Ngultrum",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "bt.svg"
     },
     {
@@ -294,6 +346,8 @@
         "currency_code": "BOB",
         "currency_name": "Boliviano",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "bo.svg"
     },
     {
@@ -305,6 +359,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "bq.svg"
     },
     {
@@ -316,6 +372,8 @@
         "currency_code": "BAM",
         "currency_name": "Convertible Mark",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "ba.svg"
     },
     {
@@ -327,6 +385,8 @@
         "currency_code": "BWP",
         "currency_name": "Pula",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Southern Africa",
         "flag": "bw.svg"
     },
     {
@@ -338,6 +398,8 @@
         "currency_code": "BRL",
         "currency_name": "Brazilian Real",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "br.svg"
     },
     {
@@ -349,6 +411,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "io.svg"
     },
     {
@@ -360,6 +424,8 @@
         "currency_code": "BND",
         "currency_name": "Brunei Dollar",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "bn.svg"
     },
     {
@@ -371,6 +437,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "bg.svg"
     },
     {
@@ -382,6 +450,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "bf.svg"
     },
     {
@@ -393,6 +463,8 @@
         "currency_code": "BIF",
         "currency_name": "Burundi Franc",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "bi.svg"
     },
     {
@@ -404,6 +476,8 @@
         "currency_code": "CVE",
         "currency_name": "Cabo Verde Escudo",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "cv.svg"
     },
     {
@@ -415,6 +489,8 @@
         "currency_code": "KHR",
         "currency_name": "Riel",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "kh.svg"
     },
     {
@@ -426,6 +502,8 @@
         "currency_code": "XAF",
         "currency_name": "CFA Franc BEAC",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "cm.svg"
     },
     {
@@ -437,6 +515,8 @@
         "currency_code": "CAD",
         "currency_name": "Canadian Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Northern America",
         "flag": "ca.svg"
     },
     {
@@ -448,6 +528,8 @@
         "currency_code": "KYD",
         "currency_name": "Cayman Islands Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "ky.svg"
     },
     {
@@ -459,6 +541,8 @@
         "currency_code": "XAF",
         "currency_name": "CFA Franc BEAC",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "cf.svg"
     },
     {
@@ -470,6 +554,8 @@
         "currency_code": "XAF",
         "currency_name": "CFA Franc BEAC",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "td.svg"
     },
     {
@@ -481,6 +567,8 @@
         "currency_code": "CLP",
         "currency_name": "Chilean Peso",
         "currency_decimals": 0,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "cl.svg"
     },
     {
@@ -492,6 +580,8 @@
         "currency_code": "CNY",
         "currency_name": "Yuan Renminbi",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "cn.svg"
     },
     {
@@ -503,6 +593,8 @@
         "currency_code": "AUD",
         "currency_name": "Australian Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Australia and New Zealand",
         "flag": "cx.svg"
     },
     {
@@ -514,6 +606,8 @@
         "currency_code": "AUD",
         "currency_name": "Australian Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Australia and New Zealand",
         "flag": "cc.svg"
     },
     {
@@ -525,6 +619,8 @@
         "currency_code": "COP",
         "currency_name": "Colombian Peso",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "co.svg"
     },
     {
@@ -536,6 +632,8 @@
         "currency_code": "KMF",
         "currency_name": "Comorian Franc",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "km.svg"
     },
     {
@@ -547,6 +645,8 @@
         "currency_code": "XAF",
         "currency_name": "CFA Franc BEAC",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "cg.svg"
     },
     {
@@ -558,6 +658,8 @@
         "currency_code": "NZD",
         "currency_name": "New Zealand Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "ck.svg"
     },
     {
@@ -569,6 +671,8 @@
         "currency_code": "CRC",
         "currency_name": "Costa Rican Colon",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "cr.svg"
     },
     {
@@ -580,6 +684,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "ci.svg"
     },
     {
@@ -591,6 +697,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "hr.svg"
     },
     {
@@ -602,6 +710,8 @@
         "currency_code": "CUP",
         "currency_name": "Cuban Peso",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "cu.svg"
     },
     {
@@ -613,6 +723,8 @@
         "currency_code": "XCG",
         "currency_name": "Caribbean Guilder",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "cw.svg"
     },
     {
@@ -624,6 +736,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "cy.svg"
     },
     {
@@ -635,6 +749,8 @@
         "currency_code": "CZK",
         "currency_name": "Czech Koruna",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "cz.svg"
     },
     {
@@ -646,6 +762,8 @@
         "currency_code": "CDF",
         "currency_name": "Congolese Franc",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "cd.svg"
     },
     {
@@ -657,6 +775,8 @@
         "currency_code": "DKK",
         "currency_name": "Danish Krone",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "dk.svg"
     },
     {
@@ -668,6 +788,8 @@
         "currency_code": "DJF",
         "currency_name": "Djibouti Franc",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "dj.svg"
     },
     {
@@ -679,6 +801,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "dm.svg"
     },
     {
@@ -690,6 +814,8 @@
         "currency_code": "DOP",
         "currency_name": "Dominican Peso",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "do.svg"
     },
     {
@@ -701,6 +827,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "ec.svg"
     },
     {
@@ -712,6 +840,8 @@
         "currency_code": "EGP",
         "currency_name": "Egyptian Pound",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Northern Africa",
         "flag": "eg.svg"
     },
     {
@@ -723,6 +853,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "sv.svg"
     },
     {
@@ -734,6 +866,8 @@
         "currency_code": "XAF",
         "currency_name": "CFA Franc BEAC",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "gq.svg"
     },
     {
@@ -745,6 +879,8 @@
         "currency_code": "ERN",
         "currency_name": "Nakfa",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "er.svg"
     },
     {
@@ -756,6 +892,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "ee.svg"
     },
     {
@@ -767,6 +905,8 @@
         "currency_code": "SZL",
         "currency_name": "Lilangeni",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Southern Africa",
         "flag": "sz.svg"
     },
     {
@@ -778,6 +918,8 @@
         "currency_code": "ETB",
         "currency_name": "Ethiopian Birr",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "et.svg"
     },
     {
@@ -789,6 +931,8 @@
         "currency_code": "FKP",
         "currency_name": "Falkland Islands Pound",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "fk.svg"
     },
     {
@@ -800,6 +944,8 @@
         "currency_code": "DKK",
         "currency_name": "Danish Krone",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "fo.svg"
     },
     {
@@ -811,6 +957,8 @@
         "currency_code": "FJD",
         "currency_name": "Fiji Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Melanesia",
         "flag": "fj.svg"
     },
     {
@@ -822,6 +970,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "fi.svg"
     },
     {
@@ -833,6 +983,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "fr.svg"
     },
     {
@@ -844,6 +996,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "gf.svg"
     },
     {
@@ -855,6 +1009,8 @@
         "currency_code": "XPF",
         "currency_name": "CFP Franc",
         "currency_decimals": 0,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "pf.svg"
     },
     {
@@ -866,6 +1022,8 @@
         "currency_code": "XAF",
         "currency_name": "CFA Franc BEAC",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "ga.svg"
     },
     {
@@ -877,6 +1035,8 @@
         "currency_code": "GMD",
         "currency_name": "Dalasi",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "gm.svg"
     },
     {
@@ -888,6 +1048,8 @@
         "currency_code": "GEL",
         "currency_name": "Lari",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "ge.svg"
     },
     {
@@ -899,6 +1061,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "de.svg"
     },
     {
@@ -910,6 +1074,8 @@
         "currency_code": "GHS",
         "currency_name": "Ghana Cedi",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "gh.svg"
     },
     {
@@ -921,6 +1087,8 @@
         "currency_code": "GIP",
         "currency_name": "Gibraltar Pound",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "gi.svg"
     },
     {
@@ -932,6 +1100,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "gr.svg"
     },
     {
@@ -943,6 +1113,8 @@
         "currency_code": "DKK",
         "currency_name": "Danish Krone",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Northern America",
         "flag": "gl.svg"
     },
     {
@@ -954,6 +1126,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "gd.svg"
     },
     {
@@ -965,6 +1139,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "gp.svg"
     },
     {
@@ -976,6 +1152,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Micronesia",
         "flag": "gu.svg"
     },
     {
@@ -987,6 +1165,8 @@
         "currency_code": "GTQ",
         "currency_name": "Quetzal",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "gt.svg"
     },
     {
@@ -998,6 +1178,8 @@
         "currency_code": "GBP",
         "currency_name": "Pound Sterling",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "gg.svg"
     },
     {
@@ -1009,6 +1191,8 @@
         "currency_code": "GNF",
         "currency_name": "Guinean Franc",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "gn.svg"
     },
     {
@@ -1020,6 +1204,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "gw.svg"
     },
     {
@@ -1031,6 +1217,8 @@
         "currency_code": "GYD",
         "currency_name": "Guyana Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "gy.svg"
     },
     {
@@ -1042,6 +1230,8 @@
         "currency_code": "HTG",
         "currency_name": "Gourde",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "ht.svg"
     },
     {
@@ -1053,6 +1243,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "va.svg"
     },
     {
@@ -1064,6 +1256,8 @@
         "currency_code": "HNL",
         "currency_name": "Lempira",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "hn.svg"
     },
     {
@@ -1075,6 +1269,8 @@
         "currency_code": "HKD",
         "currency_name": "Hong Kong Dollar",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "hk.svg"
     },
     {
@@ -1086,6 +1282,8 @@
         "currency_code": "HUF",
         "currency_name": "Forint",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "hu.svg"
     },
     {
@@ -1097,6 +1295,8 @@
         "currency_code": "ISK",
         "currency_name": "Iceland Krona",
         "currency_decimals": 0,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "is.svg"
     },
     {
@@ -1108,6 +1308,8 @@
         "currency_code": "INR",
         "currency_name": "Indian Rupee",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "in.svg"
     },
     {
@@ -1119,6 +1321,8 @@
         "currency_code": "IDR",
         "currency_name": "Rupiah",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "id.svg"
     },
     {
@@ -1130,6 +1334,8 @@
         "currency_code": "IRR",
         "currency_name": "Iranian Rial",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "ir.svg"
     },
     {
@@ -1141,6 +1347,8 @@
         "currency_code": "IQD",
         "currency_name": "Iraqi Dinar",
         "currency_decimals": 3,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "iq.svg"
     },
     {
@@ -1152,6 +1360,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "ie.svg"
     },
     {
@@ -1163,6 +1373,8 @@
         "currency_code": "GBP",
         "currency_name": "Pound Sterling",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "im.svg"
     },
     {
@@ -1174,6 +1386,8 @@
         "currency_code": "ILS",
         "currency_name": "New Israeli Sheqel",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "il.svg"
     },
     {
@@ -1185,6 +1399,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "it.svg"
     },
     {
@@ -1196,6 +1412,8 @@
         "currency_code": "JMD",
         "currency_name": "Jamaican Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "jm.svg"
     },
     {
@@ -1207,6 +1425,8 @@
         "currency_code": "JPY",
         "currency_name": "Yen",
         "currency_decimals": 0,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "jp.svg"
     },
     {
@@ -1218,6 +1438,8 @@
         "currency_code": "GBP",
         "currency_name": "Pound Sterling",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "je.svg"
     },
     {
@@ -1229,6 +1451,8 @@
         "currency_code": "JOD",
         "currency_name": "Jordanian Dinar",
         "currency_decimals": 3,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "jo.svg"
     },
     {
@@ -1240,6 +1464,8 @@
         "currency_code": "KZT",
         "currency_name": "Tenge",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Central Asia",
         "flag": "kz.svg"
     },
     {
@@ -1251,6 +1477,8 @@
         "currency_code": "KES",
         "currency_name": "Kenyan Shilling",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "ke.svg"
     },
     {
@@ -1262,6 +1490,8 @@
         "currency_code": "AUD",
         "currency_name": "Australian Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Micronesia",
         "flag": "ki.svg"
     },
     {
@@ -1273,6 +1503,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "xk.svg"
     },
     {
@@ -1284,6 +1516,8 @@
         "currency_code": "KWD",
         "currency_name": "Kuwaiti Dinar",
         "currency_decimals": 3,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "kw.svg"
     },
     {
@@ -1295,6 +1529,8 @@
         "currency_code": "KGS",
         "currency_name": "Som",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Central Asia",
         "flag": "kg.svg"
     },
     {
@@ -1306,6 +1542,8 @@
         "currency_code": "LAK",
         "currency_name": "Lao Kip",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "la.svg"
     },
     {
@@ -1317,6 +1555,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "lv.svg"
     },
     {
@@ -1328,6 +1568,8 @@
         "currency_code": "LBP",
         "currency_name": "Lebanese Pound",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "lb.svg"
     },
     {
@@ -1339,6 +1581,8 @@
         "currency_code": "LSL",
         "currency_name": "Loti",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Southern Africa",
         "flag": "ls.svg"
     },
     {
@@ -1350,6 +1594,8 @@
         "currency_code": "LRD",
         "currency_name": "Liberian Dollar",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "lr.svg"
     },
     {
@@ -1361,6 +1607,8 @@
         "currency_code": "LYD",
         "currency_name": "Libyan Dinar",
         "currency_decimals": 3,
+        "continent": "Africa",
+        "region": "Northern Africa",
         "flag": "ly.svg"
     },
     {
@@ -1372,6 +1620,8 @@
         "currency_code": "CHF",
         "currency_name": "Swiss Franc",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "li.svg"
     },
     {
@@ -1383,6 +1633,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "lt.svg"
     },
     {
@@ -1394,6 +1646,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "lu.svg"
     },
     {
@@ -1405,6 +1659,8 @@
         "currency_code": "MOP",
         "currency_name": "Pataca",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "mo.svg"
     },
     {
@@ -1416,6 +1672,8 @@
         "currency_code": "MGA",
         "currency_name": "Malagasy Ariary",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "mg.svg"
     },
     {
@@ -1427,6 +1685,8 @@
         "currency_code": "MWK",
         "currency_name": "Malawi Kwacha",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "mw.svg"
     },
     {
@@ -1438,6 +1698,8 @@
         "currency_code": "MYR",
         "currency_name": "Malaysian Ringgit",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "my.svg"
     },
     {
@@ -1449,6 +1711,8 @@
         "currency_code": "MVR",
         "currency_name": "Rufiyaa",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "mv.svg"
     },
     {
@@ -1460,6 +1724,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "ml.svg"
     },
     {
@@ -1471,6 +1737,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "mt.svg"
     },
     {
@@ -1482,6 +1750,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Micronesia",
         "flag": "mh.svg"
     },
     {
@@ -1493,6 +1763,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "mq.svg"
     },
     {
@@ -1504,6 +1776,8 @@
         "currency_code": "MRU",
         "currency_name": "Ouguiya",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "mr.svg"
     },
     {
@@ -1515,6 +1789,8 @@
         "currency_code": "MUR",
         "currency_name": "Mauritius Rupee",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "mu.svg"
     },
     {
@@ -1526,6 +1802,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "yt.svg"
     },
     {
@@ -1537,6 +1815,8 @@
         "currency_code": "MXN",
         "currency_name": "Mexican Peso",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "mx.svg"
     },
     {
@@ -1548,6 +1828,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Micronesia",
         "flag": "fm.svg"
     },
     {
@@ -1559,6 +1841,8 @@
         "currency_code": "MDL",
         "currency_name": "Moldovan Leu",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "md.svg"
     },
     {
@@ -1570,6 +1854,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "mc.svg"
     },
     {
@@ -1581,6 +1867,8 @@
         "currency_code": "MNT",
         "currency_name": "Tugrik",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "mn.svg"
     },
     {
@@ -1592,6 +1880,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "me.svg"
     },
     {
@@ -1603,6 +1893,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "ms.svg"
     },
     {
@@ -1614,6 +1906,8 @@
         "currency_code": "MAD",
         "currency_name": "Moroccan Dirham",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Northern Africa",
         "flag": "ma.svg"
     },
     {
@@ -1625,6 +1919,8 @@
         "currency_code": "MZN",
         "currency_name": "Mozambique Metical",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "mz.svg"
     },
     {
@@ -1636,6 +1932,8 @@
         "currency_code": "MMK",
         "currency_name": "Kyat",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "mm.svg"
     },
     {
@@ -1647,6 +1945,8 @@
         "currency_code": "NAD",
         "currency_name": "Namibia Dollar",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Southern Africa",
         "flag": "na.svg"
     },
     {
@@ -1658,6 +1958,8 @@
         "currency_code": "AUD",
         "currency_name": "Australian Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Micronesia",
         "flag": "nr.svg"
     },
     {
@@ -1669,6 +1971,8 @@
         "currency_code": "NPR",
         "currency_name": "Nepalese Rupee",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "np.svg"
     },
     {
@@ -1680,6 +1984,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "nl.svg"
     },
     {
@@ -1691,6 +1997,8 @@
         "currency_code": "XPF",
         "currency_name": "CFP Franc",
         "currency_decimals": 0,
+        "continent": "Oceania",
+        "region": "Melanesia",
         "flag": "nc.svg"
     },
     {
@@ -1702,6 +2010,8 @@
         "currency_code": "NZD",
         "currency_name": "New Zealand Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Australia and New Zealand",
         "flag": "nz.svg"
     },
     {
@@ -1713,6 +2023,8 @@
         "currency_code": "NIO",
         "currency_name": "Cordoba Oro",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "ni.svg"
     },
     {
@@ -1724,6 +2036,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "ne.svg"
     },
     {
@@ -1735,6 +2049,8 @@
         "currency_code": "NGN",
         "currency_name": "Naira",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "ng.svg"
     },
     {
@@ -1746,6 +2062,8 @@
         "currency_code": "NZD",
         "currency_name": "New Zealand Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "nu.svg"
     },
     {
@@ -1757,6 +2075,8 @@
         "currency_code": "AUD",
         "currency_name": "Australian Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Australia and New Zealand",
         "flag": "nf.svg"
     },
     {
@@ -1768,6 +2088,8 @@
         "currency_code": "KPW",
         "currency_name": "North Korean Won",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "kp.svg"
     },
     {
@@ -1779,6 +2101,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Micronesia",
         "flag": "mp.svg"
     },
     {
@@ -1790,6 +2114,8 @@
         "currency_code": "NOK",
         "currency_name": "Norwegian Krone",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "no.svg"
     },
     {
@@ -1801,6 +2127,8 @@
         "currency_code": "OMR",
         "currency_name": "Rial Omani",
         "currency_decimals": 3,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "om.svg"
     },
     {
@@ -1812,6 +2140,8 @@
         "currency_code": "PKR",
         "currency_name": "Pakistan Rupee",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "pk.svg"
     },
     {
@@ -1823,6 +2153,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Micronesia",
         "flag": "pw.svg"
     },
     {
@@ -1834,6 +2166,8 @@
         "currency_code": "ILS",
         "currency_name": "New Israeli Sheqel",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "ps.svg"
     },
     {
@@ -1845,6 +2179,8 @@
         "currency_code": "PAB",
         "currency_name": "Balboa",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Central America",
         "flag": "pa.svg"
     },
     {
@@ -1856,6 +2192,8 @@
         "currency_code": "PGK",
         "currency_name": "Kina",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Melanesia",
         "flag": "pg.svg"
     },
     {
@@ -1867,6 +2205,8 @@
         "currency_code": "PYG",
         "currency_name": "Guarani",
         "currency_decimals": 0,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "py.svg"
     },
     {
@@ -1878,6 +2218,8 @@
         "currency_code": "PEN",
         "currency_name": "Sol",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "pe.svg"
     },
     {
@@ -1889,6 +2231,8 @@
         "currency_code": "PHP",
         "currency_name": "Philippine Peso",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "ph.svg"
     },
     {
@@ -1900,6 +2244,8 @@
         "currency_code": "PLN",
         "currency_name": "Zloty",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "pl.svg"
     },
     {
@@ -1911,6 +2257,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "pt.svg"
     },
     {
@@ -1922,6 +2270,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "pr.svg"
     },
     {
@@ -1933,6 +2283,8 @@
         "currency_code": "QAR",
         "currency_name": "Qatari Rial",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "qa.svg"
     },
     {
@@ -1944,6 +2296,8 @@
         "currency_code": "MKD",
         "currency_name": "Denar",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "mk.svg"
     },
     {
@@ -1955,6 +2309,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "re.svg"
     },
     {
@@ -1966,6 +2322,8 @@
         "currency_code": "RON",
         "currency_name": "Romanian Leu",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "ro.svg"
     },
     {
@@ -1977,6 +2335,8 @@
         "currency_code": "RUB",
         "currency_name": "Russian Ruble",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "ru.svg"
     },
     {
@@ -1988,6 +2348,8 @@
         "currency_code": "RWF",
         "currency_name": "Rwanda Franc",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "rw.svg"
     },
     {
@@ -1999,6 +2361,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "bl.svg"
     },
     {
@@ -2010,6 +2374,8 @@
         "currency_code": "SHP",
         "currency_name": "Saint Helena Pound",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "sh.svg"
     },
     {
@@ -2021,6 +2387,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "kn.svg"
     },
     {
@@ -2032,6 +2400,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "lc.svg"
     },
     {
@@ -2043,6 +2413,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "mf.svg"
     },
     {
@@ -2054,6 +2426,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Northern America",
         "flag": "pm.svg"
     },
     {
@@ -2065,6 +2439,8 @@
         "currency_code": "XCD",
         "currency_name": "East Caribbean Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "vc.svg"
     },
     {
@@ -2076,6 +2452,8 @@
         "currency_code": "WST",
         "currency_name": "Tala",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "ws.svg"
     },
     {
@@ -2087,6 +2465,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "sm.svg"
     },
     {
@@ -2098,6 +2478,8 @@
         "currency_code": "STN",
         "currency_name": "Dobra",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Middle Africa",
         "flag": "st.svg"
     },
     {
@@ -2109,6 +2491,8 @@
         "currency_code": "SAR",
         "currency_name": "Saudi Riyal",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "sa.svg"
     },
     {
@@ -2120,6 +2504,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "sn.svg"
     },
     {
@@ -2131,6 +2517,8 @@
         "currency_code": "RSD",
         "currency_name": "Serbian Dinar",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "rs.svg"
     },
     {
@@ -2142,6 +2530,8 @@
         "currency_code": "SCR",
         "currency_name": "Seychelles Rupee",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "sc.svg"
     },
     {
@@ -2153,6 +2543,8 @@
         "currency_code": "SLE",
         "currency_name": "Leone",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "sl.svg"
     },
     {
@@ -2164,6 +2556,8 @@
         "currency_code": "SGD",
         "currency_name": "Singapore Dollar",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "sg.svg"
     },
     {
@@ -2175,6 +2569,8 @@
         "currency_code": "XCG",
         "currency_name": "Caribbean Guilder",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "sx.svg"
     },
     {
@@ -2186,6 +2582,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "sk.svg"
     },
     {
@@ -2197,6 +2595,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "si.svg"
     },
     {
@@ -2208,6 +2608,8 @@
         "currency_code": "SBD",
         "currency_name": "Solomon Islands Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Melanesia",
         "flag": "sb.svg"
     },
     {
@@ -2219,6 +2621,8 @@
         "currency_code": "SOS",
         "currency_name": "Somali Shilling",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "so.svg"
     },
     {
@@ -2230,6 +2634,8 @@
         "currency_code": "ZAR",
         "currency_name": "Rand",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Southern Africa",
         "flag": "za.svg"
     },
     {
@@ -2241,6 +2647,8 @@
         "currency_code": "KRW",
         "currency_name": "Won",
         "currency_decimals": 0,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "kr.svg"
     },
     {
@@ -2252,6 +2660,8 @@
         "currency_code": "SSP",
         "currency_name": "South Sudanese Pound",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "ss.svg"
     },
     {
@@ -2263,6 +2673,8 @@
         "currency_code": "EUR",
         "currency_name": "Euro",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Southern Europe",
         "flag": "es.svg"
     },
     {
@@ -2274,6 +2686,8 @@
         "currency_code": "LKR",
         "currency_name": "Sri Lanka Rupee",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Southern Asia",
         "flag": "lk.svg"
     },
     {
@@ -2285,6 +2699,8 @@
         "currency_code": "SDG",
         "currency_name": "Sudanese Pound",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Northern Africa",
         "flag": "sd.svg"
     },
     {
@@ -2296,6 +2712,8 @@
         "currency_code": "SRD",
         "currency_name": "Surinam Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "sr.svg"
     },
     {
@@ -2307,6 +2725,8 @@
         "currency_code": "NOK",
         "currency_name": "Norwegian Krone",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "sj.svg"
     },
     {
@@ -2318,6 +2738,8 @@
         "currency_code": "SEK",
         "currency_name": "Swedish Krona",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "se.svg"
     },
     {
@@ -2329,6 +2751,8 @@
         "currency_code": "CHF",
         "currency_name": "Swiss Franc",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Western Europe",
         "flag": "ch.svg"
     },
     {
@@ -2340,6 +2764,8 @@
         "currency_code": "SYP",
         "currency_name": "Syrian Pound",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "sy.svg"
     },
     {
@@ -2351,6 +2777,8 @@
         "currency_code": "TWD",
         "currency_name": "New Taiwan Dollar",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Eastern Asia",
         "flag": "tw.svg"
     },
     {
@@ -2362,6 +2790,8 @@
         "currency_code": "TJS",
         "currency_name": "Somoni",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Central Asia",
         "flag": "tj.svg"
     },
     {
@@ -2373,6 +2803,8 @@
         "currency_code": "TZS",
         "currency_name": "Tanzanian Shilling",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "tz.svg"
     },
     {
@@ -2384,6 +2816,8 @@
         "currency_code": "THB",
         "currency_name": "Baht",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "th.svg"
     },
     {
@@ -2395,6 +2829,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "tl.svg"
     },
     {
@@ -2406,6 +2842,8 @@
         "currency_code": "XOF",
         "currency_name": "CFA Franc BCEAO",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "tg.svg"
     },
     {
@@ -2417,6 +2855,8 @@
         "currency_code": "NZD",
         "currency_name": "New Zealand Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "tk.svg"
     },
     {
@@ -2428,6 +2868,8 @@
         "currency_code": "TOP",
         "currency_name": "Pa’anga",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "to.svg"
     },
     {
@@ -2439,6 +2881,8 @@
         "currency_code": "TTD",
         "currency_name": "Trinidad and Tobago Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "tt.svg"
     },
     {
@@ -2450,6 +2894,8 @@
         "currency_code": "GBP",
         "currency_name": "Pound Sterling",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Western Africa",
         "flag": "ta.svg"
     },
     {
@@ -2461,6 +2907,8 @@
         "currency_code": "TND",
         "currency_name": "Tunisian Dinar",
         "currency_decimals": 3,
+        "continent": "Africa",
+        "region": "Northern Africa",
         "flag": "tn.svg"
     },
     {
@@ -2472,6 +2920,8 @@
         "currency_code": "TRY",
         "currency_name": "Turkish Lira",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "tr.svg"
     },
     {
@@ -2483,6 +2933,8 @@
         "currency_code": "TMT",
         "currency_name": "Turkmenistan New Manat",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Central Asia",
         "flag": "tm.svg"
     },
     {
@@ -2494,6 +2946,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "tc.svg"
     },
     {
@@ -2505,6 +2959,8 @@
         "currency_code": "AUD",
         "currency_name": "Australian Dollar",
         "currency_decimals": 2,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "tv.svg"
     },
     {
@@ -2516,6 +2972,8 @@
         "currency_code": "UGX",
         "currency_name": "Uganda Shilling",
         "currency_decimals": 0,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "ug.svg"
     },
     {
@@ -2527,6 +2985,8 @@
         "currency_code": "UAH",
         "currency_name": "Hryvnia",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Eastern Europe",
         "flag": "ua.svg"
     },
     {
@@ -2538,6 +2998,8 @@
         "currency_code": "AED",
         "currency_name": "UAE Dirham",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "ae.svg"
     },
     {
@@ -2549,6 +3011,8 @@
         "currency_code": "GBP",
         "currency_name": "Pound Sterling",
         "currency_decimals": 2,
+        "continent": "Europe",
+        "region": "Northern Europe",
         "flag": "gb.svg"
     },
     {
@@ -2560,6 +3024,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Northern America",
         "flag": "us.svg"
     },
     {
@@ -2571,6 +3037,8 @@
         "currency_code": "UYU",
         "currency_name": "Peso Uruguayo",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "uy.svg"
     },
     {
@@ -2582,6 +3050,8 @@
         "currency_code": "UZS",
         "currency_name": "Uzbekistan Sum",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Central Asia",
         "flag": "uz.svg"
     },
     {
@@ -2593,6 +3063,8 @@
         "currency_code": "VUV",
         "currency_name": "Vatu",
         "currency_decimals": 0,
+        "continent": "Oceania",
+        "region": "Melanesia",
         "flag": "vu.svg"
     },
     {
@@ -2604,6 +3076,8 @@
         "currency_code": "VES",
         "currency_name": "Bolívar Soberano",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "South America",
         "flag": "ve.svg"
     },
     {
@@ -2615,6 +3089,8 @@
         "currency_code": "VND",
         "currency_name": "Dong",
         "currency_decimals": 0,
+        "continent": "Asia",
+        "region": "South-eastern Asia",
         "flag": "vn.svg"
     },
     {
@@ -2626,6 +3102,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "vg.svg"
     },
     {
@@ -2637,6 +3115,8 @@
         "currency_code": "USD",
         "currency_name": "US Dollar",
         "currency_decimals": 2,
+        "continent": "Americas",
+        "region": "Caribbean",
         "flag": "vi.svg"
     },
     {
@@ -2648,6 +3128,8 @@
         "currency_code": "XPF",
         "currency_name": "CFP Franc",
         "currency_decimals": 0,
+        "continent": "Oceania",
+        "region": "Polynesia",
         "flag": "wf.svg"
     },
     {
@@ -2659,6 +3141,8 @@
         "currency_code": "MAD",
         "currency_name": "Moroccan Dirham",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Northern Africa",
         "flag": "eh.svg"
     },
     {
@@ -2670,6 +3154,8 @@
         "currency_code": "YER",
         "currency_name": "Yemeni Rial",
         "currency_decimals": 2,
+        "continent": "Asia",
+        "region": "Western Asia",
         "flag": "ye.svg"
     },
     {
@@ -2681,6 +3167,8 @@
         "currency_code": "ZMW",
         "currency_name": "Zambian Kwacha",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "zm.svg"
     },
     {
@@ -2692,6 +3180,8 @@
         "currency_code": "ZWG",
         "currency_name": "Zimbabwe Gold",
         "currency_decimals": 2,
+        "continent": "Africa",
+        "region": "Eastern Africa",
         "flag": "zw.svg"
     }
 ]

@@ -24,6 +24,10 @@ final readonly class Country
         public int $currencyDecimals,
         /** The flag's file name in public/flags, such as "ke.svg". */
         public string $flag,
+        /** The UN M49 region: Africa, Americas, Asia, Europe or Oceania. */
+        public string $continent,
+        /** The most specific UN M49 group, such as "Eastern Africa" or "South America". */
+        public string $region,
     ) {}
 
     /**
@@ -37,7 +41,7 @@ final readonly class Country
     }
 
     /**
-     * @return array{iso2: string, iso3: string, name: string, phone_code: string, calling_code: string, currency_code: string, currency_name: string, currency_decimals: int, flag: string}
+     * @return array{iso2: string, iso3: string, name: string, phone_code: string, calling_code: string, currency_code: string, currency_name: string, currency_decimals: int, continent: string, region: string, flag: string}
      */
     public function toArray(): array
     {
@@ -50,6 +54,8 @@ final readonly class Country
             'currency_code' => $this->currencyCode,
             'currency_name' => $this->currencyName,
             'currency_decimals' => $this->currencyDecimals,
+            'continent' => $this->continent,
+            'region' => $this->region,
             'flag' => $this->flag,
         ];
     }

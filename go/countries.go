@@ -9,6 +9,7 @@ import (
 	"errors"
 	"fmt"
 	"os"
+	"slices"
 	"strings"
 	"sync"
 )
@@ -23,6 +24,8 @@ type Country struct {
 	CurrencyCode     string `json:"currency_code"`     // ISO 4217, such as "KES"
 	CurrencyName     string `json:"currency_name"`     //
 	CurrencyDecimals int    `json:"currency_decimals"` // ISO 4217 minor units: 2 for KES, 0 for JPY, 3 for KWD
+	Continent        string `json:"continent"`         // the UN M49 region: Africa, Americas, Asia, Europe or Oceania
+	Region           string `json:"region"`            // the most specific UN M49 group, such as "Eastern Africa"
 	Flag             string `json:"flag"`              // the flag's file name in the package's public/flags, such as "ke.svg"
 }
 
@@ -35,6 +38,10 @@ var (
 	ErrNoCountry = errors.New("countryutils: give a country, or set " + DefaultCountry)
 	// ErrUnknownCountry means the code is not a country's.
 	ErrUnknownCountry = errors.New("countryutils: no country has this code")
+	// ErrUnknownContinent means no country is in a continent of this name.
+	ErrUnknownContinent = errors.New("countryutils: there is no continent of this name")
+	// ErrUnknownRegion means no country is in a region of this name.
+	ErrUnknownRegion = errors.New("countryutils: there is no region of this name")
 )
 
 //go:embed countries.json
@@ -62,6 +69,62 @@ func Find(code string) (Country, bool) {
 		}
 	}
 	return Country{}, false
+}
+
+// Continents returns the continents, UN M49's regions, in alphabetical order: Africa, Americas,
+// Asia, Europe and Oceania.
+func Continents() []string {
+	return names(countries(), func(c Country) string { return c.Continent })
+}
+
+// Regions returns the regions, alphabetically: all of them if continent is "", or a continent's,
+// such as "Eastern Africa" for Africa.
+func Regions(continent string) ([]string, error) {
+	list := countries()
+	if continent != "" {
+		var err error
+		if list, err = InContinent(continent); err != nil {
+			return nil, err
+		}
+	}
+	return names(list, func(c Country) string { return c.Region }), nil
+}
+
+// InContinent returns the countries of a continent, such as "Africa", in any case, in the order
+// of the list.
+func InContinent(continent string) ([]Country, error) {
+	return within(continent, ErrUnknownContinent, func(c Country) string { return c.Continent })
+}
+
+// InRegion returns the countries of a region, such as "Eastern Africa", in any case, in the order
+// of the list.
+func InRegion(region string) ([]Country, error) {
+	return within(region, ErrUnknownRegion, func(c Country) string { return c.Region })
+}
+
+func names(list []Country, name func(Country) string) []string {
+	var out []string
+	for _, c := range list {
+		if !slices.Contains(out, name(c)) {
+			out = append(out, name(c))
+		}
+	}
+	slices.Sort(out)
+	return out
+}
+
+func within(wanted string, unknown error, name func(Country) string) ([]Country, error) {
+	key := strings.ToLower(strings.TrimSpace(wanted))
+	var found []Country
+	for _, c := range countries() {
+		if strings.ToLower(name(c)) == key {
+			found = append(found, c)
+		}
+	}
+	if found == nil {
+		return nil, fmt.Errorf("%w: %q", unknown, wanted)
+	}
+	return found, nil
 }
 
 // countryOrDefault returns the code given, or the default country's, upper-cased.
