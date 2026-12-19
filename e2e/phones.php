@@ -144,6 +144,17 @@ const MORE = [
     ['0911 234 56', 'ET'],     // a digit short
     ['0911 234 5678', 'ET'],   // too long
     ['+254 712 345 678', 'ET'], // a Kenyan mobile is not Ethiopian
+    ['0966 123 456', 'ZM'],    // MTN
+    ['0761 234 567', 'ZM'],    // MTN
+    ['0971 234 567', 'ZM'],    // Airtel
+    ['0771 234 567', 'ZM'],    // Airtel
+    ['0955 123 456', 'ZM'],    // ZAMTEL
+    ['0981 234 567', 'ZM'],    // Beeline Telecoms
+    ['0941 234 567', 'ZM'],    // not given to anyone yet: a mobile length, not valid
+    ['+260 966 123 456', 'ZM'],
+    ['0966 123 45', 'ZM'],     // a digit short
+    ['0966 123 4567', 'ZM'],   // too long
+    ['+251 911 234 567', 'ZM'], // an Ethiopian mobile is not Zambian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
