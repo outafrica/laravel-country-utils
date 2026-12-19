@@ -3,8 +3,10 @@
 namespace Outafrica\CountryUtils\Tests;
 
 use InvalidArgumentException;
+use Outafrica\CountryUtils\Continent;
 use Outafrica\CountryUtils\Countries;
 use Outafrica\CountryUtils\Facades\Countries as CountriesFacade;
+use Outafrica\CountryUtils\Region;
 use PHPUnit\Framework\Attributes\Test;
 
 class CountriesTest extends TestCase
@@ -124,5 +126,36 @@ class CountriesTest extends TestCase
         $this->expectException(InvalidArgumentException::class);
         $this->expectExceptionMessage('There is no region called `Sub-Saharan Africa`.');
         CountriesFacade::inRegion('Sub-Saharan Africa');
+    }
+
+    #[Test]
+    public function the_enums_name_every_continent_and_region_in_the_list(): void
+    {
+        $countries = new Countries;
+
+        $this->assertSame($countries->continents(), array_map(fn (Continent $c) => $c->value, Continent::cases()));
+        $this->assertSame($countries->regions(), array_map(fn (Region $r) => $r->value, Region::cases()));
+        foreach ($countries->all() as $country) {
+            $this->assertSame($country->continent, Region::from($country->region)->continent()->value, $country->iso2);
+        }
+        foreach (Continent::cases() as $continent) {
+            $this->assertSame($countries->regions($continent->value), array_map(fn (Region $r) => $r->value, $continent->regions()));
+        }
+    }
+
+    #[Test]
+    public function an_enum_finds_the_same_countries_as_its_name(): void
+    {
+        $countries = new Countries;
+
+        foreach (Continent::cases() as $continent) {
+            $this->assertSame($countries->inContinent($continent->value), $countries->inContinent($continent));
+            $this->assertSame($countries->regions($continent->value), $countries->regions($continent));
+        }
+        foreach (Region::cases() as $region) {
+            $this->assertSame($countries->inRegion($region->value), $countries->inRegion($region));
+        }
+        $this->assertArrayHasKey('KE', CountriesFacade::inRegion(Region::EasternAfrica));
+        $this->assertSame(Continent::Africa, Region::EasternAfrica->continent());
     }
 }

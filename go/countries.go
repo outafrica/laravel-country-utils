@@ -79,7 +79,7 @@ func Continents() []string {
 
 // Regions returns the regions, alphabetically: all of them if continent is "", or a continent's,
 // such as "Eastern Africa" for Africa.
-func Regions(continent string) ([]string, error) {
+func Regions(continent Continent) ([]string, error) {
 	list := countries()
 	if continent != "" {
 		var err error
@@ -90,16 +90,16 @@ func Regions(continent string) ([]string, error) {
 	return names(list, func(c Country) string { return c.Region }), nil
 }
 
-// InContinent returns the countries of a continent, such as "Africa", in any case, in the order
-// of the list.
-func InContinent(continent string) ([]Country, error) {
-	return within(continent, ErrUnknownContinent, func(c Country) string { return c.Continent })
+// InContinent returns the countries of a continent, such as Africa, or Continent("africa") in any
+// case, in the order of the list.
+func InContinent(continent Continent) ([]Country, error) {
+	return within(string(continent), ErrUnknownContinent, func(c Country) string { return c.Continent })
 }
 
-// InRegion returns the countries of a region, such as "Eastern Africa", in any case, in the order
-// of the list.
-func InRegion(region string) ([]Country, error) {
-	return within(region, ErrUnknownRegion, func(c Country) string { return c.Region })
+// InRegion returns the countries of a region, such as EasternAfrica, or Region("eastern africa")
+// in any case, in the order of the list.
+func InRegion(region Region) ([]Country, error) {
+	return within(string(region), ErrUnknownRegion, func(c Country) string { return c.Region })
 }
 
 func names(list []Country, name func(Country) string) []string {

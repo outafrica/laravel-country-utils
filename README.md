@@ -33,9 +33,11 @@ COUNTRY_UTILS_DEFAULT_COUNTRY=KE
 ```
 
 ```php
+use Outafrica\CountryUtils\Continent;
 use Outafrica\CountryUtils\Facades\Countries;
 use Outafrica\CountryUtils\Facades\Money;
 use Outafrica\CountryUtils\Facades\Phone;
+use Outafrica\CountryUtils\Region;
 
 $kenya = Countries::get('KE');     // or 'KEN'; find() returns null instead of throwing
 $kenya->name;                      // 'Kenya'
@@ -47,9 +49,12 @@ $kenya->region;                    // 'Eastern Africa'
 $kenya->flagUrl();                 // 'https://your.app/vendor/country-utils/flags/ke.svg'
 
 Countries::continents();           // ['Africa', 'Americas', 'Asia', 'Europe', 'Oceania']
-Countries::regions('Africa');      // ['Eastern Africa', 'Middle Africa', 'Northern Africa', ...]
-Countries::inContinent('Africa');  // the 61 countries of Africa, keyed by code, in the list's order
-Countries::inRegion('Eastern Africa');  // Kenya, Tanzania, Uganda and 18 more
+Countries::regions(Continent::Africa);       // ['Eastern Africa', 'Middle Africa', 'Northern Africa', ...]
+Countries::inContinent(Continent::Africa);   // the 61 countries of Africa, keyed by code, in the list's order
+Countries::inRegion(Region::EasternAfrica);  // Kenya, Tanzania, Uganda and 18 more
+Region::EasternAfrica->continent();          // Continent::Africa
+Continent::Africa->regions();                // [Region::EasternAfrica, Region::MiddleAfrica, ...]
+Region::from($kenya->region);                // Region::EasternAfrica
 
 Phone::isValid('0712 345678', 'KE');              // true
 Phone::isMobile('020 2012345', 'KE');              // false, a Nairobi landline
@@ -70,7 +75,7 @@ An amount gets as many decimals as its currency has in ISO 4217, unless you give
 
 `hasMobileLength` is for numbers the data doesn't know yet. Telcos get new ranges some weeks before Google's data has them, so a number that isn't valid but has the length of the country's mobile numbers may be a new one: warn the user rather than stopping them.
 
-Continents and regions are the United Nations' M49 groups. A name may be in any case; one that isn't a continent or region throws an `InvalidArgumentException`.
+Continents and regions are the United Nations' M49 groups. The `Continent` and `Region` enums name every one, so a typo fails before it runs and an editor can find every use. A name works too, in any case; one that isn't a continent or region throws an `InvalidArgumentException`.
 
 The classes behind the facades are `Countries`, `Phone` and `Money`, so you can inject them instead. An unknown country or currency throws an `InvalidArgumentException`, and a number that isn't valid gives `null`, so a mistake never prints a half-empty value.
 
@@ -99,13 +104,16 @@ laravel-country-utils = "0.4"
 ```
 
 ```rust
-use laravel_country_utils::{find, in_continent, in_region, money, phone, regions};
+use laravel_country_utils::{find, in_continent, in_region, money, phone, regions, Continent, Region};
 
 let kenya = find("KE").unwrap();
 assert_eq!(kenya.currency_code, "KES");
 assert_eq!((kenya.continent.as_str(), kenya.region.as_str()), ("Africa", "Eastern Africa"));
-assert_eq!(in_continent("Africa").unwrap().len(), 61);
-assert!(in_region("eastern africa").unwrap().contains(&kenya));
+assert_eq!(in_continent(Continent::Africa).unwrap().len(), 61);
+assert!(in_region(Region::EasternAfrica).unwrap().contains(&kenya));
+assert!(in_region("eastern africa").unwrap().contains(&kenya)); // a name works too, in any case
+assert_eq!(Region::EasternAfrica.continent(), Continent::Africa);
+assert_eq!(kenya.region.parse::<Region>().unwrap(), Region::EasternAfrica);
 assert_eq!(regions(Some("Americas")).unwrap(), ["Caribbean", "Central America", "Northern America", "South America"]);
 
 assert_eq!(phone::is_valid("0712 345678", Some("KE")), Ok(true));
@@ -137,9 +145,11 @@ kenya.Continent    // "Africa"
 kenya.Region       // "Eastern Africa"
 
 countryutils.Continents()               // [Africa Americas Asia Europe Oceania]
-countryutils.Regions("Africa")          // [Eastern Africa Middle Africa ...], nil; "" for every region
-countryutils.InContinent("Africa")      // the 61 countries of Africa, nil
-countryutils.InRegion("Eastern Africa") // Kenya, Tanzania, Uganda and 18 more, nil
+countryutils.Regions(countryutils.Africa)            // [Eastern Africa Middle Africa ...], nil; "" for every region
+countryutils.InContinent(countryutils.Africa)        // the 61 countries of Africa, nil
+countryutils.InRegion(countryutils.EasternAfrica)    // Kenya, Tanzania, Uganda and 18 more, nil
+countryutils.EasternAfrica.Continent()               // countryutils.Africa
+countryutils.InRegion(countryutils.Region(name))     // a name from elsewhere, in any case
 
 countryutils.IsValidPhone("0712 345678", "KE")                       // true, nil
 countryutils.IsMobilePhone("020 2012345", "KE")                      // false, nil

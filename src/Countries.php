@@ -69,13 +69,13 @@ class Countries
 
     /**
      * The regions, alphabetically: all of them, or a continent's, such as "Eastern Africa" for
-     * Africa.
+     * Continent::Africa or "Africa".
      *
      * @return list<string>
      *
      * @throws InvalidArgumentException for a continent that isn't one
      */
-    public function regions(?string $continent = null): array
+    public function regions(Continent|string|null $continent = null): array
     {
         $countries = $continent === null ? $this->all() : $this->inContinent($continent);
 
@@ -83,29 +83,29 @@ class Countries
     }
 
     /**
-     * The countries of a continent, such as "Africa", in any case, keyed by alpha-2 code in the
+     * The countries of a continent, such as Continent::Africa or "Africa" in any case, keyed by alpha-2 code in the
      * order of the list.
      *
      * @return array<string, Country>
      *
      * @throws InvalidArgumentException for a continent that isn't one
      */
-    public function inContinent(string $continent): array
+    public function inContinent(Continent|string $continent): array
     {
-        return $this->within('continent', $continent, fn (Country $country) => $country->continent);
+        return $this->within('continent', $continent instanceof Continent ? $continent->value : $continent, fn (Country $country) => $country->continent);
     }
 
     /**
-     * The countries of a region, such as "Eastern Africa", in any case, keyed by alpha-2 code in
+     * The countries of a region, such as Region::EasternAfrica or "Eastern Africa" in any case, keyed by alpha-2 code in
      * the order of the list.
      *
      * @return array<string, Country>
      *
      * @throws InvalidArgumentException for a region that isn't one
      */
-    public function inRegion(string $region): array
+    public function inRegion(Region|string $region): array
     {
-        return $this->within('region', $region, fn (Country $country) => $country->region);
+        return $this->within('region', $region instanceof Region ? $region->value : $region, fn (Country $country) => $country->region);
     }
 
     /**
