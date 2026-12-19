@@ -17060,6 +17060,105 @@
         "carrier": "MTN"
     },
     {
+        "number": "076 123 456",
+        "country": "SL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23276123456",
+        "international": "+232 76 123456",
+        "national": "(076) 123456",
+        "rfc3966": "tel:+232-76-123456",
+        "country_of": "SL",
+        "carrier": "Orange"
+    },
+    {
+        "number": "077 123 456",
+        "country": "SL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23277123456",
+        "international": "+232 77 123456",
+        "national": "(077) 123456",
+        "rfc3966": "tel:+232-77-123456",
+        "country_of": "SL",
+        "carrier": "Africell"
+    },
+    {
+        "number": "088 123 456",
+        "country": "SL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23288123456",
+        "international": "+232 88 123456",
+        "national": "(088) 123456",
+        "rfc3966": "tel:+232-88-123456",
+        "country_of": "SL",
+        "carrier": "Africell"
+    },
+    {
+        "number": "034 123 456",
+        "country": "SL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23234123456",
+        "international": "+232 34 123456",
+        "national": "(034) 123456",
+        "rfc3966": "tel:+232-34-123456",
+        "country_of": "SL",
+        "carrier": "QCELL"
+    },
+    {
+        "number": "050 123 456",
+        "country": "SL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+232 76 123 456",
+        "country": "SL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23276123456",
+        "international": "+232 76 123456",
+        "national": "(076) 123456",
+        "rfc3966": "tel:+232-76-123456",
+        "country_of": "SL",
+        "carrier": "Orange"
+    },
+    {
+        "number": "076 123 45",
+        "country": "SL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "076 123 4567",
+        "country": "SL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+231 77 123 4567",
+        "country": "SL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+231771234567",
+        "international": "+231 77 123 4567",
+        "national": "077 123 4567",
+        "rfc3966": "tel:+231-77-123-4567",
+        "country_of": "LR",
+        "carrier": "Orange"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

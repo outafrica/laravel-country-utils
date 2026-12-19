@@ -246,6 +246,15 @@ const MORE = [
     ['0886 123 45', 'LR'],     // a digit short
     ['0886 123 4567', 'LR'],   // too long
     ['+233 24 123 4567', 'LR'], // a Ghanaian mobile is not from Liberia
+    ['076 123 456', 'SL'],     // Orange
+    ['077 123 456', 'SL'],     // Africell
+    ['088 123 456', 'SL'],     // Africell
+    ['034 123 456', 'SL'],     // QCELL
+    ['050 123 456', 'SL'],     // not a mobile range
+    ['+232 76 123 456', 'SL'], // the trunk 0 is dropped after +232
+    ['076 123 45', 'SL'],      // a digit short
+    ['076 123 4567', 'SL'],    // too long
+    ['+231 77 123 4567', 'SL'], // a Liberian mobile is not from Sierra Leone
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
