@@ -97,6 +97,19 @@ const MORE = [
     ['7912 345', 'BI'],        // too short: Burundi has no trunk prefix
     ['79 12 34 567', 'BI'],    // too long
     ['+250 788 123 456', 'BI'], // a Rwandan mobile is not Burundian
+    ['0912 345 678', 'SS'],    // Zain
+    ['0922 345 678', 'SS'],    // MTN
+    ['0992 345 678', 'SS'],    // MTN
+    ['0982 345 678', 'SS'],    // Digitel
+    ['0972 345 678', 'SS'],    // Gemtel
+    ['0952 345 678', 'SS'],    // Network of the World
+    ['0122 345 678', 'SS'],    // Sudatel
+    ['0942 345 678', 'SS'],    // not given to anyone yet: a mobile length, not valid
+    ['+211 912 345 678', 'SS'],
+    ['0182 345 678', 'SS'],    // a landline: valid, not mobile
+    ['0912 345 67', 'SS'],     // too short: the 0 doesn't count
+    ['0912 345 6789', 'SS'],   // too long
+    ['+256 772 123 456', 'SS'], // a Ugandan mobile is not South Sudanese
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
