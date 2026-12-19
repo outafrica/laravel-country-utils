@@ -228,6 +228,15 @@ const MORE = [
     ['72 123 45', 'BW'],       // a digit short
     ['72 123 4567', 'BW'],     // too long
     ['+242 06 612 3456', 'BW'], // a Congolese mobile is not from Botswana
+    ['024 123 4567', 'GH'],    // MTN
+    ['020 123 4567', 'GH'],    // Telecel
+    ['027 123 4567', 'GH'],    // at (AirtelTigo)
+    ['059 123 4567', 'GH'],    // MTN
+    ['052 123 4567', 'GH'],    // not a mobile range
+    ['+233 24 123 4567', 'GH'], // the trunk 0 is dropped after +233
+    ['024 123 456', 'GH'],     // a digit short
+    ['024 123 45678', 'GH'],   // too long
+    ['+267 72 123 456', 'GH'], // a Botswana mobile is not from Ghana
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
