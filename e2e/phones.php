@@ -264,6 +264,15 @@ const MORE = [
     ['770 123', 'GM'],         // a digit short
     ['770 12345', 'GM'],       // too long
     ['+232 76 123 456', 'GM'], // a Sierra Leonean mobile is not from The Gambia
+    ['77 123 45 67', 'SN'],    // Orange
+    ['78 123 45 67', 'SN'],    // Orange
+    ['76 123 45 67', 'SN'],    // Yas
+    ['75 123 45 67', 'SN'],    // Promobile
+    ['74 123 45 67', 'SN'],    // not a mobile range
+    ['+221 77 123 45 67', 'SN'], // no trunk 0: the same nine digits after +221
+    ['77 123 45 6', 'SN'],     // a digit short
+    ['77 123 45 678', 'SN'],   // too long
+    ['+220 770 1234', 'SN'],   // a Gambian mobile is not from Senegal
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
