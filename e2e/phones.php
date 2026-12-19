@@ -219,6 +219,15 @@ const MORE = [
     ['06 612 345', 'CG'],      // a digit short
     ['06 612 34567', 'CG'],    // too long
     ['+268 7812 3456', 'CG'],  // a Swazi mobile is not from Congo
+    ['74 123 456', 'BW'],      // Mascom
+    ['72 123 456', 'BW'],      // Orange
+    ['73 123 456', 'BW'],      // BTC Mobile
+    ['75 412 345', 'BW'],      // Mascom, in a range split three ways
+    ['79 281 234', 'BW'],      // not a mobile range
+    ['+267 72 123 456', 'BW'],
+    ['72 123 45', 'BW'],       // a digit short
+    ['72 123 4567', 'BW'],     // too long
+    ['+242 06 612 3456', 'BW'], // a Congolese mobile is not from Botswana
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
