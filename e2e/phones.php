@@ -273,6 +273,14 @@ const MORE = [
     ['77 123 45 6', 'SN'],     // a digit short
     ['77 123 45 678', 'SN'],   // too long
     ['+220 770 1234', 'SN'],   // a Gambian mobile is not from Senegal
+    ['07 07 12 34 56', 'CI'],  // Orange
+    ['05 05 12 34 56', 'CI'],  // MTN
+    ['01 01 12 34 56', 'CI'],  // Moov
+    ['09 01 12 34 56', 'CI'],  // not a mobile range
+    ['+225 07 07 12 34 56', 'CI'], // the leading 0 stays after +225
+    ['07 07 12 34 5', 'CI'],   // a digit short
+    ['07 07 12 34 567', 'CI'], // too long
+    ['+221 77 123 45 67', 'CI'], // a Senegalese mobile is not from Côte d'Ivoire
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
