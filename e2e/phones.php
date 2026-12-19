@@ -174,6 +174,15 @@ const MORE = [
     ['84 123 456', 'MZ'],      // a digit short
     ['84 123 45678', 'MZ'],    // too long
     ['+265 991 234 567', 'MZ'], // a Malawian mobile is not Mozambican
+    ['0771 234 567', 'ZW'],    // Econet
+    ['0782 345 678', 'ZW'],    // Econet
+    ['0721 234 567', 'ZW'],    // Net*One
+    ['0733 123 456', 'ZW'],    // Telecel
+    ['0741 234 567', 'ZW'],    // not given to anyone: a mobile length, not valid
+    ['+263 77 123 4567', 'ZW'],
+    ['0771 234 56', 'ZW'],     // a digit short
+    ['0771 234 5678', 'ZW'],   // too long
+    ['+258 84 123 4567', 'ZW'], // a Mozambican mobile is not Zimbabwean
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

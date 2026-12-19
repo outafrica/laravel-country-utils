@@ -16274,6 +16274,105 @@
         "carrier": "Airtel"
     },
     {
+        "number": "0771 234 567",
+        "country": "ZW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+263771234567",
+        "international": "+263 77 123 4567",
+        "national": "077 123 4567",
+        "rfc3966": "tel:+263-77-123-4567",
+        "country_of": "ZW",
+        "carrier": "Econet"
+    },
+    {
+        "number": "0782 345 678",
+        "country": "ZW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+263782345678",
+        "international": "+263 78 234 5678",
+        "national": "078 234 5678",
+        "rfc3966": "tel:+263-78-234-5678",
+        "country_of": "ZW",
+        "carrier": "Econet"
+    },
+    {
+        "number": "0721 234 567",
+        "country": "ZW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+263721234567",
+        "international": "+263 72 123 4567",
+        "national": "072 123 4567",
+        "rfc3966": "tel:+263-72-123-4567",
+        "country_of": "ZW",
+        "carrier": "Net*One"
+    },
+    {
+        "number": "0733 123 456",
+        "country": "ZW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+263733123456",
+        "international": "+263 73 312 3456",
+        "national": "073 312 3456",
+        "rfc3966": "tel:+263-73-312-3456",
+        "country_of": "ZW",
+        "carrier": "Telecel"
+    },
+    {
+        "number": "0741 234 567",
+        "country": "ZW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+263 77 123 4567",
+        "country": "ZW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+263771234567",
+        "international": "+263 77 123 4567",
+        "national": "077 123 4567",
+        "rfc3966": "tel:+263-77-123-4567",
+        "country_of": "ZW",
+        "carrier": "Econet"
+    },
+    {
+        "number": "0771 234 56",
+        "country": "ZW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0771 234 5678",
+        "country": "ZW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+258 84 123 4567",
+        "country": "ZW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+258841234567",
+        "international": "+258 84 123 4567",
+        "national": "84 123 4567",
+        "rfc3966": "tel:+258-84-123-4567",
+        "country_of": "MZ",
+        "carrier": "Vodacom"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
