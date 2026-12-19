@@ -1,9 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.5.0 (2026-12-19)
 
 - `Continent` and `Region` enums name every continent and region, so code can't misspell one and an editor finds every use. `inContinent`, `inRegion` and `regions` take them; each region gives its continent, each continent its regions, and both their countries. A test fails if they ever differ from the data
 - PHP and Rust still take a name, in any case. In Go, `InContinent`, `InRegion` and `Regions` now take a `Continent` or `Region`: quoted names still compile, but a `string` variable needs `countryutils.Continent(name)`
+- Tests Burundi's mobile networks: Lumitel, Leo, Onatel and Smart Mobile, an unassigned range, a landline and wrong lengths
 
 ## 0.4.0 (2026-12-19)
 
