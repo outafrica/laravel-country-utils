@@ -18538,6 +18538,79 @@
         "carrier": "Orange"
     },
     {
+        "number": "332 45 67",
+        "country": "KM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2693324567",
+        "international": "+269 332 45 67",
+        "national": "332 45 67",
+        "rfc3966": "tel:+269-332-45-67",
+        "country_of": "KM",
+        "carrier": "Comores Telecom"
+    },
+    {
+        "number": "432 45 67",
+        "country": "KM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2694324567",
+        "international": "+269 432 45 67",
+        "national": "432 45 67",
+        "rfc3966": "tel:+269-432-45-67",
+        "country_of": "KM",
+        "carrier": "TELCO"
+    },
+    {
+        "number": "532 45 67",
+        "country": "KM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+269 332 45 67",
+        "country": "KM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2693324567",
+        "international": "+269 332 45 67",
+        "national": "332 45 67",
+        "rfc3966": "tel:+269-332-45-67",
+        "country_of": "KM",
+        "carrier": "Comores Telecom"
+    },
+    {
+        "number": "332 45 6",
+        "country": "KM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "332 45 678",
+        "country": "KM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+240 222 45 67 89",
+        "country": "KM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+240222456789",
+        "international": "+240 222 456 789",
+        "national": "222 456 789",
+        "rfc3966": "tel:+240-222-456-789",
+        "country_of": "GQ",
+        "carrier": "GETESA"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
