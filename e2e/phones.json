@@ -18465,6 +18465,79 @@
         "carrier": "Airtel"
     },
     {
+        "number": "222 45 67 89",
+        "country": "GQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+240222456789",
+        "international": "+240 222 456 789",
+        "national": "222 456 789",
+        "rfc3966": "tel:+240-222-456-789",
+        "country_of": "GQ",
+        "carrier": "GETESA"
+    },
+    {
+        "number": "551 23 45 67",
+        "country": "GQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+240551234567",
+        "international": "+240 551 234 567",
+        "national": "551 234 567",
+        "rfc3966": "tel:+240-551-234-567",
+        "country_of": "GQ",
+        "carrier": "Muni"
+    },
+    {
+        "number": "444 12 34 56",
+        "country": "GQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+240 222 45 67 89",
+        "country": "GQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+240222456789",
+        "international": "+240 222 456 789",
+        "national": "222 456 789",
+        "rfc3966": "tel:+240-222-456-789",
+        "country_of": "GQ",
+        "carrier": "GETESA"
+    },
+    {
+        "number": "222 45 67 8",
+        "country": "GQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "222 45 67 890",
+        "country": "GQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+236 72 12 34 56",
+        "country": "GQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+23672123456",
+        "international": "+236 72 12 34 56",
+        "national": "72 12 34 56",
+        "rfc3966": "tel:+236-72-12-34-56",
+        "country_of": "CF",
+        "carrier": "Orange"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

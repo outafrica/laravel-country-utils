@@ -373,6 +373,13 @@ const MORE = [
     ['72 12 34 5', 'CF'],      // a digit short
     ['72 12 34 567', 'CF'],    // too long
     ['+235 66 12 34 56', 'CF'], // a Chadian mobile is not from the Central African Republic
+    ['222 45 67 89', 'GQ'],    // GETESA
+    ['551 23 45 67', 'GQ'],    // Muni
+    ['444 12 34 56', 'GQ'],    // not a valid range
+    ['+240 222 45 67 89', 'GQ'], // no trunk 0: the same nine digits after +240
+    ['222 45 67 8', 'GQ'],     // a digit short
+    ['222 45 67 890', 'GQ'],   // too long
+    ['+236 72 12 34 56', 'GQ'], // a Central African mobile is not from Equatorial Guinea
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
