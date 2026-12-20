@@ -18366,6 +18366,105 @@
         "carrier": "Airtel"
     },
     {
+        "number": "72 12 34 56",
+        "country": "CF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23672123456",
+        "international": "+236 72 12 34 56",
+        "national": "72 12 34 56",
+        "rfc3966": "tel:+236-72-12-34-56",
+        "country_of": "CF",
+        "carrier": "Orange"
+    },
+    {
+        "number": "75 12 34 56",
+        "country": "CF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23675123456",
+        "international": "+236 75 12 34 56",
+        "national": "75 12 34 56",
+        "rfc3966": "tel:+236-75-12-34-56",
+        "country_of": "CF",
+        "carrier": "Telecel"
+    },
+    {
+        "number": "77 12 34 56",
+        "country": "CF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23677123456",
+        "international": "+236 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+236-77-12-34-56",
+        "country_of": "CF",
+        "carrier": "Nationlink"
+    },
+    {
+        "number": "70 12 34 56",
+        "country": "CF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23670123456",
+        "international": "+236 70 12 34 56",
+        "national": "70 12 34 56",
+        "rfc3966": "tel:+236-70-12-34-56",
+        "country_of": "CF",
+        "carrier": "A-Cell"
+    },
+    {
+        "number": "71 12 34 56",
+        "country": "CF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+236 72 12 34 56",
+        "country": "CF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+23672123456",
+        "international": "+236 72 12 34 56",
+        "national": "72 12 34 56",
+        "rfc3966": "tel:+236-72-12-34-56",
+        "country_of": "CF",
+        "carrier": "Orange"
+    },
+    {
+        "number": "72 12 34 5",
+        "country": "CF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "72 12 34 567",
+        "country": "CF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+235 66 12 34 56",
+        "country": "CF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+23566123456",
+        "international": "+235 66 12 34 56",
+        "national": "66 12 34 56",
+        "rfc3966": "tel:+235-66-12-34-56",
+        "country_of": "TD",
+        "carrier": "Airtel"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
