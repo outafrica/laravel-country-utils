@@ -380,6 +380,13 @@ const MORE = [
     ['222 45 67 8', 'GQ'],     // a digit short
     ['222 45 67 890', 'GQ'],   // too long
     ['+236 72 12 34 56', 'GQ'], // a Central African mobile is not from Equatorial Guinea
+    ['332 45 67', 'KM'],       // Comores Telecom
+    ['432 45 67', 'KM'],       // TELCO
+    ['532 45 67', 'KM'],       // not a valid range
+    ['+269 332 45 67', 'KM'],  // no trunk 0: the same seven digits after +269
+    ['332 45 6', 'KM'],        // a digit short
+    ['332 45 678', 'KM'],      // too long
+    ['+240 222 45 67 89', 'KM'], // an Equatoguinean mobile is not from Comoros
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
