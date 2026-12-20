@@ -364,6 +364,15 @@ const MORE = [
     ['66 12 34 5', 'TD'],      // a digit short
     ['66 12 34 567', 'TD'],    // too long
     ['+241 77 12 34 56', 'TD'], // a Gabonese mobile is not from Chad
+    ['72 12 34 56', 'CF'],     // Orange
+    ['75 12 34 56', 'CF'],     // Telecel
+    ['77 12 34 56', 'CF'],     // Nationlink
+    ['70 12 34 56', 'CF'],     // A-Cell
+    ['71 12 34 56', 'CF'],     // not a valid range
+    ['+236 72 12 34 56', 'CF'], // no trunk 0: the same eight digits after +236
+    ['72 12 34 5', 'CF'],      // a digit short
+    ['72 12 34 567', 'CF'],    // too long
+    ['+235 66 12 34 56', 'CF'], // a Chadian mobile is not from the Central African Republic
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
