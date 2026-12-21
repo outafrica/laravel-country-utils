@@ -581,6 +581,23 @@ const MORE = [
     ['07 123 45', 'ER'],  // a digit short
     ['07 123 4578', 'ER'],  // too long
     ['+248 2 712 345', 'ER'],  // a Seychellois mobile is not Eritrean
+    ['0803 123 4567', 'NG'],  // MTN
+    ['803 123 4567', 'NG'],  // without the trunk 0
+    ['0913 123 4567', 'NG'],  // MTN
+    ['0702 512 3456', 'NG'],  // MTN's part of 0702
+    ['0802 345 6789', 'NG'],  // Airtel
+    ['0911 234 5678', 'NG'],  // Airtel
+    ['0805 123 4567', 'NG'],  // Glo
+    ['0915 123 4567', 'NG'],  // Glo
+    ['0809 123 4567', 'NG'],  // 9mobile
+    ['0914 123 4567', 'NG'],  // a mobile range with no carrier in the data
+    ['0917 123 4567', 'NG'],  // just past 0910 to 0916, not valid
+    ['0201 234 5678', 'NG'],  // a landline in Lagos, as long as a mobile
+    ['+234 803 123 4567', 'NG'],
+    ['+234 0803 123 4567', 'NG'],  // the trunk 0 kept after the country code
+    ['0803 123 456', 'NG'],  // a digit short
+    ['0803 123 45678', 'NG'],  // a digit too many
+    ['+291 7 123 457', 'NG'],  // an Eritrean mobile is not Nigerian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
