@@ -7,6 +7,7 @@
 use std::collections::HashMap;
 use std::sync::{LazyLock, Mutex};
 
+use phonenumber::country::Source;
 use phonenumber::metadata::{Database, Descriptor, Metadata};
 use phonenumber::{Mode, PhoneNumber, country};
 use regex::{Regex, RegexBuilder};
@@ -164,23 +165,46 @@ pub fn country_of(number: &str) -> Option<String> {
     region_of(&parsed).filter(|region| *region != "001").map(str::to_string)
 }
 
-/// Parses the number as written in the region. Like Google's libphonenumber, and unlike the Rust
-/// port, a leading country code without "+" is only taken off when that makes the number valid,
-/// so Rwanda's "250 123 456" stays a Rwandan number starting 250.
+/// Parses the number as written in the region, as Google's libphonenumber does. The Rust port
+/// takes a leading calling code without "+" off too readily, so that is decided here.
 fn parse(number: &str, region: country::Id) -> Option<PhoneNumber> {
     if number.len() > MAX_LENGTH {
         return None;
     }
     let parsed = phonenumber::parse_with(&DATABASE, Some(region), number).ok();
-    if parsed.as_ref().is_some_and(|parsed| region_of(parsed).is_some()) || number.trim_start().starts_with('+') {
+    let source = parsed.as_ref().map(|parsed| parsed.code().source());
+    if number.trim_start().starts_with('+') || matches!(source, Some(Source::Plus | Source::Idd)) {
         return parsed;
     }
-    let digits: String = number.chars().filter(char::is_ascii_digit).collect();
-    let code = DATABASE.by_id(region.as_ref())?.country_code();
-    phonenumber::parse_with(&DATABASE, Some(region), format!("+{code}{digits}"))
-        .ok()
-        .filter(|whole| valid_for(whole, region.as_ref()))
-        .or(parsed)
+
+    let meta = DATABASE.by_id(region.as_ref())?;
+    let code = meta.country_code().to_string();
+    // The number with nothing taken off: all of it follows the calling code.
+    let whole = phonenumber::parse_with(&DATABASE, Some(region), format!("+{code}{}", number.trim_start())).ok();
+    let mut digits: String = number.chars().filter(char::is_ascii_digit).collect();
+    if let Some(extension) = whole.as_ref().or(parsed.as_ref()).and_then(PhoneNumber::extension) {
+        digits.truncate(digits.len().saturating_sub(extension.as_ref().len()));
+    }
+    if digits.starts_with(&code) {
+        return if source == Some(Source::Number) && has_calling_code(meta, &digits, parsed.as_ref()) {
+            parsed
+        } else {
+            whole
+        };
+    }
+    parsed
+}
+
+/// Whether digits that start with the region's calling code are a number written with that code,
+/// `without` being what is left of them. By Google's rule they are if only what is left fits the
+/// region's numbers, so Rwanda's "250 123 456" stays a Rwandan number starting 250, or if all the
+/// digits are too many for one.
+fn has_calling_code(meta: &Metadata, digits: &str, without: Option<&PhoneNumber>) -> bool {
+    let general = meta.descriptors().general();
+    let longest = types(meta).into_iter().flat_map(Descriptor::possible_length).max();
+    let too_long = longest.is_some_and(|&longest| digits.len() > longest.into());
+    too_long
+        || (!matches(general, digits) && without.is_some_and(|left| matches(general, &left.national().to_string())))
 }
 
 /// The region the number belongs to, worked out as Google's libphonenumber does: the first of the
@@ -249,8 +273,14 @@ fn kind(meta: &Metadata, national: &str) -> Kind {
 
 /// Whether the national number fully matches the region's general pattern and one of its types.
 fn known_type(meta: &Metadata, national: &str) -> bool {
+    matches(meta.descriptors().general(), national)
+        && types(meta).into_iter().any(|descriptor| matches(descriptor, national))
+}
+
+/// The region's kinds of number, those it has.
+fn types(meta: &Metadata) -> Vec<&Descriptor> {
     let descriptors = meta.descriptors();
-    let types = [
+    [
         descriptors.fixed_line(),
         descriptors.mobile(),
         descriptors.toll_free(),
@@ -261,9 +291,10 @@ fn known_type(meta: &Metadata, national: &str) -> bool {
         descriptors.pager(),
         descriptors.uan(),
         descriptors.voicemail(),
-    ];
-    matches(descriptors.general(), national)
-        && types.into_iter().flatten().any(|descriptor| matches(descriptor, national))
+    ]
+    .into_iter()
+    .flatten()
+    .collect()
 }
 
 /// A whole-number match, as libphonenumber's patterns mean. The Rust port's `Descriptor::is_match`
