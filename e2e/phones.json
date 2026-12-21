@@ -23666,6 +23666,161 @@
         "carrier": "Metfone"
     },
     {
+        "number": "+62 00812 345 678",
+        "country": "ID",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "00712 345 678",
+        "country": "KE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+254 00712 345 678",
+        "country": "KE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+44 007400 123456",
+        "country": "GB",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "0712 345 678",
+        "country": "KE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+254712345678",
+        "international": "+254 712 345678",
+        "national": "0712 345678",
+        "rfc3966": "tel:+254-712-345678",
+        "country_of": "KE",
+        "carrier": "Safaricom"
+    },
+    {
+        "number": "+93 00023164878",
+        "country": "AF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "08099730282",
+        "country": "AX",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+1 112642353880",
+        "country": "AI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "1 1684 622 1070",
+        "country": "AS",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+16846221070",
+        "international": "+1 684-622-1070",
+        "national": "(684) 622-1070",
+        "rfc3966": "tel:+1-684-622-1070",
+        "country_of": "AS",
+        "carrier": null
+    },
+    {
+        "number": "+1 16846221070",
+        "country": "AS",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+16846221070",
+        "international": "+1 684-622-1070",
+        "national": "(684) 622-1070",
+        "rfc3966": "tel:+1-684-622-1070",
+        "country_of": "AS",
+        "carrier": null
+    },
+    {
+        "number": "0011960491636",
+        "country": "BR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "0 15 11 960491636",
+        "country": "BR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5511960491636",
+        "international": "+55 11 96049-1636",
+        "national": "(11) 96049-1636",
+        "rfc3966": "tel:+55-11-96049-1636",
+        "country_of": "BR",
+        "carrier": null
+    },
+    {
+        "number": "12646700708",
+        "country": "AI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+358 9727167954",
+        "country": "AX",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "00629",
+        "country": "AC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+254712-345678",
+        "country": "KE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+254712345678",
+        "international": "+254 712 345678",
+        "national": "0712 345678",
+        "rfc3966": "tel:+254-712-345678",
+        "country_of": "KE",
+        "carrier": "Safaricom"
+    },
+    {
+        "number": "00800 1234 5320",
+        "country": "AT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+80012345320",
+        "international": "+800 1234 5320",
+        "national": "1234 5320",
+        "rfc3966": "tel:+800-1234-5320",
+        "country_of": null,
+        "carrier": null
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
