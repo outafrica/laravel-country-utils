@@ -451,6 +451,19 @@ const MORE = [
     ['0661 23 45 6', 'DZ'],  // a digit short
     ['0661 23 45 678', 'DZ'],  // too long
     ['+216 22 345 678', 'DZ'],  // a Tunisian mobile is not from Algeria
+    ['091 234 5670', 'LY'],  // Al-Madar
+    ['092 345 6780', 'LY'],  // Libyana
+    ['093 456 7890', 'LY'],  // Al-Madar's second range
+    ['094 567 8901', 'LY'],  // Libyana's second range
+    ['095 678 9012', 'LY'],  // Libya Telecom & Technology
+    ['021 234 5670', 'LY'],  // a Tripoli landline
+    ['097 123 4567', 'LY'],  // not a valid range
+    ['+218 91 234 5670', 'LY'],
+    ['+218 091 234 5670', 'LY'],  // the trunk 0 kept after +218
+    ['91 234 5670', 'LY'],  // without the trunk 0
+    ['091 234 567', 'LY'],  // a digit short
+    ['091 234 56701', 'LY'],  // too long
+    ['+213 661 23 45 67', 'LY'],  // an Algerian mobile is not from Libya
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
