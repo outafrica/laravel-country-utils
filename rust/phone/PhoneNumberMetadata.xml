@@ -1739,7 +1739,7 @@
         </numberFormat>
       </availableFormats>
       <generalDesc>
-        <nationalNumberPattern>1\d{3,12}|2\d{6,12}|43(?:(?:0\d|5[02-9])\d{3,9}|2\d{4,5}|[3467]\d{4}|8\d{4,6}|9\d{4,7})|5\d{4,12}|8\d{7,12}|9\d{8,12}|(?:[367]\d|4[0-24-9])\d{4,11}</nationalNumberPattern>
+        <nationalNumberPattern>1\d{3,12}|2\d{6,12}|43(?:2\d{4,5}|[3467]\d{4}|5[02-9]\d{3,9}|8\d{4,6}|9\d{4,7})|5\d{4,12}|8\d{7,12}|9\d{8,12}|(?:[367]\d|4[0-24-9])\d{4,11}</nationalNumberPattern>
       </generalDesc>
       <fixedLine>
         <possibleLengths national="4,5,6,7,8,9,10,11,12,13" localOnly="3"/>
@@ -1906,7 +1906,7 @@
         <nationalNumberPattern>(?:3[0347]|55)\d{8}</nationalNumberPattern>
       </uan>
     </territory>
-    <territory id="IM" countryCode="44" leadingDigits="74576|(?:16|7[56])24" internationalPrefix="00" nationalPrefix="0" nationalPrefixForParsing="([25-8]\d{5})$|0|180020" nationalPrefixTransformRule="1624$1">
+    <territory id="IM" countryCode="44" internationalPrefix="00" nationalPrefix="0" nationalPrefixForParsing="([25-8]\d{5})$|0|180020" nationalPrefixTransformRule="1624$1">
       <generalDesc>
         <nationalNumberPattern>1624\d{6}|(?:[3578]\d|90)\d{8}</nationalNumberPattern>
       </generalDesc>
@@ -1918,7 +1918,7 @@
       <mobile>
         <possibleLengths national="10"/>
         <exampleNumber>7924123456</exampleNumber>
-        <nationalNumberPattern>76245[06]\d{4}|7(?:4576|[59]24\d|624[0-4689])\d{5}</nationalNumberPattern>
+        <nationalNumberPattern>76245[06]\d{4}|7(?:4576|[59]24\d|62(?:0\d|4[0-4689]))\d{5}</nationalNumberPattern>
       </mobile>
       <tollFree>
         <possibleLengths national="10"/>
@@ -2137,11 +2137,11 @@
     <territory id="NO" countryCode="47" mainCountryForCode="true" leadingDigits="[02-689]|7[0-8]" internationalPrefix="00" mobileNumberPortableRegion="true">
       <availableFormats>
         <numberFormat pattern="(\d{3})(\d{2})(\d{3})">
-          <leadingDigits>[489]</leadingDigits>
+          <leadingDigits>8</leadingDigits>
           <format>$1 $2 $3</format>
         </numberFormat>
         <numberFormat pattern="(\d{2})(\d{2})(\d{2})(\d{2})">
-          <leadingDigits>[235-7]</leadingDigits>
+          <leadingDigits>[2-79]</leadingDigits>
           <format>$1 $2 $3 $4</format>
         </numberFormat>
       </availableFormats>
@@ -2425,7 +2425,7 @@
         </numberFormat>
       </availableFormats>
       <generalDesc>
-        <nationalNumberPattern>[2579]\d{5,14}|49(?:[34]0|69|8\d)\d\d?|49(?:37|49|60|7[089]|9\d)\d{1,3}|49(?:2[024-9]|3[2-689]|7[1-7])\d{1,8}|(?:1|[368]\d|4[0-8])\d{3,13}|49(?:[015]\d|2[13]|31|[46][1-8])\d{1,9}</nationalNumberPattern>
+        <nationalNumberPattern>[2579]\d{5,14}|490[579]\d{1,4}|49(?:01|[34]0|69|8\d)\d\d?|49(?:0[468]|37|49|60|7[089]|9\d)\d{1,3}|49(?:0[023]|2[024-9]|3[2-689]|7[1-7])\d{1,8}|(?:1|[368]\d|4[0-8])\d{3,13}|49(?:[15]\d|2[13]|31|[46][1-8])\d{1,9}</nationalNumberPattern>
       </generalDesc>
       <fixedLine>
         <possibleLengths national="5,6,7,8,9,10,11,12,13,14,15" localOnly="2,3,4"/>
@@ -2765,7 +2765,7 @@
         </numberFormat>
       </availableFormats>
       <generalDesc>
-        <nationalNumberPattern>[1-467]\d{9,10}|55[0-46-9]\d{8}|[34]\d{7}|55\d{7,8}|(?:5[0-46-9]|[89]\d)\d{7,9}</nationalNumberPattern>
+        <nationalNumberPattern>[1-467]\d{9,10}|55[1-46-9]\d{8}|[34]\d{7}|55\d{7,8}|(?:5[0-46-9]|[89]\d)\d{7,9}</nationalNumberPattern>
       </generalDesc>
       <noInternationalDialling>
         <possibleLengths national="8,9,10"/>
@@ -4032,7 +4032,7 @@
       <mobile>
         <possibleLengths national="10"/>
         <exampleNumber>5012345678</exampleNumber>
-        <nationalNumberPattern>5(?:61(?:011|61\d)|82[2-5]\d\d)\d{4}|5(?:[03-5]\d|1[06]|24|6[24]|7[245]|9[46])\d{7}</nationalNumberPattern>
+        <nationalNumberPattern>561(?:011|61\d)\d{4}|5(?:7(?:2[4-9]|5[0-3689])|82[2-5])\d{6}|5(?:[03-5]\d|1[06]|[27]4|6[24]|9[46])\d{7}</nationalNumberPattern>
       </mobile>
       <pager>
         <possibleLengths national="10"/>
@@ -4208,7 +4208,7 @@
         </numberFormat>
       </availableFormats>
       <generalDesc>
-        <nationalNumberPattern>122\d{6}|[24-8]\d{10,11}|9(?:[013-9]\d{8,10}|2(?:[01]\d\d|2(?:[06-8]\d|1[01]))\d{7})|(?:[2-8]\d{3}|92(?:[0-7]\d|8[1-9]))\d{6}|[24-9]\d{8}|[89]\d{7}</nationalNumberPattern>
+        <nationalNumberPattern>122\d{6}|[24-8]\d{10,11}|9(?:[013-9]\d{8,10}|2(?:1\d\d|2(?:[06-8]\d|1[01]))\d{7})|(?:[2-8]\d{3}|92(?:[0-7]\d|8[1-9]))\d{6}|[24-9]\d{8}|[89]\d{7}</nationalNumberPattern>
       </generalDesc>
       <fixedLine>
         <possibleLengths national="9,10" localOnly="5,6,7,8"/>
@@ -4382,7 +4382,7 @@
         </numberFormat>
       </availableFormats>
       <generalDesc>
-        <nationalNumberPattern>[1-9]\d{9}|(?:[1-8]\d\d|9)\d{3,4}</nationalNumberPattern>
+        <nationalNumberPattern>(?:[1-8]\d\d|9)\d{3,4}|(?:[1-8]\d|9[0-79])\d{8}</nationalNumberPattern>
       </generalDesc>
       <noInternationalDialling>
         <possibleLengths national="4,5,10"/>
@@ -7356,8 +7356,13 @@
     </territory>
     <territory id="MC" countryCode="377" internationalPrefix="00" nationalPrefix="0">
       <availableFormats>
+        <numberFormat pattern="(\d{2})(\d{2})(\d{2})(\d{2})">
+          <leadingDigits>80</leadingDigits>
+          <format>$1 $2 $3 $4</format>
+          <intlFormat>NA</intlFormat>
+        </numberFormat>
         <numberFormat pattern="(\d{3})(\d{3})(\d{2})">
-          <leadingDigits>87</leadingDigits>
+          <leadingDigits>8</leadingDigits>
           <format>$1 $2 $3</format>
           <intlFormat>NA</intlFormat>
         </numberFormat>
@@ -7367,7 +7372,7 @@
           <intlFormat>$1 $2 $3</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d{2})(\d{2})(\d{2})(\d{2})">
-          <leadingDigits>[389]</leadingDigits>
+          <leadingDigits>[39]</leadingDigits>
           <format>$1 $2 $3 $4</format>
           <intlFormat>$1 $2 $3 $4</intlFormat>
         </numberFormat>
@@ -8382,7 +8387,7 @@
       <fixedLine>
         <possibleLengths national="9"/>
         <exampleNumber>590201234</exampleNumber>
-        <nationalNumberPattern>(?:59(?:0(?:0[1-68]|[14][0-24-9]|2[0-68]|3[1-9]|5[3-579]|[68][0-689]|7[08]|9\d)|87\d)|80[6-9]\d\d)\d{4}</nationalNumberPattern>
+        <nationalNumberPattern>(?:59(?:0(?:[0-589]\d|6[0-689]|7[07-9])|87\d)|80[6-9]\d\d)\d{4}</nationalNumberPattern>
       </fixedLine>
       <mobile>
         <possibleLengths national="9"/>
@@ -8412,7 +8417,7 @@
       <fixedLine>
         <possibleLengths national="9"/>
         <exampleNumber>590271234</exampleNumber>
-        <nationalNumberPattern>(?:59(?:0(?:2[7-9]|3[3-7]|5[12]|87)|87\d)|80[6-9]\d\d)\d{4}</nationalNumberPattern>
+        <nationalNumberPattern>(?:59(?:0(?:[0-589]\d|6[0-689]|7[07-9])|87\d)|80[6-9]\d\d)\d{4}</nationalNumberPattern>
       </fixedLine>
       <mobile>
         <possibleLengths national="9"/>
@@ -8442,7 +8447,7 @@
       <fixedLine>
         <possibleLengths national="9"/>
         <exampleNumber>590271234</exampleNumber>
-        <nationalNumberPattern>(?:59(?:0(?:0[079]|[14]3|[27][79]|3[03-7]|5[0-268]|87)|87\d)|80[6-9]\d\d)\d{4}</nationalNumberPattern>
+        <nationalNumberPattern>(?:59(?:0(?:[0-589]\d|6[0-689]|7[07-9])|87\d)|80[6-9]\d\d)\d{4}</nationalNumberPattern>
       </fixedLine>
       <mobile>
         <possibleLengths national="9"/>
@@ -9927,40 +9932,57 @@
         <numberFormat pattern="(\d{2})(\d)(\d{4})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>202</leadingDigits>
           <format>$1 $2 $3</format>
+          <intlFormat>$1 $2 $3</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d{3})(\d{5})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>826</leadingDigits>
           <format>$1 $2</format>
+          <intlFormat>$1 $2</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d{3})(\d{2})(\d{3})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>83</leadingDigits>
           <format>$1 $2 $3</format>
+          <intlFormat>$1 $2 $3</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d{2})(\d{2})(\d{4})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>82</leadingDigits>
           <format>$1 $2 $3</format>
+          <intlFormat>$1 $2 $3</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d{2})(\d{3})(\d{3,4})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>[25]0|37|49|8[09]</leadingDigits>
           <format>$1 $2 $3</format>
+          <intlFormat>$1 $2 $3</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d)(\d{3,4})(\d{4})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>[23568]|4(?:0[02-48]|[1-478])|7[1-9]</leadingDigits>
           <leadingDigits>[23568]|4(?:0[2-48]|[1-478])|(?:400|7)[1-9]</leadingDigits>
           <format>$1 $2 $3</format>
+          <intlFormat>$1 $2 $3</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d{3})(\d{3})(\d{3})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>[49]</leadingDigits>
           <format>$1 $2 $3</format>
+          <intlFormat>$1 $2 $3</intlFormat>
         </numberFormat>
         <numberFormat pattern="(\d{2})(\d{4})(\d{4,5})" nationalPrefixFormattingRule="0$1">
           <leadingDigits>7</leadingDigits>
           <format>$1 $2 $3</format>
+          <intlFormat>$1 $2 $3</intlFormat>
+        </numberFormat>
+        <numberFormat pattern="(\d{5})(\d{2})(\d{4})">
+          <leadingDigits>0</leadingDigits>
+          <format>$1 $2 $3</format>
+          <intlFormat>NA</intlFormat>
         </numberFormat>
       </availableFormats>
       <generalDesc>
-        <nationalNumberPattern>[2-689]\d{8}|7\d{9,10}|[2-8]\d{7}|2\d{6}</nationalNumberPattern>
+        <nationalNumberPattern>(?:00801|[2-689]\d\d)\d{6}|7\d{9,10}|[2-8]\d{7}|2\d{6}</nationalNumberPattern>
       </generalDesc>
+      <noInternationalDialling>
+        <possibleLengths national="11"/>
+        <nationalNumberPattern>00801\d{6}</nationalNumberPattern>
+      </noInternationalDialling>
       <fixedLine>
         <possibleLengths national="8,9"/>
         <exampleNumber>221234567</exampleNumber>
@@ -9972,9 +9994,9 @@
         <nationalNumberPattern>(?:40001[0-2]|9[0-8]\d{4})\d{3}</nationalNumberPattern>
       </mobile>
       <tollFree>
-        <possibleLengths national="8,9"/>
+        <possibleLengths national="8,9,11"/>
         <exampleNumber>800123456</exampleNumber>
-        <nationalNumberPattern>80[0-79]\d{6}|800\d{5}</nationalNumberPattern>
+        <nationalNumberPattern>(?:00801|80[0-79])\d{6}|800\d{5}</nationalNumberPattern>
       </tollFree>
       <premiumRate>
         <possibleLengths national="7,9"/>
