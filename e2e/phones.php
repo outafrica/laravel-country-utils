@@ -569,6 +569,18 @@ const MORE = [
     ['271 234', 'SC'],  // a digit short
     ['2 712 3456', 'SC'],  // too long
     ['+230 5257 1234', 'SC'],  // a Mauritian mobile is not Seychellois
+    ['07 123 457', 'ER'],  // EriTel
+    ['7 123 457', 'ER'],  // without the trunk 0
+    ['07 654 321', 'ER'],  // EriTel
+    ['0171 1234', 'ER'],  // EriTel's 171 range
+    ['0174 1234', 'ER'],  // just past 171 to 173, not valid
+    ['01 112 345', 'ER'],  // a landline in Asmara
+    ['08 370 363', 'ER'],  // a landline
+    ['+291 7 123 457', 'ER'],
+    ['+291 07 123 457', 'ER'],  // the trunk 0 kept after the country code
+    ['07 123 45', 'ER'],  // a digit short
+    ['07 123 4578', 'ER'],  // too long
+    ['+248 2 712 345', 'ER'],  // a Seychellois mobile is not Eritrean
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
