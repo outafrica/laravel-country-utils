@@ -478,6 +478,19 @@ const MORE = [
     ['091 234 567', 'SD'],  // a digit short
     ['091 234 56701', 'SD'],  // too long
     ['+218 91 234 5670', 'SD'],  // a Libyan mobile is not from Sudan
+    ['912 345 670', 'AO'],  // Movicel: no trunk 0 in Angola
+    ['991 234 567', 'AO'],  // Movicel's 99 range
+    ['924 567 890', 'AO'],  // UNITEL
+    ['972 345 678', 'AO'],  // UNITEL's 97 range
+    ['951 234 567', 'AO'],  // Africell
+    ['962 345 678', 'AO'],  // Africell's 96 range
+    ['222 345 678', 'AO'],  // a Luanda landline
+    ['981 234 567', 'AO'],  // not a valid range
+    ['+244 924 567 890', 'AO'],
+    ['0924 567 890', 'AO'],  // a trunk 0 Angola doesn't use
+    ['924 567 89', 'AO'],  // a digit short
+    ['924 567 8901', 'AO'],  // too long
+    ['+249 91 234 5670', 'AO'],  // a Sudanese mobile is not Angolan
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
