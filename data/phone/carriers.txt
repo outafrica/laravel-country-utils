@@ -111,7 +111,6 @@ en|3247|Proximus
 en|3249|Orange
 en|3361|SFR
 en|3362|SFR
-en|3363|Orange France
 en|3366|Bouygues
 en|3367|Orange France
 en|3368|Orange France
@@ -1031,9 +1030,14 @@ en|33603|SFR
 en|33607|Orange France
 en|33608|Orange France
 en|33609|SFR
+en|33630|Orange France
+en|33631|Orange France
+en|33632|Orange France
+en|33633|Orange France
 en|33634|SFR
 en|33635|SFR
-en|33636|Euroinformation Telecom
+en|33637|Orange France
+en|33638|Orange France
 en|33640|Orange France
 en|33642|Orange France
 en|33643|Orange France
@@ -1054,6 +1058,7 @@ en|33659|Bouygues
 en|33695|Free Mobile
 en|33698|Bouygues
 en|33699|Bouygues
+en|33750|SFR
 en|33751|Lycamobile
 en|33753|Lycamobile
 en|33755|Lebara France Limited
@@ -1062,6 +1067,7 @@ en|33766|Free Mobile
 en|33767|Free Mobile
 en|33768|Free Mobile
 en|33769|Free Mobile
+en|33770|Orange France
 en|33772|Orange France
 en|33773|Syma mobile
 en|33774|Syma mobile
@@ -3690,11 +3696,11 @@ en|336046|SFR
 en|336047|SFR
 en|336048|SFR
 en|336049|SFR
-en|336050|Euroinformation Telecom
-en|336051|Euroinformation Telecom
-en|336052|Euroinformation Telecom
-en|336053|Euroinformation Telecom
-en|336054|Euroinformation Telecom
+en|336050|SFR
+en|336051|SFR
+en|336052|SFR
+en|336053|SFR
+en|336054|SFR
 en|336055|Lycamobile
 en|336056|Lycamobile
 en|336057|Lycamobile
@@ -3705,11 +3711,18 @@ en|336061|e*Message
 en|336062|e*Message
 en|336063|e*Message
 en|336064|Afone
-en|336065|Euroinformation Telecom
-en|336066|Euroinformation Telecom
-en|336067|Euroinformation Telecom
-en|336068|Euroinformation Telecom
-en|336069|Euroinformation Telecom
+en|336065|SFR
+en|336066|SFR
+en|336067|SFR
+en|336068|SFR
+en|336069|SFR
+en|336361|Bouygues
+en|336364|Bouygues
+en|336365|Orange France
+en|336366|Orange France
+en|336367|Orange France
+en|336368|Orange France
+en|336369|Orange France
 en|336410|La poste telecom
 en|336411|La poste telecom
 en|336412|La poste telecom
@@ -3738,14 +3751,8 @@ en|336538|Free Mobile
 en|336539|Free Mobile
 en|336567|La poste telecom
 en|336568|La poste telecom
-en|337500|Euroinformation Telecom
-en|337501|SFR
-en|337502|SFR
-en|337503|SFR
-en|337504|SFR
+en|337505|Bouygues
 en|337506|Orange France
-en|337508|SFR
-en|337509|SFR
 en|337516|SFR
 en|337517|Completel
 en|337518|Lebara France Limited
@@ -3762,16 +3769,15 @@ en|337529|Lebara France Limited
 en|337540|Lebara France Limited
 en|337541|Lebara France Limited
 en|337542|Lebara France Limited
-en|337543|Prixtel
 en|337544|Lebara France Limited
 en|337545|Lebara France Limited
 en|337546|Free Mobile
 en|337547|ACN Communications
 en|337548|Completel
 en|337549|Completel
-en|337560|Euroinformation Telecom
-en|337561|Euroinformation Telecom
-en|337562|Euroinformation Telecom
+en|337560|Sewan communications
+en|337561|Bouygues
+en|337562|Bouygues
 en|337565|Transatel
 en|337566|Transatel
 en|337567|Transatel
@@ -3791,24 +3797,18 @@ en|337595|Free Mobile
 en|337596|Free Mobile
 en|337597|Free Mobile
 en|337598|Lycamobile
-en|337700|Orange France
-en|337701|Orange France
-en|337702|Orange France
 en|337703|SFR
 en|337704|SFR
-en|337705|Euroinformation Telecom
-en|337706|Euroinformation Telecom
-en|337707|Euroinformation Telecom
-en|337708|Euroinformation Telecom
-en|337709|Euroinformation Telecom
-en|337710|Euroinformation Telecom
-en|337711|Euroinformation Telecom
-en|337712|Euroinformation Telecom
+en|337708|Bouygues
+en|337709|Bouygues
+en|337710|Bouygues
+en|337711|Bouygues
+en|337712|Bouygues
 en|337713|SFR
 en|337714|SFR
-en|337716|Euroinformation Telecom
-en|337717|Euroinformation Telecom
-en|337718|Euroinformation Telecom
+en|337716|Bouygues
+en|337717|Bouygues
+en|337718|Bouygues
 en|337750|SFR
 en|337751|SFR
 en|337752|SFR
@@ -3825,7 +3825,7 @@ en|337809|Onoff telecom
 en|337846|La poste telecom
 en|337847|La poste telecom
 en|337848|La poste telecom
-en|337849|Euroinformation Telecom
+en|337849|Bouygues
 en|346016|Orange
 en|346018|Orange
 en|346019|Orange
@@ -4492,6 +4492,7 @@ en|447585|Vodafone
 en|447586|Vodafone
 en|447587|Vodafone
 en|447588|Three
+en|447620|Manx Telecom
 en|447624|Manx Telecom
 en|447717|Vodafone
 en|447720|O2
@@ -6694,6 +6695,10 @@ en|601139|U Mobile
 en|601140|Celcom
 en|601141|Celcom
 en|601142|U Mobile
+en|601143|Tune Talk
+en|601144|Tune Talk
+en|601145|Tune Talk
+en|601149|Tune Talk
 en|601150|DiGi
 en|601151|DiGi
 en|601152|Altel
@@ -10917,6 +10922,24 @@ en|3360052|SFR
 en|3360053|BJT
 en|3360054|Only (Telco OI)
 en|3360055|Only (Telco OI)
+en|3363600|Bouygues
+en|3363603|SFR
+en|3363604|Bouygues
+en|3363623|Bouygues
+en|3363624|SFR
+en|3363625|Bouygues
+en|3363626|Bouygues
+en|3363627|Bouygues
+en|3363628|SFR
+en|3363629|Bouygues
+en|3363630|SFR
+en|3363632|SFR
+en|3363633|SFR
+en|3363634|SFR
+en|3363635|SFR
+en|3363636|SFR
+en|3363638|Bouygues
+en|3363639|Bouygues
 en|3363800|Globalstar Europe
 en|3363801|Prixtel
 en|3363802|Prixtel
@@ -10937,8 +10960,8 @@ en|3364006|Coriolis Telecom
 en|3364007|Coriolis Telecom
 en|3364008|Coriolis Telecom
 en|3364009|Coriolis Telecom
-en|3364160|Euroinformation Telecom
-en|3364161|Euroinformation Telecom
+en|3364160|Orange France
+en|3364161|Orange France
 en|3364162|Mobiquithings
 en|3364163|SCT
 en|3364164|Legos
@@ -10966,15 +10989,12 @@ en|3365666|Prixtel
 en|3365667|Prixtel
 en|3365668|Prixtel
 en|3365669|Prixtel
-en|3375050|Euroinformation Telecom
-en|3375051|Euroinformation Telecom
-en|3375052|Euroinformation Telecom
-en|3375053|Euroinformation Telecom
-en|3375057|Euroinformation Telecom
-en|3375058|Euroinformation Telecom
-en|3375059|Sewan communications
-en|3375060|Euroinformation Telecom
-en|3375070|Euroinformation Telecom
+en|3375054|Orange France
+en|3375055|Orange France
+en|3375056|Orange France
+en|3375059|Orange France
+en|3375060|SFR
+en|3375070|Bouygues
 en|3375071|Netcom Group
 en|3375072|Netcom Group
 en|3375073|Alphalink
@@ -10994,14 +11014,20 @@ en|3375208|Prixtel
 en|3375209|Prixtel
 en|3375430|TDF
 en|3375431|Legos
-en|3375432|Euroinformation Telecom
+en|3375432|Bouygues
 en|3375433|SFR
+en|3375434|SFR
+en|3375435|Prixtel
+en|3375436|Prixtel
+en|3375437|Prixtel
+en|3375438|Prixtel
+en|3375439|Prixtel
 en|3375550|Legos
 en|3375551|Legos
 en|3375552|Legos
 en|3375553|Legos
 en|3375554|Legos
-en|3375555|Euroinformation Telecom
+en|3375555|Bouygues
 en|3375556|Intercall
 en|3375557|Intercall
 en|3375558|Sewan communications
@@ -11012,15 +11038,10 @@ en|3375562|Prixtel
 en|3375563|Prixtel
 en|3375564|Prixtel
 en|3375565|Sewan communications
-en|3375566|Euroinformation Telecom
-en|3375567|Euroinformation Telecom
-en|3375568|Euroinformation Telecom
+en|3375566|Bouygues
+en|3375567|Bouygues
+en|3375568|Bouygues
 en|3375569|Axialys
-en|3375630|Euroinformation Telecom
-en|3375631|Euroinformation Telecom
-en|3375632|Euroinformation Telecom
-en|3375633|Euroinformation Telecom
-en|3375634|Euroinformation Telecom
 en|3375636|Orange France
 en|3375637|Orange France
 en|3375638|Orange France
@@ -11045,25 +11066,25 @@ en|3375714|SFR
 en|3375715|AIF
 en|3375717|Keyyo
 en|3375719|Orange France
-en|3375757|Euroinformation Telecom
-en|3375758|Euroinformation Telecom
+en|3375757|Bouygues
+en|3375758|Bouygues
 en|3375759|Twilio Ireland Limited
 en|3375760|Twilio Ireland Limited
 en|3375761|SFR
-en|3375763|Euroinformation Telecom
+en|3375763|Bouygues
 en|3375764|Bouygues
 en|3375765|Bouygues
-en|3375767|Euroinformation Telecom
+en|3375767|Bouygues
 en|3375770|SFR
 en|3375771|SFR
 en|3375772|SFR
 en|3375773|SFR
 en|3375774|SFR
-en|3375777|Euroinformation Telecom
+en|3375777|Bouygues
 en|3375778|SFR
 en|3375779|Halys
 en|3375786|Orange France
-en|3375787|Euroinformation Telecom
+en|3375787|Bouygues
 en|3375788|BJT
 en|3375789|BJT
 en|3375976|SFR
@@ -11083,16 +11104,15 @@ en|3377151|SFR
 en|3377152|SFR
 en|3377153|SFR
 en|3377154|SFR
-en|3377155|Euroinformation Telecom
-en|3377156|Euroinformation Telecom
-en|3377157|Euroinformation Telecom
-en|3377158|Euroinformation Telecom
-en|3377159|Euroinformation Telecom
-en|3377190|Euroinformation Telecom
-en|3377191|Euroinformation Telecom
-en|3377192|Euroinformation Telecom
-en|3377193|Euroinformation Telecom
-en|3377194|Euroinformation Telecom
+en|3377155|Bouygues
+en|3377156|Bouygues
+en|3377157|Bouygues
+en|3377158|Bouygues
+en|3377159|Bouygues
+en|3377190|Bouygues
+en|3377191|Bouygues
+en|3377193|Bouygues
+en|3377194|Bouygues
 en|3377199|Bouygues
 en|3460220|Orange
 en|3460221|Ion mobile
@@ -20782,15 +20802,15 @@ en|97255403|Yossi
 en|97255404|Merkaziya
 en|97255440|Merkaziya
 en|97255441|Cellran Cellular Communications
-en|97255442|Hot Mobile
+en|97255442|Xphone
 en|97255443|Yossi
 en|97255444|Cellran Cellular Communications
-en|97255445|Hot Mobile
+en|97255445|Voicenter
 en|97255446|Cellran Cellular Communications
 en|97255447|Cellran Cellular Communications
 en|97255448|Hot Mobile
-en|97255449|Hot Mobile
-en|97255460|Hot Mobile
+en|97255449|Voye Global
+en|97255460|Xphone
 en|97255461|Merkaziya
 en|97255465|Pelephone
 en|97255466|Pelephone
