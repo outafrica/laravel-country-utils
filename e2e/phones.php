@@ -647,6 +647,25 @@ const MORE = [
     ['017 1234 567', 'BD'],  // a digit short
     ['017 1234 56789', 'BD'],  // a digit too many, as in a Rocket account number
     ['+27 82 345 6789', 'BD'],  // a South African mobile is not Bangladeshi
+    ['0300 1234567', 'PK'],  // Jazz
+    ['0321 1234567', 'PK'],  // Jazz
+    ['0391 1234567', 'PK'],  // Jazz
+    ['0311 1234567', 'PK'],  // Zong
+    ['0370 1234567', 'PK'],  // Zong
+    ['0333 1234567', 'PK'],  // Ufone
+    ['0345 1234567', 'PK'],  // Telenor
+    ['0355 1234567', 'PK'],  // Special Communications Organization
+    ['0364 1234567', 'PK'],  // Instaphone
+    ['300 1234567', 'PK'],  // without the trunk 0
+    ['0338 1234567', 'PK'],  // a range no one has
+    ['0380 1234567', 'PK'],  // a range no one has
+    ['021 34567890', 'PK'],  // a landline in Karachi
+    ['+92 300 1234567', 'PK'],
+    ['+92 0300 1234567', 'PK'],  // the trunk 0 kept after the country code
+    ['92 300 1234567', 'PK'],  // the calling code without +
+    ['0300 123456', 'PK'],  // a digit short
+    ['0300 12345678', 'PK'],  // a digit too many
+    ['+880 17 1234 5678', 'PK'],  // a Bangladeshi mobile is not Pakistani
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
