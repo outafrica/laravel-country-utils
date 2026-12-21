@@ -491,6 +491,19 @@ const MORE = [
     ['924 567 89', 'AO'],  // a digit short
     ['924 567 8901', 'AO'],  // too long
     ['+249 91 234 5670', 'AO'],  // a Sudanese mobile is not Angolan
+    ['081 234 5670', 'NA'],  // MTC
+    ['082 345 6780', 'NA'],  // Telecom Namibia
+    ['060 234 5670', 'NA'],  // Telecom Namibia's 060 range
+    ['084 567 8901', 'NA'],  // MTN
+    ['085 678 9012', 'NA'],  // TN Mobile
+    ['061 234 567', 'NA'],  // a Windhoek landline
+    ['089 123 4567', 'NA'],  // not a valid range
+    ['+264 81 234 5670', 'NA'],
+    ['+264 081 234 5670', 'NA'],  // the trunk 0 kept after +264
+    ['81 234 5670', 'NA'],  // without the trunk 0
+    ['081 234 567', 'NA'],  // a digit short
+    ['081 234 56701', 'NA'],  // too long
+    ['+244 924 567 890', 'NA'],  // an Angolan mobile is not Namibian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
