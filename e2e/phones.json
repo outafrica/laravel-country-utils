@@ -22203,6 +22203,165 @@
         "carrier": "Dialog"
     },
     {
+        "number": "17 123456",
+        "country": "BT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97517123456",
+        "international": "+975 17 12 34 56",
+        "national": "17 12 34 56",
+        "rfc3966": "tel:+975-17-12-34-56",
+        "country_of": "BT",
+        "carrier": "B-Mobile of Bhutan Telecom"
+    },
+    {
+        "number": "16 123456",
+        "country": "BT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97516123456",
+        "international": "+975 16 12 34 56",
+        "national": "16 12 34 56",
+        "rfc3966": "tel:+975-16-12-34-56",
+        "country_of": "BT",
+        "carrier": "B-Mobile of Bhutan Telecom"
+    },
+    {
+        "number": "77 123456",
+        "country": "BT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97577123456",
+        "international": "+975 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+975-77-12-34-56",
+        "country_of": "BT",
+        "carrier": "TashiCell of Tashi InfoComm"
+    },
+    {
+        "number": "87 123456",
+        "country": "BT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97587123456",
+        "international": "+975 87 12 34 56",
+        "national": "87 12 34 56",
+        "rfc3966": "tel:+975-87-12-34-56",
+        "country_of": "BT",
+        "carrier": "TashiCell of Tashi InfoComm"
+    },
+    {
+        "number": "18 123456",
+        "country": "BT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "76 123456",
+        "country": "BT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "02 343434",
+        "country": "BT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "2 343434",
+        "country": "BT",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+9752343434",
+        "international": "+975 2 343 434",
+        "national": "2 343 434",
+        "rfc3966": "tel:+975-2-343-434",
+        "country_of": "BT",
+        "carrier": null
+    },
+    {
+        "number": "+975 17 123456",
+        "country": "BT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97517123456",
+        "international": "+975 17 12 34 56",
+        "national": "17 12 34 56",
+        "rfc3966": "tel:+975-17-12-34-56",
+        "country_of": "BT",
+        "carrier": "B-Mobile of Bhutan Telecom"
+    },
+    {
+        "number": "+975 2 343434",
+        "country": "BT",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+9752343434",
+        "international": "+975 2 343 434",
+        "national": "2 343 434",
+        "rfc3966": "tel:+975-2-343-434",
+        "country_of": "BT",
+        "carrier": null
+    },
+    {
+        "number": "975 77 123456",
+        "country": "BT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97577123456",
+        "international": "+975 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+975-77-12-34-56",
+        "country_of": "BT",
+        "carrier": "TashiCell of Tashi InfoComm"
+    },
+    {
+        "number": "017 123456",
+        "country": "BT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "17 12345",
+        "country": "BT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "17 1234567",
+        "country": "BT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+977 984 1234567",
+        "country": "BT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+9779841234567",
+        "international": "+977 984-1234567",
+        "national": "984-1234567",
+        "rfc3966": "tel:+977-984-1234567",
+        "country_of": "NP",
+        "carrier": "Nepal Telecom"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
