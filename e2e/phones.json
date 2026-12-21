@@ -18611,6 +18611,79 @@
         "carrier": "GETESA"
     },
     {
+        "number": "77 12 34 56",
+        "country": "DJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+25377123456",
+        "international": "+253 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+253-77-12-34-56",
+        "country_of": "DJ",
+        "carrier": "Evatis"
+    },
+    {
+        "number": "21 35 12 34",
+        "country": "DJ",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+25321351234",
+        "international": "+253 21 35 12 34",
+        "national": "21 35 12 34",
+        "rfc3966": "tel:+253-21-35-12-34",
+        "country_of": "DJ",
+        "carrier": null
+    },
+    {
+        "number": "70 12 34 56",
+        "country": "DJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+253 77 12 34 56",
+        "country": "DJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+25377123456",
+        "international": "+253 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+253-77-12-34-56",
+        "country_of": "DJ",
+        "carrier": "Evatis"
+    },
+    {
+        "number": "77 12 34 5",
+        "country": "DJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "77 12 34 567",
+        "country": "DJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+269 332 45 67",
+        "country": "DJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2693324567",
+        "international": "+269 332 45 67",
+        "national": "332 45 67",
+        "rfc3966": "tel:+269-332-45-67",
+        "country_of": "KM",
+        "carrier": "Comores Telecom"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
