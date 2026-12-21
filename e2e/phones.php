@@ -542,6 +542,20 @@ const MORE = [
     ['981 234', 'ST'],  // a digit short
     ['981 23467', 'ST'],  // too long
     ['+245 955 123 456', 'ST'],  // a Bissau-Guinean mobile is not Sao Tomean
+    ['5257 1234', 'MU'],  // Cellplus
+    ['5730 1234', 'MU'],  // Emtel
+    ['5278 1234', 'MU'],  // MTML
+    ['7001 2345', 'MU'],  // Cellplus's 700 range
+    ['7311 2345', 'MU'],  // MTML's 731 range
+    ['5423 4567', 'MU'],  // Emtel
+    ['5424 1234', 'MU'],  // a gap in Emtel's 54 range, not valid
+    ['5441 2345', 'MU'],  // a range shared by mobiles and landlines
+    ['201 2345', 'MU'],  // a landline
+    ['+230 5257 1234', 'MU'],
+    ['05257 1234', 'MU'],  // Mauritius has no trunk 0
+    ['525 7123', 'MU'],  // a digit short
+    ['5257 12345', 'MU'],  // too long
+    ['+239 981 2346', 'MU'],  // a Sao Tomean mobile is not Mauritian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
