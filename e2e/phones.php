@@ -705,6 +705,21 @@ const MORE = [
     ['984 123456', 'NP'],  // a digit short
     ['984 12345678', 'NP'],  // a digit too many
     ['+94 77 234 5678', 'NP'],  // a Sri Lankan mobile is not Nepali
+    ['17 123456', 'BT'],  // B-Mobile of Bhutan Telecom
+    ['16 123456', 'BT'],  // B-Mobile of Bhutan Telecom
+    ['77 123456', 'BT'],  // TashiCell of Tashi InfoComm
+    ['87 123456', 'BT'],  // TashiCell of Tashi InfoComm
+    ['18 123456', 'BT'],  // a range no one has
+    ['76 123456', 'BT'],  // a range no one has
+    ['02 343434', 'BT'],  // a landline in Thimphu, with a 0 in front
+    ['2 343434', 'BT'],  // a landline in Thimphu
+    ['+975 17 123456', 'BT'],
+    ['+975 2 343434', 'BT'],  // a landline in Thimphu, with the calling code
+    ['975 77 123456', 'BT'],  // the calling code without +
+    ['017 123456', 'BT'],  // a 0 in front
+    ['17 12345', 'BT'],  // a digit short
+    ['17 1234567', 'BT'],  // a digit too many
+    ['+977 984 1234567', 'BT'],  // a Nepali mobile is not Bhutanese
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
