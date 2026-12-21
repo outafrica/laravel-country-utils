@@ -737,6 +737,26 @@ const MORE = [
     ['771 234', 'MV'],  // a digit short
     ['771 23456', 'MV'],  // a digit too many
     ['+975 17 123456', 'MV'],  // a Bhutanese mobile is not Maldivian
+    ['070 123 4567', 'AF'],  // AWCC
+    ['071 123 4567', 'AF'],  // AWCC
+    ['072 123 4567', 'AF'],  // Roshan
+    ['079 123 4567', 'AF'],  // Roshan
+    ['073 123 4567', 'AF'],  // Etisalat
+    ['078 123 4567', 'AF'],  // Etisalat
+    ['076 123 4567', 'AF'],  // ATOMA, formerly MTN
+    ['077 123 4567', 'AF'],  // ATOMA
+    ['075 123 4567', 'AF'],  // Afghan Telecom
+    ['074 412 3456', 'AF'],  // Afghan Telecom
+    ['074 012 3456', 'AF'],  // a mobile range with no carrier
+    ['020 230 1234', 'AF'],  // a landline in Kabul
+    ['+93 70 123 4567', 'AF'],
+    ['93 70 123 4567', 'AF'],  // the calling code without +
+    ['+93 070 123 4567', 'AF'],  // the calling code and the 0
+    ['70 123 4567', 'AF'],  // without the 0
+    ['080 123 4567', 'AF'],  // a range no one has
+    ['070 123 456', 'AF'],  // a digit short
+    ['070 123 45678', 'AF'],  // a digit too many
+    ['+960 771 2345', 'AF'],  // a Maldivian mobile is not Afghan
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
