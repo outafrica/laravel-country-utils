@@ -792,6 +792,24 @@ const MORE = [
     ['0912 345 678', 'IR'],  // a digit short
     ['0912 345 67890', 'IR'],  // a digit too many
     ['+91 98100 12345', 'IR'],  // an Indian mobile is not Iranian
+    ['012 345 678', 'KH'],  // Cellcard
+    ['012 345 6789', 'KH'],  // Cellcard, a longer number
+    ['097 123 4567', 'KH'],  // Metfone
+    ['071 234 5678', 'KH'],  // Metfone
+    ['060 234 567', 'KH'],  // Metfone, a shorter number
+    ['010 234 567', 'KH'],  // Smart
+    ['096 234 5678', 'KH'],  // Smart
+    ['018 234 567', 'KH'],  // Seatel
+    ['019 234 567', 'KH'],  // a mobile Google gives no carrier for
+    ['10 234 567', 'KH'],  // without the 0
+    ['+855 97 123 4567', 'KH'],
+    ['855 97 123 4567', 'KH'],  // the calling code without +
+    ['85 523 456', 'KH'],  // a mobile that starts like the calling code
+    ['023 234 567', 'KH'],  // a landline in Phnom Penh
+    ['010 234 5678', 'KH'],  // a digit too many for Smart, but not for others
+    ['010 234 56', 'KH'],  // a digit short
+    ['097 123 45678', 'KH'],  // a digit too many
+    ['+98 912 345 6789', 'KH'],  // an Iranian mobile is not Cambodian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
