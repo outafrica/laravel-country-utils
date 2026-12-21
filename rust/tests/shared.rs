@@ -66,7 +66,13 @@ fn phone_numbers_match_libphonenumber() {
         if phone::has_mobile_length(&case.number, country) != Ok(case.mobile_length) {
             wrong.push(format!("{at}: mobile length should be {}", case.mobile_length));
         }
-        let Some(e164) = &case.e164 else { continue };
+        let Some(e164) = &case.e164 else {
+            let got = phone::format(&case.number, country, phone::Format::E164);
+            if got != Ok(None) {
+                wrong.push(format!("{at}: {got:?}, but the number isn't valid"));
+            }
+            continue;
+        };
         for (format, want) in [
             (phone::Format::E164, &case.e164),
             (phone::Format::International, &case.international),

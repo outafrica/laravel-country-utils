@@ -830,6 +830,23 @@ const MORE = [
     ['0812 345 67', 'ID'],  // a digit short
     ['0812 3456 789012', 'ID'],  // a digit too many
     ['+855 97 123 4567', 'ID'],  // a Cambodian mobile is not Indonesian
+    ['+62 00812 345 678', 'ID'],  // an extra 0: only one dialling 0 comes off
+    ['00712 345 678', 'KE'],  // an extra 0
+    ['+254 00712 345 678', 'KE'],
+    ['+44 007400 123456', 'GB'],  // an extra 0
+    ['0712 345 678', 'KE'],  // one 0 comes off
+    ['+93 00023164878', 'AF'],  // too many digits with one 0 off
+    ['08099730282', 'AX'],  // taking the 0 off leaves no number of the Åland Islands
+    ['+1 112642353880', 'AI'],  // 1 is the dialling prefix there, and comes off once
+    ['1 1684 622 1070', 'AS'],  // the dialling 1 and the calling code
+    ['+1 16846221070', 'AS'],  // the dialling 1 after the calling code
+    ['0011960491636', 'BR'],  // Brazil's 0 can come with a carrier code
+    ['0 15 11 960491636', 'BR'],  // the 0 and a carrier code
+    ['12646700708', 'AI'],  // starts like Anguilla's numbers, but isn't one
+    ['+358 9727167954', 'AX'],  // starts like Finland's numbers, but isn't one
+    ['00629', 'AC'],  // 00 calls abroad, and too little follows it
+    ['+254712-345678', 'KE'],  // the calling code against the number
+    ['00800 1234 5320', 'AT'],  // an international freephone number, which has no country
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
@@ -883,7 +900,8 @@ $case = function (string $number, string $country) use ($util, $carriers, $parse
         'international' => $util->format($parsed, PhoneNumberFormat::INTERNATIONAL),
         'national' => $util->format($parsed, PhoneNumberFormat::NATIONAL),
         'rfc3966' => $util->format($parsed, PhoneNumberFormat::RFC3966),
-        'country_of' => $util->getRegionCodeForNumber($parsed),
+        // 001 is Google's name for services with no country, such as +800.
+        'country_of' => ($region = $util->getRegionCodeForNumber($parsed)) === '001' ? null : $region,
         'carrier' => $carriers->getNameForNumber($parsed, 'en') ?: null,
     ];
 };
