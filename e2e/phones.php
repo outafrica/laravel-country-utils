@@ -666,6 +666,25 @@ const MORE = [
     ['0300 123456', 'PK'],  // a digit short
     ['0300 12345678', 'PK'],  // a digit too many
     ['+880 17 1234 5678', 'PK'],  // a Bangladeshi mobile is not Pakistani
+    ['070 123 4567', 'LK'],  // Mobitel
+    ['071 234 5678', 'LK'],  // Mobitel
+    ['072 234 5678', 'LK'],  // Etisalat
+    ['074 012 3456', 'LK'],  // Dialog
+    ['076 234 5678', 'LK'],  // Dialog
+    ['077 234 5678', 'LK'],  // Dialog
+    ['075 234 5678', 'LK'],  // Airtel
+    ['078 234 5678', 'LK'],  // Hutch
+    ['77 234 5678', 'LK'],  // without the trunk 0
+    ['073 234 5678', 'LK'],  // a range no one has
+    ['074 512 3456', 'LK'],  // 074 is only in use up to 0744
+    ['079 234 5678', 'LK'],  // a range no one has
+    ['011 234 5678', 'LK'],  // a landline in Colombo
+    ['+94 77 234 5678', 'LK'],
+    ['+94 077 234 5678', 'LK'],  // the trunk 0 kept after the country code
+    ['94 77 234 5678', 'LK'],  // the calling code without +
+    ['077 234 567', 'LK'],  // a digit short
+    ['077 234 56789', 'LK'],  // a digit too many
+    ['+92 300 1234567', 'LK'],  // a Pakistani mobile is not Sri Lankan
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
