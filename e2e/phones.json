@@ -20224,6 +20224,132 @@
         "carrier": "CVMOVEL"
     },
     {
+        "number": "981 2346",
+        "country": "ST",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2399812346",
+        "international": "+239 981 2346",
+        "national": "981 2346",
+        "rfc3966": "tel:+239-981-2346",
+        "country_of": "ST",
+        "carrier": "CSTmovel"
+    },
+    {
+        "number": "991 2345",
+        "country": "ST",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2399912345",
+        "international": "+239 991 2345",
+        "national": "991 2345",
+        "rfc3966": "tel:+239-991-2345",
+        "country_of": "ST",
+        "carrier": "CSTmovel"
+    },
+    {
+        "number": "905 1234",
+        "country": "ST",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2399051234",
+        "international": "+239 905 1234",
+        "national": "905 1234",
+        "rfc3966": "tel:+239-905-1234",
+        "country_of": "ST",
+        "carrier": "Unitel"
+    },
+    {
+        "number": "900 5123",
+        "country": "ST",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2399005123",
+        "international": "+239 900 5123",
+        "national": "900 5123",
+        "rfc3966": "tel:+239-900-5123",
+        "country_of": "ST",
+        "carrier": "Unitel"
+    },
+    {
+        "number": "900 4123",
+        "country": "ST",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "911 2345",
+        "country": "ST",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "222 1235",
+        "country": "ST",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+2392221235",
+        "international": "+239 222 1235",
+        "national": "222 1235",
+        "rfc3966": "tel:+239-222-1235",
+        "country_of": "ST",
+        "carrier": null
+    },
+    {
+        "number": "+239 981 2346",
+        "country": "ST",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2399812346",
+        "international": "+239 981 2346",
+        "national": "981 2346",
+        "rfc3966": "tel:+239-981-2346",
+        "country_of": "ST",
+        "carrier": "CSTmovel"
+    },
+    {
+        "number": "0981 2346",
+        "country": "ST",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "981 234",
+        "country": "ST",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "981 23467",
+        "country": "ST",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+245 955 123 456",
+        "country": "ST",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+245955123456",
+        "international": "+245 955 123 456",
+        "national": "955 123 456",
+        "rfc3966": "tel:+245-955-123-456",
+        "country_of": "GW",
+        "carrier": "Orange"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

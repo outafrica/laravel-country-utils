@@ -530,6 +530,18 @@ const MORE = [
     ['955 123 45', 'GW'],  // a digit short
     ['955 123 4567', 'GW'],  // too long
     ['+238 991 23 45', 'GW'],  // a Cabo Verdean mobile is not Bissau-Guinean
+    ['981 2346', 'ST'],  // CSTmovel
+    ['991 2345', 'ST'],  // CSTmovel's 99 range
+    ['905 1234', 'ST'],  // Unitel
+    ['900 5123', 'ST'],  // the first Unitel numbers in use
+    ['900 4123', 'ST'],  // just below them, not valid
+    ['911 2345', 'ST'],  // not a valid range
+    ['222 1235', 'ST'],  // a landline
+    ['+239 981 2346', 'ST'],
+    ['0981 2346', 'ST'],  // Sao Tome has no trunk 0
+    ['981 234', 'ST'],  // a digit short
+    ['981 23467', 'ST'],  // too long
+    ['+245 955 123 456', 'ST'],  // a Bissau-Guinean mobile is not Sao Tomean
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
