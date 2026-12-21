@@ -775,6 +775,23 @@ const MORE = [
     ['98100 1234', 'IN'],  // a digit short
     ['98100 123456', 'IN'],  // a digit too many
     ['+93 70 123 4567', 'IN'],  // an Afghan mobile is not Indian
+    ['0918 345 6789', 'IR'],  // MCI
+    ['0991 123 4567', 'IR'],  // MCI
+    ['0935 123 4567', 'IR'],  // Irancell
+    ['0901 234 5678', 'IR'],  // Irancell
+    ['0920 123 4567', 'IR'],  // Rightel
+    ['0998 123 4567', 'IR'],  // Rightel
+    ['0934 123 4567', 'IR'],  // TeleKish
+    ['0931 123 4567', 'IR'],  // MTCE
+    ['912 345 6789', 'IR'],  // without the 0
+    ['+98 912 345 6789', 'IR'],
+    ['98 912 345 6789', 'IR'],  // the calling code without +
+    ['980 123 4567', 'IR'],  // starts like the calling code
+    ['0941 123 4567', 'IR'],  // a range no one has
+    ['021 8834 5678', 'IR'],  // a landline in Tehran
+    ['0912 345 678', 'IR'],  // a digit short
+    ['0912 345 67890', 'IR'],  // a digit too many
+    ['+91 98100 12345', 'IR'],  // an Indian mobile is not Iranian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
