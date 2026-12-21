@@ -387,6 +387,13 @@ const MORE = [
     ['332 45 6', 'KM'],        // a digit short
     ['332 45 678', 'KM'],      // too long
     ['+240 222 45 67 89', 'KM'], // an Equatoguinean mobile is not from Comoros
+    ['77 12 34 56', 'DJ'],     // Evatis
+    ['21 35 12 34', 'DJ'],     // a landline
+    ['70 12 34 56', 'DJ'],     // not a valid range
+    ['+253 77 12 34 56', 'DJ'], // no trunk 0: the same eight digits after +253
+    ['77 12 34 5', 'DJ'],      // a digit short
+    ['77 12 34 567', 'DJ'],    // too long
+    ['+269 332 45 67', 'DJ'],  // a Comorian mobile is not from Djibouti
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
