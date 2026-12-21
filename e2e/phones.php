@@ -464,6 +464,20 @@ const MORE = [
     ['091 234 567', 'LY'],  // a digit short
     ['091 234 56701', 'LY'],  // too long
     ['+213 661 23 45 67', 'LY'],  // an Algerian mobile is not from Libya
+    ['091 234 5670', 'SD'],  // Zain
+    ['096 345 6780', 'SD'],  // Zain's 096 range
+    ['092 345 6780', 'SD'],  // MTN
+    ['099 456 7890', 'SD'],  // MTN's 099 range
+    ['012 345 6780', 'SD'],  // Sudatel
+    ['095 678 9012', 'SD'],  // Network of The World Ltd
+    ['0183 234 567', 'SD'],  // a Khartoum landline
+    ['094 567 8901', 'SD'],  // not a valid range
+    ['+249 91 234 5670', 'SD'],
+    ['+249 091 234 5670', 'SD'],  // the trunk 0 kept after +249
+    ['91 234 5670', 'SD'],  // without the trunk 0
+    ['091 234 567', 'SD'],  // a digit short
+    ['091 234 56701', 'SD'],  // too long
+    ['+218 91 234 5670', 'SD'],  // a Libyan mobile is not from Sudan
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
