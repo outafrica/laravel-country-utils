@@ -440,6 +440,17 @@ const MORE = [
     ['22 345 67', 'TN'],  // a digit short
     ['22 345 6789', 'TN'],  // too long
     ['+212 661 23 45 67', 'TN'],  // a Moroccan mobile is not from Tunisia
+    ['0661 23 45 67', 'DZ'],  // Mobilis
+    ['0770 12 34 56', 'DZ'],  // Djezzy
+    ['0555 12 34 56', 'DZ'],  // Ooredoo
+    ['021 23 45 67', 'DZ'],  // an Algiers landline
+    ['0743 12 34 56', 'DZ'],  // not a valid range
+    ['+213 661 23 45 67', 'DZ'],
+    ['+213 0661 23 45 67', 'DZ'],  // the trunk 0 kept after +213
+    ['661 23 45 67', 'DZ'],  // without the trunk 0
+    ['0661 23 45 6', 'DZ'],  // a digit short
+    ['0661 23 45 678', 'DZ'],  // too long
+    ['+216 22 345 678', 'DZ'],  // a Tunisian mobile is not from Algeria
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
