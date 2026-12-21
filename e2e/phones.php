@@ -757,6 +757,24 @@ const MORE = [
     ['070 123 456', 'AF'],  // a digit short
     ['070 123 45678', 'AF'],  // a digit too many
     ['+960 771 2345', 'AF'],  // a Maldivian mobile is not Afghan
+    ['98100 12345', 'IN'],  // Airtel
+    ['98200 12345', 'IN'],  // Vodafone
+    ['70000 12345', 'IN'],  // Reliance Jio
+    ['62820 12345', 'IN'],  // Reliance Jio
+    ['94400 12345', 'IN'],  // BSNL
+    ['+91 98100 12345', 'IN'],
+    ['098100 12345', 'IN'],  // with the 0 for long distance
+    ['919810012345', 'IN'],  // the calling code without +
+    ['91234 56789', 'IN'],  // a mobile that starts like the calling code
+    ['9198765432', 'IN'],  // another, without a space
+    ['91 91234 56789', 'IN'],  // the calling code, then a mobile that starts with 91
+    ['011 2345 6789', 'IN'],  // a landline in Delhi
+    ['022 2345 6789', 'IN'],  // a landline in Mumbai
+    ['1800 123 4567', 'IN'],  // a toll-free number
+    ['00000 12345', 'IN'],  // zeros in front, too few digits after them
+    ['98100 1234', 'IN'],  // a digit short
+    ['98100 123456', 'IN'],  // a digit too many
+    ['+93 70 123 4567', 'IN'],  // an Afghan mobile is not Indian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
