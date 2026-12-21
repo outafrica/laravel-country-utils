@@ -517,6 +517,19 @@ const MORE = [
     ['991 23 4', 'CV'],  // a digit short
     ['991 23 456', 'CV'],  // too long
     ['+264 81 234 5670', 'CV'],  // a Namibian mobile is not Cabo Verdean
+    ['955 123 456', 'GW'],  // Orange
+    ['951 234 567', 'GW'],  // Orange's 951 range
+    ['966 123 456', 'GW'],  // Spacetel
+    ['969 123 456', 'GW'],  // Spacetel's 969 range
+    ['977 123 456', 'GW'],  // Guinetel
+    ['967 123 456', 'GW'],  // not a valid range, though 96 is Spacetel's
+    ['443 212 345', 'GW'],  // a landline
+    ['+245 955 123 456', 'GW'],
+    ['0955 123 456', 'GW'],  // Guinea-Bissau has no trunk 0
+    ['955 1234', 'GW'],  // a mobile number of the landline length
+    ['955 123 45', 'GW'],  // a digit short
+    ['955 123 4567', 'GW'],  // too long
+    ['+238 991 23 45', 'GW'],  // a Cabo Verdean mobile is not Bissau-Guinean
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

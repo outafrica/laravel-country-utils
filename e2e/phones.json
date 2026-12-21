@@ -20085,6 +20085,145 @@
         "carrier": "MTC"
     },
     {
+        "number": "955 123 456",
+        "country": "GW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+245955123456",
+        "international": "+245 955 123 456",
+        "national": "955 123 456",
+        "rfc3966": "tel:+245-955-123-456",
+        "country_of": "GW",
+        "carrier": "Orange"
+    },
+    {
+        "number": "951 234 567",
+        "country": "GW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+245951234567",
+        "international": "+245 951 234 567",
+        "national": "951 234 567",
+        "rfc3966": "tel:+245-951-234-567",
+        "country_of": "GW",
+        "carrier": "Orange"
+    },
+    {
+        "number": "966 123 456",
+        "country": "GW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+245966123456",
+        "international": "+245 966 123 456",
+        "national": "966 123 456",
+        "rfc3966": "tel:+245-966-123-456",
+        "country_of": "GW",
+        "carrier": "Spacetel"
+    },
+    {
+        "number": "969 123 456",
+        "country": "GW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+245969123456",
+        "international": "+245 969 123 456",
+        "national": "969 123 456",
+        "rfc3966": "tel:+245-969-123-456",
+        "country_of": "GW",
+        "carrier": "Spacetel"
+    },
+    {
+        "number": "977 123 456",
+        "country": "GW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+245977123456",
+        "international": "+245 977 123 456",
+        "national": "977 123 456",
+        "rfc3966": "tel:+245-977-123-456",
+        "country_of": "GW",
+        "carrier": "Guinetel"
+    },
+    {
+        "number": "967 123 456",
+        "country": "GW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "443 212 345",
+        "country": "GW",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+245443212345",
+        "international": "+245 443 212 345",
+        "national": "443 212 345",
+        "rfc3966": "tel:+245-443-212-345",
+        "country_of": "GW",
+        "carrier": null
+    },
+    {
+        "number": "+245 955 123 456",
+        "country": "GW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+245955123456",
+        "international": "+245 955 123 456",
+        "national": "955 123 456",
+        "rfc3966": "tel:+245-955-123-456",
+        "country_of": "GW",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0955 123 456",
+        "country": "GW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "955 1234",
+        "country": "GW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "955 123 45",
+        "country": "GW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "955 123 4567",
+        "country": "GW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+238 991 23 45",
+        "country": "GW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2389912345",
+        "international": "+238 991 23 45",
+        "national": "991 23 45",
+        "rfc3966": "tel:+238-991-23-45",
+        "country_of": "CV",
+        "carrier": "CVMOVEL"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
