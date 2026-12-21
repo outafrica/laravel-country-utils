@@ -847,6 +847,25 @@ const MORE = [
     ['00629', 'AC'],  // 00 calls abroad, and too little follows it
     ['+254712-345678', 'KE'],  // the calling code against the number
     ['00800 1234 5320', 'AT'],  // an international freephone number, which has no country
+    ['020 5512 3456', 'LA'],  // Lao Telecom
+    ['020 7712 3456', 'LA'],  // Lao Telecom
+    ['020 9912 3456', 'LA'],  // Unitel
+    ['020 2234 5678', 'LA'],  // ETL
+    ['020 8812 3456', 'LA'],  // Best Telecom
+    ['030 5123 456', 'LA'],  // Lao Telecom, a shorter number
+    ['030 9123 456', 'LA'],  // Unitel
+    ['030 2123 456', 'LA'],  // ETL
+    ['20 5512 3456', 'LA'],  // without the 0
+    ['+856 20 5512 3456', 'LA'],
+    ['856 20 5512 3456', 'LA'],  // the calling code without +
+    ['020 6612 3456', 'LA'],  // a range no one has yet
+    ['5512 3456', 'LA'],  // without 020
+    ['021 212 345', 'LA'],  // a landline in Vientiane
+    ['020 5512 345', 'LA'],  // a digit short
+    ['030 5123 45', 'LA'],  // a digit short
+    ['020 5512 34567', 'LA'],  // a digit too many
+    ['030 5123 4567', 'LA'],  // a digit too many
+    ['+66 81 234 5678', 'LA'],  // a Thai mobile is not Lao
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
