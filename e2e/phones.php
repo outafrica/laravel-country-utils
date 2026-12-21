@@ -404,6 +404,18 @@ const MORE = [
     ['46 12 34 5', 'MR'],  // a digit short
     ['46 12 34 56 7', 'MR'],  // too long
     ['+253 77 12 34 56', 'MR'],  // a Djiboutian mobile is not from Mauritania
+    ['010 2345 6789', 'EG'],  // Vodafone
+    ['011 2345 6789', 'EG'],  // Etisalat
+    ['012 2345 6789', 'EG'],  // Orange
+    ['015 5234 5678', 'EG'],  // TE
+    ['02 2735 1234', 'EG'],  // a Cairo landline
+    ['016 2345 6789', 'EG'],  // not a valid range
+    ['+20 10 2345 6789', 'EG'],
+    ['+20 010 2345 6789', 'EG'],  // the trunk 0 kept after +20
+    ['10 2345 6789', 'EG'],  // without the trunk 0
+    ['010 2345 678', 'EG'],  // a digit short
+    ['010 2345 67890', 'EG'],  // too long
+    ['+222 46 12 34 56', 'EG'],  // a Mauritanian mobile is not from Egypt
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
