@@ -720,6 +720,23 @@ const MORE = [
     ['17 12345', 'BT'],  // a digit short
     ['17 1234567', 'BT'],  // a digit too many
     ['+977 984 1234567', 'BT'],  // a Nepali mobile is not Bhutanese
+    ['771 2345', 'MV'],  // Dhiraagu
+    ['791 2345', 'MV'],  // Dhiraagu
+    ['911 2345', 'MV'],  // Ooredoo
+    ['961 2345', 'MV'],  // Ooredoo
+    ['464 1234', 'MV'],  // a mobile range with no carrier
+    ['466 1234', 'MV'],  // a mobile range with no carrier
+    ['465 1234', 'MV'],  // a range no one has
+    ['811 2345', 'MV'],  // a range no one has
+    ['332 1234', 'MV'],  // a landline in Male
+    ['+960 771 2345', 'MV'],
+    ['+960 332 1234', 'MV'],  // a landline, with the calling code
+    ['960 911 2345', 'MV'],  // the calling code without +
+    ['960 2345', 'MV'],  // an Ooredoo number that starts like the calling code
+    ['0771 2345', 'MV'],  // a 0 in front
+    ['771 234', 'MV'],  // a digit short
+    ['771 23456', 'MV'],  // a digit too many
+    ['+975 17 123456', 'MV'],  // a Bhutanese mobile is not Maldivian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
