@@ -685,6 +685,26 @@ const MORE = [
     ['077 234 567', 'LK'],  // a digit short
     ['077 234 56789', 'LK'],  // a digit too many
     ['+92 300 1234567', 'LK'],  // a Pakistani mobile is not Sri Lankan
+    ['980 1234567', 'NP'],  // NCell
+    ['971 1234567', 'NP'],  // NCell
+    ['984 1234567', 'NP'],  // Nepal Telecom
+    ['976 1234567', 'NP'],  // Nepal Telecom
+    ['974 1234567', 'NP'],  // NDCL
+    ['961 1234567', 'NP'],  // Smart Telecom
+    ['988 1234567', 'NP'],  // Smart Telecom
+    ['972 1234567', 'NP'],  // UTL
+    ['960 1234567', 'NP'],  // STM Telecom
+    ['963 1234567', 'NP'],  // NSTPL
+    ['0984 1234567', 'NP'],  // with a trunk 0
+    ['973 1234567', 'NP'],  // a range no one has
+    ['983 1234567', 'NP'],  // a range no one has
+    ['01 4123456', 'NP'],  // a landline in Kathmandu
+    ['+977 984 1234567', 'NP'],
+    ['+977 0984 1234567', 'NP'],  // a trunk 0 after the country code
+    ['977 984 1234567', 'NP'],  // the calling code without +
+    ['984 123456', 'NP'],  // a digit short
+    ['984 12345678', 'NP'],  // a digit too many
+    ['+94 77 234 5678', 'NP'],  // a Sri Lankan mobile is not Nepali
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
