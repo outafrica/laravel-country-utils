@@ -629,6 +629,24 @@ const MORE = [
     ['0023168362', 'LR'],  // Liberia's code after 00, then too few digits
     ['00218744841', 'LY'],  // Libya's, the same
     ['002 7 82 345 6789', 'ZA'],  // 00 and South Africa's code, spaced oddly
+    ['013 1234 5678', 'BD'],  // Grameenphone
+    ['017 1234 5678', 'BD'],  // Grameenphone
+    ['014 1234 5678', 'BD'],  // Banglalink
+    ['019 1234 5678', 'BD'],  // Banglalink
+    ['015 1234 5678', 'BD'],  // Teletalk
+    ['016 1234 5678', 'BD'],  // Robi
+    ['018 1234 5678', 'BD'],  // Robi
+    ['011 1234 5678', 'BD'],  // Citycell, closed but still in Google's data
+    ['17 1234 5678', 'BD'],  // without the trunk 0
+    ['012 1234 5678', 'BD'],  // a range no one has
+    ['010 1234 5678', 'BD'],  // a range no one has
+    ['02 5566 7788', 'BD'],  // a landline in Dhaka
+    ['+880 17 1234 5678', 'BD'],
+    ['+880 017 1234 5678', 'BD'],  // the trunk 0 kept after the country code
+    ['880 17 1234 5678', 'BD'],  // the calling code without +
+    ['017 1234 567', 'BD'],  // a digit short
+    ['017 1234 56789', 'BD'],  // a digit too many, as in a Rocket account number
+    ['+27 82 345 6789', 'BD'],  // a South African mobile is not Bangladeshi
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
