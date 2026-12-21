@@ -556,6 +556,19 @@ const MORE = [
     ['525 7123', 'MU'],  // a digit short
     ['5257 12345', 'MU'],  // too long
     ['+239 981 2346', 'MU'],  // a Sao Tomean mobile is not Mauritian
+    ['2 512 346', 'SC'],  // Cable & Wireless (CWS)
+    ['2 612 345', 'SC'],  // Cable & Wireless (CWS)
+    ['2 712 345', 'SC'],  // Airtel
+    ['2 812 345', 'SC'],  // Airtel
+    ['2 112 345', 'SC'],  // Intelvision
+    ['2 212 345', 'SC'],  // Intelvision
+    ['2 312 345', 'SC'],  // not a valid range
+    ['4 321 234', 'SC'],  // a landline
+    ['+248 2 712 345', 'SC'],
+    ['02 712 345', 'SC'],  // Seychelles has no trunk 0
+    ['271 234', 'SC'],  // a digit short
+    ['2 712 3456', 'SC'],  // too long
+    ['+230 5257 1234', 'SC'],  // a Mauritian mobile is not Seychellois
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
