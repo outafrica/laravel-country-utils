@@ -9558,15 +9558,15 @@
         "mobile_length": false
     },
     {
-        "number": "406 12 345",
+        "number": "40 61 23 45",
         "country": "NO",
         "valid": true,
         "mobile": true,
         "mobile_length": true,
         "e164": "+4740612345",
-        "international": "+47 406 12 345",
-        "national": "406 12 345",
-        "rfc3966": "tel:+47-406-12-345",
+        "international": "+47 40 61 23 45",
+        "national": "40 61 23 45",
+        "rfc3966": "tel:+47-40-61-23-45",
         "country_of": "NO",
         "carrier": "telia"
     },
@@ -9577,9 +9577,9 @@
         "mobile": true,
         "mobile_length": true,
         "e164": "+4740612345",
-        "international": "+47 406 12 345",
-        "national": "406 12 345",
-        "rfc3966": "tel:+47-406-12-345",
+        "international": "+47 40 61 23 45",
+        "national": "40 61 23 45",
+        "rfc3966": "tel:+47-40-61-23-45",
         "country_of": "NO",
         "carrier": "telia"
     },
@@ -10714,7 +10714,7 @@
         "international": "+590 590 27 12 34",
         "national": "0590 27 12 34",
         "rfc3966": "tel:+590-590-27-12-34",
-        "country_of": "BL",
+        "country_of": "GP",
         "carrier": null
     },
     {
@@ -10727,7 +10727,7 @@
         "international": "+590 590 27 12 34",
         "national": "0590 27 12 34",
         "rfc3966": "tel:+590-590-27-12-34",
-        "country_of": "BL",
+        "country_of": "GP",
         "carrier": null
     },
     {
@@ -10950,7 +10950,7 @@
         "international": "+590 590 27 12 34",
         "national": "0590 27 12 34",
         "rfc3966": "tel:+590-590-27-12-34",
-        "country_of": "BL",
+        "country_of": "GP",
         "carrier": null
     },
     {
@@ -10963,7 +10963,7 @@
         "international": "+590 590 27 12 34",
         "national": "0590 27 12 34",
         "rfc3966": "tel:+590-590-27-12-34",
-        "country_of": "BL",
+        "country_of": "GP",
         "carrier": null
     },
     {
@@ -12331,15 +12331,15 @@
         "mobile_length": false
     },
     {
-        "number": "412 34 567",
+        "number": "41 23 45 67",
         "country": "SJ",
         "valid": true,
         "mobile": true,
         "mobile_length": true,
         "e164": "+4741234567",
-        "international": "+47 412 34 567",
-        "national": "412 34 567",
-        "rfc3966": "tel:+47-412-34-567",
+        "international": "+47 41 23 45 67",
+        "national": "41 23 45 67",
+        "rfc3966": "tel:+47-41-23-45-67",
         "country_of": "NO",
         "carrier": "telia"
     },
@@ -12350,9 +12350,9 @@
         "mobile": true,
         "mobile_length": true,
         "e164": "+4741234567",
-        "international": "+47 412 34 567",
-        "national": "412 34 567",
-        "rfc3966": "tel:+47-412-34-567",
+        "international": "+47 41 23 45 67",
+        "national": "41 23 45 67",
+        "rfc3966": "tel:+47-41-23-45-67",
         "country_of": "NO",
         "carrier": "telia"
     },
@@ -21243,9 +21243,9 @@
         "mobile": true,
         "mobile_length": true,
         "e164": "+4747034251",
-        "international": "+47 470 34 251",
-        "national": "470 34 251",
-        "rfc3966": "tel:+47-470-34-251",
+        "international": "+47 47 03 42 51",
+        "national": "47 03 42 51",
+        "rfc3966": "tel:+47-47-03-42-51",
         "country_of": "NO",
         "carrier": "telenor norge"
     },
@@ -21256,9 +21256,9 @@
         "mobile": true,
         "mobile_length": true,
         "e164": "+4747034251",
-        "international": "+47 470 34 251 ext. 12",
-        "national": "470 34 251 ext. 12",
-        "rfc3966": "tel:+47-470-34-251;ext=12",
+        "international": "+47 47 03 42 51 ext. 12",
+        "national": "47 03 42 51 ext. 12",
+        "rfc3966": "tel:+47-47-03-42-51;ext=12",
         "country_of": "NO",
         "carrier": "telenor norge"
     },
