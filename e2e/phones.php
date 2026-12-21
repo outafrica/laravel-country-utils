@@ -598,6 +598,23 @@ const MORE = [
     ['0803 123 456', 'NG'],  // a digit short
     ['0803 123 45678', 'NG'],  // a digit too many
     ['+291 7 123 457', 'NG'],  // an Eritrean mobile is not Nigerian
+    ['082 345 6789', 'ZA'],  // Vodacom
+    ['82 345 6789', 'ZA'],  // without the trunk 0
+    ['072 345 6789', 'ZA'],  // Vodacom
+    ['083 456 7890', 'ZA'],  // MTN
+    ['078 345 6789', 'ZA'],  // MTN
+    ['084 567 8901', 'ZA'],  // Cell C
+    ['061 234 5678', 'ZA'],  // Cell C
+    ['067 234 5678', 'ZA'],  // Telkom Mobile, before its Vodacom part
+    ['067 345 6789', 'ZA'],  // Vodacom's part of 067
+    ['050 345 6789', 'ZA'],  // just past 0500 to 0502, not valid
+    ['011 234 5678', 'ZA'],  // a landline in Johannesburg, as long as a mobile
+    ['+27 82 345 6789', 'ZA'],
+    ['+27 082 345 6789', 'ZA'],  // the trunk 0 kept after the country code
+    ['082 345 678', 'ZA'],  // a digit short, but Google allows short 081 to 084 numbers
+    ['072 345 678', 'ZA'],  // a digit short
+    ['082 345 67890', 'ZA'],  // a digit too many
+    ['+234 803 123 4567', 'ZA'],  // a Nigerian mobile is not South African
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
