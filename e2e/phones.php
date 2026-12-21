@@ -504,6 +504,19 @@ const MORE = [
     ['081 234 567', 'NA'],  // a digit short
     ['081 234 56701', 'NA'],  // too long
     ['+244 924 567 890', 'NA'],  // an Angolan mobile is not Namibian
+    ['991 23 45', 'CV'],  // CVMOVEL
+    ['591 23 45', 'CV'],  // CVMOVEL's 59 range
+    ['361 23 45', 'CV'],  // CVMOVEL's 36 range
+    ['912 34 56', 'CV'],  // T+
+    ['521 23 45', 'CV'],  // T+'s 52 range
+    ['941 23 45', 'CV'],  // a mobile range with no carrier listed
+    ['261 23 45', 'CV'],  // a Praia landline
+    ['611 23 45', 'CV'],  // not a valid range
+    ['+238 991 23 45', 'CV'],
+    ['0991 23 45', 'CV'],  // Cabo Verde has no trunk 0
+    ['991 23 4', 'CV'],  // a digit short
+    ['991 23 456', 'CV'],  // too long
+    ['+264 81 234 5670', 'CV'],  // a Namibian mobile is not Cabo Verdean
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
