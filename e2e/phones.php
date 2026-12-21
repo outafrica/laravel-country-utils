@@ -416,6 +416,18 @@ const MORE = [
     ['010 2345 678', 'EG'],  // a digit short
     ['010 2345 67890', 'EG'],  // too long
     ['+222 46 12 34 56', 'EG'],  // a Mauritanian mobile is not from Egypt
+    ['0612 34 56 78', 'MA'],  // Orange
+    ['0661 23 45 67', 'MA'],  // Maroc Telecom
+    ['0626 12 34 56', 'MA'],  // Inwi
+    ['0692 12 34 56', 'MA'],  // Al Hourria Telecom
+    ['0522 27 12 34', 'MA'],  // a Casablanca landline
+    ['0685 12 34 56', 'MA'],  // not a valid range
+    ['+212 661 23 45 67', 'MA'],
+    ['+212 0661 23 45 67', 'MA'],  // the trunk 0 kept after +212
+    ['661 23 45 67', 'MA'],  // without the trunk 0
+    ['0661 23 45 6', 'MA'],  // a digit short
+    ['0661 23 45 678', 'MA'],  // too long
+    ['+20 10 2345 6789', 'MA'],  // an Egyptian mobile is not from Morocco
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
