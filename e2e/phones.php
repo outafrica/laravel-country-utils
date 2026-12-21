@@ -615,6 +615,20 @@ const MORE = [
     ['072 345 678', 'ZA'],  // a digit short
     ['082 345 67890', 'ZA'],  // a digit too many
     ['+234 803 123 4567', 'ZA'],  // a Nigerian mobile is not South African
+    // Numbers without + that start with their own country's calling code: it is only taken off when
+    // what is left fits the country's numbers and the whole number doesn't.
+    ['278175404', 'ZA'],  // a landline: 27 is an area code here, not the calling code
+    ['27 82 345 6789', 'ZA'],  // here 27 is the calling code
+    ['244 421 864', 'AO'],  // Angola, a whole number of a range no one has
+    ['264 170 860', 'NA'],  // Namibia, the same
+    ['47 03 42 51', 'NO'],  // a whole Norwegian mobile that starts with 47
+    ['47 03 42 51 ext. 12', 'NO'],
+    ['50241182', 'GT'],  // a whole Guatemalan mobile that starts with 502
+    ['244 743 388 642', 'AO'],  // Angola's calling code before a whole number of a range no one has
+    ['234 523 408 9717', 'NG'],  // Nigeria's calling code before a number of no range
+    ['0023168362', 'LR'],  // Liberia's code after 00, then too few digits
+    ['00218744841', 'LY'],  // Libya's, the same
+    ['002 7 82 345 6789', 'ZA'],  // 00 and South Africa's code, spaced oddly
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

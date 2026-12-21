@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Rust reads a number typed without `+` that starts with its own country's calling code as PHP and Go do. It took the code off too readily, so it refused a whole Norwegian mobile number starting 47, such as `47 03 42 51`, and took South Africa's landline `278175404` for a mobile number. Numbers starting `00` with too few digits, such as `0023168362` in Liberia, are no longer valid either
+
 ## 0.5.0 (2026-12-19)
 
 - `Continent` and `Region` enums name every continent and region, so code can't misspell one and an editor finds every use. `inContinent`, `inRegion` and `regions` take them; each region gives its continent, each continent its regions, and both their countries. A test fails if they ever differ from the data

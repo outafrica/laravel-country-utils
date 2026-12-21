@@ -21197,6 +21197,126 @@
         "carrier": "MTN"
     },
     {
+        "number": "278175404",
+        "country": "ZA",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+27278175404",
+        "international": "+27 27 817 5404",
+        "national": "027 817 5404",
+        "rfc3966": "tel:+27-27-817-5404",
+        "country_of": "ZA",
+        "carrier": null
+    },
+    {
+        "number": "27 82 345 6789",
+        "country": "ZA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+27823456789",
+        "international": "+27 82 345 6789",
+        "national": "082 345 6789",
+        "rfc3966": "tel:+27-82-345-6789",
+        "country_of": "ZA",
+        "carrier": "Vodacom"
+    },
+    {
+        "number": "244 421 864",
+        "country": "AO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "264 170 860",
+        "country": "NA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "47 03 42 51",
+        "country": "NO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+4747034251",
+        "international": "+47 470 34 251",
+        "national": "470 34 251",
+        "rfc3966": "tel:+47-470-34-251",
+        "country_of": "NO",
+        "carrier": "telenor norge"
+    },
+    {
+        "number": "47 03 42 51 ext. 12",
+        "country": "NO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+4747034251",
+        "international": "+47 470 34 251 ext. 12",
+        "national": "470 34 251 ext. 12",
+        "rfc3966": "tel:+47-470-34-251;ext=12",
+        "country_of": "NO",
+        "carrier": "telenor norge"
+    },
+    {
+        "number": "50241182",
+        "country": "GT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50250241182",
+        "international": "+502 5024 1182",
+        "national": "5024 1182",
+        "rfc3966": "tel:+502-5024-1182",
+        "country_of": "GT",
+        "carrier": "Movistar"
+    },
+    {
+        "number": "244 743 388 642",
+        "country": "AO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "234 523 408 9717",
+        "country": "NG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0023168362",
+        "country": "LR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "00218744841",
+        "country": "LY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "002 7 82 345 6789",
+        "country": "ZA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+27823456789",
+        "international": "+27 82 345 6789",
+        "national": "082 345 6789",
+        "rfc3966": "tel:+27-82-345-6789",
+        "country_of": "ZA",
+        "carrier": "Vodacom"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
