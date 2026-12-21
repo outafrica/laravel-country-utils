@@ -810,6 +810,26 @@ const MORE = [
     ['010 234 56', 'KH'],  // a digit short
     ['097 123 45678', 'KH'],  // a digit too many
     ['+98 912 345 6789', 'KH'],  // an Iranian mobile is not Cambodian
+    ['0812-3456-7890', 'ID'],  // Telkomsel
+    ['0812 3456 789', 'ID'],  // Telkomsel, a shorter number
+    ['0812 3456 78901', 'ID'],  // Telkomsel, the longest a number can be
+    ['0815 1234 5678', 'ID'],  // Indosat Ooredoo Hutchison
+    ['0896 1234 5678', 'ID'],  // Indosat Ooredoo Hutchison, once Hutchison's 3
+    ['0817 1234 567', 'ID'],  // XL
+    ['0859 1234 5678', 'ID'],  // XL
+    ['0831 1234 5678', 'ID'],  // AXIS
+    ['0881 1234 5678', 'ID'],  // Smartfren
+    ['0861 1234 5678', 'ID'],  // a mobile Google gives no carrier for
+    ['812 3456 7890', 'ID'],  // without the 0
+    ['+62 812 3456 7890', 'ID'],
+    ['62 812 3456 7890', 'ID'],  // the calling code without +
+    ['0628 1234 5678', 'ID'],  // a landline that starts like the calling code
+    ['021 2345 6789', 'ID'],  // a landline in Jakarta
+    ['0800 123 4567', 'ID'],  // a toll-free number
+    ['0841 1234 5678', 'ID'],  // a range no one has yet
+    ['0812 345 67', 'ID'],  // a digit short
+    ['0812 3456 789012', 'ID'],  // a digit too many
+    ['+855 97 123 4567', 'ID'],  // a Cambodian mobile is not Indonesian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
