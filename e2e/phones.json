@@ -18684,6 +18684,118 @@
         "carrier": "Comores Telecom"
     },
     {
+        "number": "22 34 56 78",
+        "country": "MR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22222345678",
+        "international": "+222 22 34 56 78",
+        "national": "22 34 56 78",
+        "rfc3966": "tel:+222-22-34-56-78",
+        "country_of": "MR",
+        "carrier": "Chinguitel"
+    },
+    {
+        "number": "33 45 67 89",
+        "country": "MR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22233456789",
+        "international": "+222 33 45 67 89",
+        "national": "33 45 67 89",
+        "rfc3966": "tel:+222-33-45-67-89",
+        "country_of": "MR",
+        "carrier": "Mattel"
+    },
+    {
+        "number": "46 12 34 56",
+        "country": "MR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22246123456",
+        "international": "+222 46 12 34 56",
+        "national": "46 12 34 56",
+        "rfc3966": "tel:+222-46-12-34-56",
+        "country_of": "MR",
+        "carrier": "Mauritel"
+    },
+    {
+        "number": "77 12 34 56",
+        "country": "MR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22277123456",
+        "international": "+222 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+222-77-12-34-56",
+        "country_of": "MR",
+        "carrier": "Rimatel"
+    },
+    {
+        "number": "45 25 12 34",
+        "country": "MR",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+22245251234",
+        "international": "+222 45 25 12 34",
+        "national": "45 25 12 34",
+        "rfc3966": "tel:+222-45-25-12-34",
+        "country_of": "MR",
+        "carrier": null
+    },
+    {
+        "number": "25 12 34 56",
+        "country": "MR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+222 46 12 34 56",
+        "country": "MR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22246123456",
+        "international": "+222 46 12 34 56",
+        "national": "46 12 34 56",
+        "rfc3966": "tel:+222-46-12-34-56",
+        "country_of": "MR",
+        "carrier": "Mauritel"
+    },
+    {
+        "number": "46 12 34 5",
+        "country": "MR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "46 12 34 56 7",
+        "country": "MR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+253 77 12 34 56",
+        "country": "MR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+25377123456",
+        "international": "+253 77 12 34 56",
+        "national": "77 12 34 56",
+        "rfc3966": "tel:+253-77-12-34-56",
+        "country_of": "DJ",
+        "carrier": "Evatis"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

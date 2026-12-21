@@ -394,6 +394,16 @@ const MORE = [
     ['77 12 34 5', 'DJ'],      // a digit short
     ['77 12 34 567', 'DJ'],    // too long
     ['+269 332 45 67', 'DJ'],  // a Comorian mobile is not from Djibouti
+    ['22 34 56 78', 'MR'],  // Chinguitel
+    ['33 45 67 89', 'MR'],  // Mattel
+    ['46 12 34 56', 'MR'],  // Mauritel
+    ['77 12 34 56', 'MR'],  // Rimatel
+    ['45 25 12 34', 'MR'],  // a landline
+    ['25 12 34 56', 'MR'],  // neither a mobile nor a landline range
+    ['+222 46 12 34 56', 'MR'],
+    ['46 12 34 5', 'MR'],  // a digit short
+    ['46 12 34 56 7', 'MR'],  // too long
+    ['+253 77 12 34 56', 'MR'],  // a Djiboutian mobile is not from Mauritania
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
