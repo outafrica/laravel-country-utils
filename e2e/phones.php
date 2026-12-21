@@ -428,6 +428,18 @@ const MORE = [
     ['0661 23 45 6', 'MA'],  // a digit short
     ['0661 23 45 678', 'MA'],  // too long
     ['+20 10 2345 6789', 'MA'],  // an Egyptian mobile is not from Morocco
+    ['22 345 678', 'TN'],  // Ooredoo
+    ['52 345 678', 'TN'],  // Orange
+    ['98 345 678', 'TN'],  // Tunisie Telecom
+    ['45 123 456', 'TN'],  // Watany Ettisalat
+    ['46 123 456', 'TN'],  // Ooredoo, next to Watany Ettisalat
+    ['71 234 567', 'TN'],  // a Tunis landline
+    ['62 345 678', 'TN'],  // not a valid range
+    ['+216 22 345 678', 'TN'],
+    ['022 345 678', 'TN'],  // Tunisia has no trunk 0
+    ['22 345 67', 'TN'],  // a digit short
+    ['22 345 6789', 'TN'],  // too long
+    ['+212 661 23 45 67', 'TN'],  // a Moroccan mobile is not from Tunisia
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
