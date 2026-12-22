@@ -1914,6 +1914,15 @@ const MORE = [
     ['810 12 34 56', 'ES'],  // a landline
     ['60004567', 'ES'],  // a digit short
     ['6000456785', 'ES'],  // a digit too many
+    ['0650 23456', 'AT'],  // T-Mobile AT
+    ['0653 23456', 'AT'],  // A1 TA
+    ['0660 23456', 'AT'],  // Three
+    ['0670 23456', 'AT'],  // spusu
+    ['0697 23456', 'AT'],  // AirGSM
+    ['0651 23456', 'AT'],  // a mobile range Google names no carrier for
+    ['+43 650 23456', 'AT'],
+    ['4365023456', 'AT'],  // the calling code without +
+    ['01 234567890', 'AT'],  // a landline
 ];
 
 /**
