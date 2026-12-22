@@ -1796,6 +1796,16 @@ const MORE = [
     ['4520102345', 'DK'],  // the calling code without +
     ['2010234', 'DK'],  // a digit short
     ['201023455', 'DK'],  // a digit too many
+    ['040 045678', 'FI'],  // Telia
+    ['041 045678', 'FI'],  // DNA
+    ['043 245678', 'FI'],  // Nord Connect SIA
+    ['045 145678', 'FI'],  // Elisa
+    ['045 445678', 'FI'],  // Nokia
+    ['045 545678', 'FI'],  // Suomen Virveverkko
+    ['043 045678', 'FI'],  // a mobile range Google names no carrier for
+    ['+358 40 045678', 'FI'],
+    ['35840045678', 'FI'],  // the calling code without +
+    ['013 1234567', 'FI'],  // a landline
 ];
 
 /**
