@@ -970,6 +970,16 @@ const MORE = [
     ['7612 345', 'TL'],  // a digit short
     ['7612 34567', 'TL'],  // a digit too many
     ['+62 812 3456 7890', 'TL'],  // an Indonesian mobile is not from Timor-Leste
+    ['712 3456', 'BN'],  // UNN
+    ['871 2345', 'BN'],  // UNN
+    ['700 1234', 'BN'],  // a mobile with no carrier named
+    ['+673 712 3456', 'BN'],
+    ['6737123456', 'BN'],  // the calling code without +
+    ['212 3456', 'BN'],  // a landline
+    ['912 3456', 'BN'],  // not a number in use
+    ['712 345', 'BN'],  // a digit short
+    ['712 34567', 'BN'],  // a digit too many
+    ['+60 12-345 6789', 'BN'],  // a Malaysian mobile is not from Brunei
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
