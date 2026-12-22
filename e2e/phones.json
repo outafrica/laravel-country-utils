@@ -40880,5 +40880,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "8 025 501-19-11",
+        "country": "BY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+375255011911",
+        "international": "+375 25 501-19-11",
+        "national": "8 025 501-19-11",
+        "rfc3966": "tel:+375-25-501-19-11",
+        "country_of": "BY",
+        "carrier": "life:)"
+    },
+    {
+        "number": "8 029 101-19-11",
+        "country": "BY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+375291011911",
+        "international": "+375 29 101-19-11",
+        "national": "8 029 101-19-11",
+        "rfc3966": "tel:+375-29-101-19-11",
+        "country_of": "BY",
+        "carrier": "Velcom"
+    },
+    {
+        "number": "8 029 201-19-11",
+        "country": "BY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+375292011911",
+        "international": "+375 29 201-19-11",
+        "national": "8 029 201-19-11",
+        "rfc3966": "tel:+375-29-201-19-11",
+        "country_of": "BY",
+        "carrier": "MTS"
+    },
+    {
+        "number": "8 029 401-19-11",
+        "country": "BY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+375294011911",
+        "international": "+375 29 401-19-11",
+        "national": "8 029 401-19-11",
+        "rfc3966": "tel:+375-29-401-19-11",
+        "country_of": "BY",
+        "carrier": "Belcel"
+    },
+    {
+        "number": "+375 25 501-19-11",
+        "country": "BY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+375255011911",
+        "international": "+375 25 501-19-11",
+        "national": "8 025 501-19-11",
+        "rfc3966": "tel:+375-25-501-19-11",
+        "country_of": "BY",
+        "carrier": "life:)"
+    },
+    {
+        "number": "375255011911",
+        "country": "BY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+375255011911",
+        "international": "+375 25 501-19-11",
+        "national": "8 025 501-19-11",
+        "rfc3966": "tel:+375-25-501-19-11",
+        "country_of": "BY",
+        "carrier": "life:)"
+    },
+    {
+        "number": "8 0152 45-09-11",
+        "country": "BY",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+375152450911",
+        "international": "+375 152 45-09-11",
+        "national": "8 0152 45-09-11",
+        "rfc3966": "tel:+375-152-45-09-11",
+        "country_of": "BY",
+        "carrier": null
+    },
+    {
+        "number": "25501191",
+        "country": "BY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "2550119115",
+        "country": "BY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

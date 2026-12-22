@@ -2314,6 +2314,15 @@ const MORE = [
     ['672140234', 'NF'],  // the calling code without +
     ['10 6609', 'NF'],  // a landline
     ['1402345', 'NF'],  // a digit too many
+    ['8 025 501-19-11', 'BY'],  // life:)
+    ['8 029 101-19-11', 'BY'],  // Velcom
+    ['8 029 201-19-11', 'BY'],  // MTS
+    ['8 029 401-19-11', 'BY'],  // Belcel
+    ['+375 25 501-19-11', 'BY'],
+    ['375255011911', 'BY'],  // the calling code without +
+    ['8 0152 45-09-11', 'BY'],  // a landline
+    ['25501191', 'BY'],  // a digit short
+    ['2550119115', 'BY'],  // a digit too many
 ];
 
 /**
