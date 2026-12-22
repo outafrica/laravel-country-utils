@@ -2006,6 +2006,12 @@ const MORE = [
     ['(264) 461-2345', 'AI'],  // a landline
     ['264235123', 'AI'],  // a digit short
     ['26423512345', 'AI'],  // a digit too many
+    ['(268) 464-1234', 'AG'],  // Google names no carrier
+    ['+1 268-464-1234', 'AG'],
+    ['12684641234', 'AG'],  // the calling code without +
+    ['(268) 460-1234', 'AG'],  // a landline
+    ['268464123', 'AG'],  // a digit short
+    ['26846412345', 'AG'],  // a digit too many
 ];
 
 /**
