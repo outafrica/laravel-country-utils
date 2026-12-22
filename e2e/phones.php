@@ -1198,6 +1198,17 @@ const MORE = [
     ['02 123 4567', 'IL'],  // a landline in Jerusalem
     ['050 234 567', 'IL'],  // a digit short
     ['050 234 56789', 'IL'],  // a digit too many
+    ['4123 4567', 'KW'],  // Virgin mobile
+    ['5012 3456', 'KW'],  // VIVA
+    ['6612 3456', 'KW'],  // Ooredoo
+    ['9012 3456', 'KW'],  // Zain
+    ['+965 9912 3456', 'KW'],
+    ['96555123456', 'KW'],  // the calling code without +
+    ['0 9012 3456', 'KW'],  // a 0 in front: Kuwait has no trunk prefix
+    ['9150 1234', 'KW'],  // 915 isn't a mobile range, though 9100, 9110, 9111 and 9199 are
+    ['2212 3456', 'KW'],  // a landline
+    ['9012 345', 'KW'],  // a digit short
+    ['9012 34567', 'KW'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

@@ -27850,6 +27850,125 @@
         "mobile_length": false
     },
     {
+        "number": "4123 4567",
+        "country": "KW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96541234567",
+        "international": "+965 412 34567",
+        "national": "412 34567",
+        "rfc3966": "tel:+965-412-34567",
+        "country_of": "KW",
+        "carrier": "Virgin mobile"
+    },
+    {
+        "number": "5012 3456",
+        "country": "KW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96550123456",
+        "international": "+965 501 23456",
+        "national": "501 23456",
+        "rfc3966": "tel:+965-501-23456",
+        "country_of": "KW",
+        "carrier": "VIVA"
+    },
+    {
+        "number": "6612 3456",
+        "country": "KW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96566123456",
+        "international": "+965 6612 3456",
+        "national": "6612 3456",
+        "rfc3966": "tel:+965-6612-3456",
+        "country_of": "KW",
+        "carrier": "Ooredoo"
+    },
+    {
+        "number": "9012 3456",
+        "country": "KW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96590123456",
+        "international": "+965 9012 3456",
+        "national": "9012 3456",
+        "rfc3966": "tel:+965-9012-3456",
+        "country_of": "KW",
+        "carrier": "Zain"
+    },
+    {
+        "number": "+965 9912 3456",
+        "country": "KW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96599123456",
+        "international": "+965 9912 3456",
+        "national": "9912 3456",
+        "rfc3966": "tel:+965-9912-3456",
+        "country_of": "KW",
+        "carrier": "Zain"
+    },
+    {
+        "number": "96555123456",
+        "country": "KW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96555123456",
+        "international": "+965 551 23456",
+        "national": "551 23456",
+        "rfc3966": "tel:+965-551-23456",
+        "country_of": "KW",
+        "carrier": "VIVA"
+    },
+    {
+        "number": "0 9012 3456",
+        "country": "KW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "9150 1234",
+        "country": "KW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "2212 3456",
+        "country": "KW",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+96522123456",
+        "international": "+965 2212 3456",
+        "national": "2212 3456",
+        "rfc3966": "tel:+965-2212-3456",
+        "country_of": "KW",
+        "carrier": null
+    },
+    {
+        "number": "9012 345",
+        "country": "KW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "9012 34567",
+        "country": "KW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
