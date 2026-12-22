@@ -30481,5 +30481,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "200 0345",
+        "country": "FJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6792000345",
+        "international": "+679 200 0345",
+        "national": "200 0345",
+        "rfc3966": "tel:+679-200-0345",
+        "country_of": "FJ",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "500 0345",
+        "country": "FJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6795000345",
+        "international": "+679 500 0345",
+        "national": "500 0345",
+        "rfc3966": "tel:+679-500-0345",
+        "country_of": "FJ",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "+679 200 0345",
+        "country": "FJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6792000345",
+        "international": "+679 200 0345",
+        "national": "200 0345",
+        "rfc3966": "tel:+679-200-0345",
+        "country_of": "FJ",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "6792000345",
+        "country": "FJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6792000345",
+        "international": "+679 200 0345",
+        "national": "200 0345",
+        "rfc3966": "tel:+679-200-0345",
+        "country_of": "FJ",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "321 2345",
+        "country": "FJ",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+6793212345",
+        "international": "+679 321 2345",
+        "national": "321 2345",
+        "rfc3966": "tel:+679-321-2345",
+        "country_of": "FJ",
+        "carrier": null
+    },
+    {
+        "number": "200034",
+        "country": "FJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "20003455",
+        "country": "FJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

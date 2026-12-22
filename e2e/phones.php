@@ -1425,6 +1425,13 @@ const MORE = [
     ['(021) 234 5678', 'PY'],  // a landline
     ['095105678', 'PY'],  // a digit short
     ['09510567895', 'PY'],  // a digit too many
+    ['200 0345', 'FJ'],  // Vodafone
+    ['500 0345', 'FJ'],  // Digicel
+    ['+679 200 0345', 'FJ'],
+    ['6792000345', 'FJ'],  // the calling code without +
+    ['321 2345', 'FJ'],  // a landline
+    ['200034', 'FJ'],  // a digit short
+    ['20003455', 'FJ'],  // a digit too many
 ];
 
 /**
