@@ -2341,6 +2341,14 @@ const MORE = [
     ['03112 34567', 'UA'],  // a landline
     ['039003456', 'UA'],  // a digit short
     ['03900345675', 'UA'],  // a digit too many
+    ['5000 4567', 'EE'],  // Telia Eesti AS
+    ['5450 4567', 'EE'],  // Elisa
+    ['5500 4567', 'EE'],  // Tele 2
+    ['8900 4567', 'EE'],  // a mobile range Google names no carrier for
+    ['+372 5000 4567', 'EE'],
+    ['37250004567', 'EE'],  // the calling code without +
+    ['321 2345', 'EE'],  // a landline
+    ['500045675', 'EE'],  // a digit too many
 ];
 
 /**

@@ -41195,5 +41195,103 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "5000 4567",
+        "country": "EE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37250004567",
+        "international": "+372 5000 4567",
+        "national": "5000 4567",
+        "rfc3966": "tel:+372-5000-4567",
+        "country_of": "EE",
+        "carrier": "Telia Eesti AS"
+    },
+    {
+        "number": "5450 4567",
+        "country": "EE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37254504567",
+        "international": "+372 5450 4567",
+        "national": "5450 4567",
+        "rfc3966": "tel:+372-5450-4567",
+        "country_of": "EE",
+        "carrier": "Elisa"
+    },
+    {
+        "number": "5500 4567",
+        "country": "EE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37255004567",
+        "international": "+372 5500 4567",
+        "national": "5500 4567",
+        "rfc3966": "tel:+372-5500-4567",
+        "country_of": "EE",
+        "carrier": "Tele 2"
+    },
+    {
+        "number": "8900 4567",
+        "country": "EE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37289004567",
+        "international": "+372 8900 4567",
+        "national": "8900 4567",
+        "rfc3966": "tel:+372-8900-4567",
+        "country_of": "EE",
+        "carrier": null
+    },
+    {
+        "number": "+372 5000 4567",
+        "country": "EE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37250004567",
+        "international": "+372 5000 4567",
+        "national": "5000 4567",
+        "rfc3966": "tel:+372-5000-4567",
+        "country_of": "EE",
+        "carrier": "Telia Eesti AS"
+    },
+    {
+        "number": "37250004567",
+        "country": "EE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37250004567",
+        "international": "+372 5000 4567",
+        "national": "5000 4567",
+        "rfc3966": "tel:+372-5000-4567",
+        "country_of": "EE",
+        "carrier": "Telia Eesti AS"
+    },
+    {
+        "number": "321 2345",
+        "country": "EE",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+3723212345",
+        "international": "+372 321 2345",
+        "national": "321 2345",
+        "rfc3966": "tel:+372-321-2345",
+        "country_of": "EE",
+        "carrier": null
+    },
+    {
+        "number": "500045675",
+        "country": "EE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
