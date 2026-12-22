@@ -39586,5 +39586,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "235-0234",
+        "country": "MH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6922350234",
+        "international": "+692 235-0234",
+        "national": "235-0234",
+        "rfc3966": "tel:+692-235-0234",
+        "country_of": "MH",
+        "carrier": "National Telecommunications Authority"
+    },
+    {
+        "number": "+692 235-0234",
+        "country": "MH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6922350234",
+        "international": "+692 235-0234",
+        "national": "235-0234",
+        "rfc3966": "tel:+692-235-0234",
+        "country_of": "MH",
+        "carrier": "National Telecommunications Authority"
+    },
+    {
+        "number": "6922350234",
+        "country": "MH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6922350234",
+        "international": "+692 235-0234",
+        "national": "235-0234",
+        "rfc3966": "tel:+692-235-0234",
+        "country_of": "MH",
+        "carrier": "National Telecommunications Authority"
+    },
+    {
+        "number": "247-1234",
+        "country": "MH",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+6922471234",
+        "international": "+692 247-1234",
+        "national": "247-1234",
+        "rfc3966": "tel:+692-247-1234",
+        "country_of": "MH",
+        "carrier": null
+    },
+    {
+        "number": "235023",
+        "country": "MH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "23502345",
+        "country": "MH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

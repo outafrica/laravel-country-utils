@@ -2202,6 +2202,12 @@ const MORE = [
     ['16712001234', 'GU'],  // the calling code without +
     ['671200123', 'GU'],  // a digit short
     ['67120012345', 'GU'],  // a digit too many
+    ['235-0234', 'MH'],  // National Telecommunications Authority
+    ['+692 235-0234', 'MH'],
+    ['6922350234', 'MH'],  // the calling code without +
+    ['247-1234', 'MH'],  // a landline
+    ['235023', 'MH'],  // a digit short
+    ['23502345', 'MH'],  // a digit too many
 ];
 
 /**
