@@ -43878,5 +43878,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0639 01 23 45",
+        "country": "YT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262639012345",
+        "international": "+262 639 01 23 45",
+        "national": "0639 01 23 45",
+        "rfc3966": "tel:+262-639-01-23-45",
+        "country_of": "YT",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0639 11 23 45",
+        "country": "YT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262639112345",
+        "international": "+262 639 11 23 45",
+        "national": "0639 11 23 45",
+        "rfc3966": "tel:+262-639-11-23-45",
+        "country_of": "YT",
+        "carrier": "SFR"
+    },
+    {
+        "number": "0639 71 23 45",
+        "country": "YT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262639712345",
+        "international": "+262 639 71 23 45",
+        "national": "0639 71 23 45",
+        "rfc3966": "tel:+262-639-71-23-45",
+        "country_of": "YT",
+        "carrier": "Telco OI"
+    },
+    {
+        "number": "+262 639 01 23 45",
+        "country": "YT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262639012345",
+        "international": "+262 639 01 23 45",
+        "national": "0639 01 23 45",
+        "rfc3966": "tel:+262-639-01-23-45",
+        "country_of": "YT",
+        "carrier": "Orange"
+    },
+    {
+        "number": "262639012345",
+        "country": "YT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262639012345",
+        "international": "+262 639 01 23 45",
+        "national": "0639 01 23 45",
+        "rfc3966": "tel:+262-639-01-23-45",
+        "country_of": "YT",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0269 60 12 34",
+        "country": "YT",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+262269601234",
+        "international": "+262 269 60 12 34",
+        "national": "0269 60 12 34",
+        "rfc3966": "tel:+262-269-60-12-34",
+        "country_of": "YT",
+        "carrier": null
+    },
+    {
+        "number": "063901234",
+        "country": "YT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06390123455",
+        "country": "YT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

@@ -2570,6 +2570,14 @@ const MORE = [
     ['370 9100', 'IO'],  // a landline
     ['380023', 'IO'],  // a digit short
     ['38002345', 'IO'],  // a digit too many
+    ['0639 01 23 45', 'YT'],  // Orange
+    ['0639 11 23 45', 'YT'],  // SFR
+    ['0639 71 23 45', 'YT'],  // Telco OI
+    ['+262 639 01 23 45', 'YT'],
+    ['262639012345', 'YT'],  // the calling code without +
+    ['0269 60 12 34', 'YT'],  // a landline
+    ['063901234', 'YT'],  // a digit short
+    ['06390123455', 'YT'],  // a digit too many
 ];
 
 /**
