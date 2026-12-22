@@ -917,6 +917,20 @@ const MORE = [
     ['0917 123 45678', 'PH'],  // a digit too many
     ['0900 123 4567', 'PH'],  // a range no one has
     ['+65 9123 4567', 'PH'],  // a Singaporean mobile is not Philippine
+    ['9123 4567', 'SG'],  // SingTel
+    ['8212 3456', 'SG'],  // M1
+    ['8112 3456', 'SG'],  // StarHub
+    ['8912 3456', 'SG'],  // Simba
+    ['9312 3456', 'SG'],  // a mobile range with no network named
+    ['8000 1234', 'SG'],  // a range no one has
+    ['+65 9123 4567', 'SG'],
+    ['6591234567', 'SG'],  // the calling code without +
+    ['6123 4567', 'SG'],  // a landline
+    ['3123 4567', 'SG'],  // an internet phone number
+    ['1800 123 4567', 'SG'],  // a toll-free number
+    ['9123 456', 'SG'],  // a digit short
+    ['9123 45678', 'SG'],  // a digit too many
+    ['+60 12-345 6789', 'SG'],  // a Malaysian mobile is not Singaporean
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
