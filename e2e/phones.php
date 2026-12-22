@@ -1575,6 +1575,16 @@ const MORE = [
     ['82100000000', 'KR'],  // the calling code without +
     ['02-212-3456', 'KR'],  // a landline
     ['010000000', 'KR'],  // a digit short
+    ['0900 045 678', 'TW'],  // FarEasTone
+    ['0900 645 678', 'TW'],  // Chunghwa Telecom
+    ['0901 045 678', 'TW'],  // Taiwan Mobile
+    ['0902 045 678', 'TW'],  // T Star
+    ['0901 545 678', 'TW'],  // a mobile range Google names no carrier for
+    ['+886 900 045 678', 'TW'],
+    ['886900045678', 'TW'],  // the calling code without +
+    ['02 2123 4567', 'TW'],  // a landline
+    ['090004567', 'TW'],  // a digit short
+    ['09000456785', 'TW'],  // a digit too many
 ];
 
 /**
