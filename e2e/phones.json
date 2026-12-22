@@ -42905,5 +42905,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "043 001 234",
+        "country": "XK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38343001234",
+        "international": "+383 43 001 234",
+        "national": "043 001 234",
+        "rfc3966": "tel:+383-43-001-234",
+        "country_of": "XK",
+        "carrier": "IPKO"
+    },
+    {
+        "number": "044 001 234",
+        "country": "XK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38344001234",
+        "international": "+383 44 001 234",
+        "national": "044 001 234",
+        "rfc3966": "tel:+383-44-001-234",
+        "country_of": "XK",
+        "carrier": "vala"
+    },
+    {
+        "number": "045 501 234",
+        "country": "XK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38345501234",
+        "international": "+383 45 501 234",
+        "national": "045 501 234",
+        "rfc3966": "tel:+383-45-501-234",
+        "country_of": "XK",
+        "carrier": "Z Mobile"
+    },
+    {
+        "number": "047 001 234",
+        "country": "XK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38347001234",
+        "international": "+383 47 001 234",
+        "national": "047 001 234",
+        "rfc3966": "tel:+383-47-001-234",
+        "country_of": "XK",
+        "carrier": "mts d.o.o."
+    },
+    {
+        "number": "045 001 234",
+        "country": "XK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38345001234",
+        "international": "+383 45 001 234",
+        "national": "045 001 234",
+        "rfc3966": "tel:+383-45-001-234",
+        "country_of": "XK",
+        "carrier": null
+    },
+    {
+        "number": "+383 43 001 234",
+        "country": "XK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38343001234",
+        "international": "+383 43 001 234",
+        "national": "043 001 234",
+        "rfc3966": "tel:+383-43-001-234",
+        "country_of": "XK",
+        "carrier": "IPKO"
+    },
+    {
+        "number": "38343001234",
+        "country": "XK",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+38338343001234",
+        "international": "+383 38 343001234",
+        "national": "038 343001234",
+        "rfc3966": "tel:+383-38-343001234",
+        "country_of": "XK",
+        "carrier": null
+    },
+    {
+        "number": "028 012 345",
+        "country": "XK",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+38328012345",
+        "international": "+383 28 012 345",
+        "national": "028 012 345",
+        "rfc3966": "tel:+383-28-012-345",
+        "country_of": "XK",
+        "carrier": null
+    },
+    {
+        "number": "04300123",
+        "country": "XK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0430012345",
+        "country": "XK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

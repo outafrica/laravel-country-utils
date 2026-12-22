@@ -2485,6 +2485,16 @@ const MORE = [
     ['06 6981 2345', 'VA'],  // a landline
     ['319045678', 'VA'],  // a digit short
     ['31904567895', 'VA'],  // a digit too many
+    ['043 001 234', 'XK'],  // IPKO
+    ['044 001 234', 'XK'],  // vala
+    ['045 501 234', 'XK'],  // Z Mobile
+    ['047 001 234', 'XK'],  // mts d.o.o.
+    ['045 001 234', 'XK'],  // a mobile range Google names no carrier for
+    ['+383 43 001 234', 'XK'],
+    ['38343001234', 'XK'],  // the calling code without +
+    ['028 012 345', 'XK'],  // a landline
+    ['04300123', 'XK'],  // a digit short
+    ['0430012345', 'XK'],  // a digit too many
 ];
 
 /**
