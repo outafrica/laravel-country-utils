@@ -39270,5 +39270,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "20 02 34",
+        "country": "GL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+299200234",
+        "international": "+299 20 02 34",
+        "national": "20 02 34",
+        "rfc3966": "tel:+299-20-02-34",
+        "country_of": "GL",
+        "carrier": "TELE Greenland A/S"
+    },
+    {
+        "number": "+299 20 02 34",
+        "country": "GL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+299200234",
+        "international": "+299 20 02 34",
+        "national": "20 02 34",
+        "rfc3966": "tel:+299-20-02-34",
+        "country_of": "GL",
+        "carrier": "TELE Greenland A/S"
+    },
+    {
+        "number": "299200234",
+        "country": "GL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+299200234",
+        "international": "+299 20 02 34",
+        "national": "20 02 34",
+        "rfc3966": "tel:+299-20-02-34",
+        "country_of": "GL",
+        "carrier": "TELE Greenland A/S"
+    },
+    {
+        "number": "32 10 00",
+        "country": "GL",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+299321000",
+        "international": "+299 32 10 00",
+        "national": "32 10 00",
+        "rfc3966": "tel:+299-32-10-00",
+        "country_of": "GL",
+        "carrier": null
+    },
+    {
+        "number": "20023",
+        "country": "GL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "2002345",
+        "country": "GL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

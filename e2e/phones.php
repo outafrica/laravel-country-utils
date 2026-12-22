@@ -2174,6 +2174,12 @@ const MORE = [
     ['(441) 412-3456', 'BM'],  // a landline
     ['441270123', 'BM'],  // a digit short
     ['44127012345', 'BM'],  // a digit too many
+    ['20 02 34', 'GL'],  // TELE Greenland A/S
+    ['+299 20 02 34', 'GL'],
+    ['299200234', 'GL'],  // the calling code without +
+    ['32 10 00', 'GL'],  // a landline
+    ['20023', 'GL'],  // a digit short
+    ['2002345', 'GL'],  // a digit too many
 ];
 
 /**
