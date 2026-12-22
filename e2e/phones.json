@@ -25134,6 +25134,118 @@
         "carrier": "True Move"
     },
     {
+        "number": "7721 2345",
+        "country": "TL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67077212345",
+        "international": "+670 7721 2345",
+        "national": "7721 2345",
+        "rfc3966": "tel:+670-7721-2345",
+        "country_of": "TL",
+        "carrier": "Timor Telecom"
+    },
+    {
+        "number": "7312 3456",
+        "country": "TL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67073123456",
+        "international": "+670 7312 3456",
+        "national": "7312 3456",
+        "rfc3966": "tel:+670-7312-3456",
+        "country_of": "TL",
+        "carrier": "Telkomcel"
+    },
+    {
+        "number": "7612 3456",
+        "country": "TL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67076123456",
+        "international": "+670 7612 3456",
+        "national": "7612 3456",
+        "rfc3966": "tel:+670-7612-3456",
+        "country_of": "TL",
+        "carrier": "Viettel (Telemor brand)"
+    },
+    {
+        "number": "7912 3456",
+        "country": "TL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "+670 7612 3456",
+        "country": "TL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67076123456",
+        "international": "+670 7612 3456",
+        "national": "7612 3456",
+        "rfc3966": "tel:+670-7612-3456",
+        "country_of": "TL",
+        "carrier": "Viettel (Telemor brand)"
+    },
+    {
+        "number": "67076123456",
+        "country": "TL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67076123456",
+        "international": "+670 7612 3456",
+        "national": "7612 3456",
+        "rfc3966": "tel:+670-7612-3456",
+        "country_of": "TL",
+        "carrier": "Viettel (Telemor brand)"
+    },
+    {
+        "number": "331 2345",
+        "country": "TL",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+6703312345",
+        "international": "+670 331 2345",
+        "national": "331 2345",
+        "rfc3966": "tel:+670-331-2345",
+        "country_of": "TL",
+        "carrier": null
+    },
+    {
+        "number": "7612 345",
+        "country": "TL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "7612 34567",
+        "country": "TL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+62 812 3456 7890",
+        "country": "TL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+6281234567890",
+        "international": "+62 812-3456-7890",
+        "national": "0812-3456-7890",
+        "rfc3966": "tel:+62-812-3456-7890",
+        "country_of": "ID",
+        "carrier": "Telkomsel"
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
