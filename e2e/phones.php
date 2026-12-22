@@ -2052,6 +2052,16 @@ const MORE = [
     ['(473) 269-1234', 'GD'],  // a landline
     ['473403123', 'GD'],  // a digit short
     ['47340312345', 'GD'],  // a digit too many
+    ['0690 00 12 34', 'GP'],  // SFR/Rife
+    ['0690 10 12 34', 'GP'],  // UTS
+    ['0690 20 12 34', 'GP'],  // Digicel
+    ['0690 30 12 34', 'GP'],  // Orange
+    ['0709 00 12 34', 'GP'],  // Free Caraïbe
+    ['+590 690 00 12 34', 'GP'],
+    ['590690001234', 'GP'],  // the calling code without +
+    ['0590 20 12 34', 'GP'],  // a landline
+    ['069000123', 'GP'],  // a digit short
+    ['06900012345', 'GP'],  // a digit too many
 ];
 
 /**

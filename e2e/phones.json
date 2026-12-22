@@ -37876,5 +37876,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0690 00 12 34",
+        "country": "GP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+590690001234",
+        "international": "+590 690 00 12 34",
+        "national": "0690 00 12 34",
+        "rfc3966": "tel:+590-690-00-12-34",
+        "country_of": "GP",
+        "carrier": "SFR/Rife"
+    },
+    {
+        "number": "0690 10 12 34",
+        "country": "GP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+590690101234",
+        "international": "+590 690 10 12 34",
+        "national": "0690 10 12 34",
+        "rfc3966": "tel:+590-690-10-12-34",
+        "country_of": "GP",
+        "carrier": "UTS"
+    },
+    {
+        "number": "0690 20 12 34",
+        "country": "GP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+590690201234",
+        "international": "+590 690 20 12 34",
+        "national": "0690 20 12 34",
+        "rfc3966": "tel:+590-690-20-12-34",
+        "country_of": "GP",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "0690 30 12 34",
+        "country": "GP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+590690301234",
+        "international": "+590 690 30 12 34",
+        "national": "0690 30 12 34",
+        "rfc3966": "tel:+590-690-30-12-34",
+        "country_of": "GP",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0709 00 12 34",
+        "country": "GP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+590709001234",
+        "international": "+590 709 00 12 34",
+        "national": "0709 00 12 34",
+        "rfc3966": "tel:+590-709-00-12-34",
+        "country_of": "GP",
+        "carrier": "Free Caraïbe"
+    },
+    {
+        "number": "+590 690 00 12 34",
+        "country": "GP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+590690001234",
+        "international": "+590 690 00 12 34",
+        "national": "0690 00 12 34",
+        "rfc3966": "tel:+590-690-00-12-34",
+        "country_of": "GP",
+        "carrier": "SFR/Rife"
+    },
+    {
+        "number": "590690001234",
+        "country": "GP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+590690001234",
+        "international": "+590 690 00 12 34",
+        "national": "0690 00 12 34",
+        "rfc3966": "tel:+590-690-00-12-34",
+        "country_of": "GP",
+        "carrier": "SFR/Rife"
+    },
+    {
+        "number": "0590 20 12 34",
+        "country": "GP",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+590590201234",
+        "international": "+590 590 20 12 34",
+        "national": "0590 20 12 34",
+        "rfc3966": "tel:+590-590-20-12-34",
+        "country_of": "GP",
+        "carrier": null
+    },
+    {
+        "number": "069000123",
+        "country": "GP",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06900012345",
+        "country": "GP",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
