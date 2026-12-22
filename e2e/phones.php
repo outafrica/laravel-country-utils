@@ -1667,6 +1667,14 @@ const MORE = [
     ['31234', 'KI'],  // a landline
     ['6200123', 'KI'],  // a digit short
     ['620012345', 'KI'],  // a digit too many
+    ['360 02 34', 'CV'],  // CVMOVEL
+    ['510 02 34', 'CV'],  // T+
+    ['900 02 34', 'CV'],  // a mobile range Google names no carrier for
+    ['+238 360 02 34', 'CV'],
+    ['2383600234', 'CV'],  // the calling code without +
+    ['221 12 34', 'CV'],  // a landline
+    ['360023', 'CV'],  // a digit short
+    ['36002345', 'CV'],  // a digit too many
 ];
 
 /**

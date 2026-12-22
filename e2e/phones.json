@@ -33297,5 +33297,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "360 02 34",
+        "country": "CV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2383600234",
+        "international": "+238 360 02 34",
+        "national": "360 02 34",
+        "rfc3966": "tel:+238-360-02-34",
+        "country_of": "CV",
+        "carrier": "CVMOVEL"
+    },
+    {
+        "number": "510 02 34",
+        "country": "CV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2385100234",
+        "international": "+238 510 02 34",
+        "national": "510 02 34",
+        "rfc3966": "tel:+238-510-02-34",
+        "country_of": "CV",
+        "carrier": "T+"
+    },
+    {
+        "number": "900 02 34",
+        "country": "CV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2389000234",
+        "international": "+238 900 02 34",
+        "national": "900 02 34",
+        "rfc3966": "tel:+238-900-02-34",
+        "country_of": "CV",
+        "carrier": null
+    },
+    {
+        "number": "+238 360 02 34",
+        "country": "CV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2383600234",
+        "international": "+238 360 02 34",
+        "national": "360 02 34",
+        "rfc3966": "tel:+238-360-02-34",
+        "country_of": "CV",
+        "carrier": "CVMOVEL"
+    },
+    {
+        "number": "2383600234",
+        "country": "CV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2383600234",
+        "international": "+238 360 02 34",
+        "national": "360 02 34",
+        "rfc3966": "tel:+238-360-02-34",
+        "country_of": "CV",
+        "carrier": "CVMOVEL"
+    },
+    {
+        "number": "221 12 34",
+        "country": "CV",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+2382211234",
+        "international": "+238 221 12 34",
+        "national": "221 12 34",
+        "rfc3966": "tel:+238-221-12-34",
+        "country_of": "CV",
+        "carrier": null
+    },
+    {
+        "number": "360023",
+        "country": "CV",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "36002345",
+        "country": "CV",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
