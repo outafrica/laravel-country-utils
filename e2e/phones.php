@@ -1645,6 +1645,13 @@ const MORE = [
     ['(01) 1234567', 'PE'],  // a landline
     ['90004567', 'PE'],  // a digit short
     ['9000456785', 'PE'],  // a digit too many
+    ['600-0345', 'SR'],  // Telesur
+    ['710-0345', 'SR'],  // Digicel
+    ['+597 600-0345', 'SR'],
+    ['5976000345', 'SR'],  // the calling code without +
+    ['211-234', 'SR'],  // a landline
+    ['600034', 'SR'],  // a digit short
+    ['60003455', 'SR'],  // a digit too many
 ];
 
 /**

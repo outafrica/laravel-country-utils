@@ -33047,5 +33047,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "600-0345",
+        "country": "SR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5976000345",
+        "international": "+597 600-0345",
+        "national": "600-0345",
+        "rfc3966": "tel:+597-600-0345",
+        "country_of": "SR",
+        "carrier": "Telesur"
+    },
+    {
+        "number": "710-0345",
+        "country": "SR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5977100345",
+        "international": "+597 710-0345",
+        "national": "710-0345",
+        "rfc3966": "tel:+597-710-0345",
+        "country_of": "SR",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "+597 600-0345",
+        "country": "SR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5976000345",
+        "international": "+597 600-0345",
+        "national": "600-0345",
+        "rfc3966": "tel:+597-600-0345",
+        "country_of": "SR",
+        "carrier": "Telesur"
+    },
+    {
+        "number": "5976000345",
+        "country": "SR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5976000345",
+        "international": "+597 600-0345",
+        "national": "600-0345",
+        "rfc3966": "tel:+597-600-0345",
+        "country_of": "SR",
+        "carrier": "Telesur"
+    },
+    {
+        "number": "211-234",
+        "country": "SR",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+597211234",
+        "international": "+597 211-234",
+        "national": "211-234",
+        "rfc3966": "tel:+597-211-234",
+        "country_of": "SR",
+        "carrier": null
+    },
+    {
+        "number": "600034",
+        "country": "SR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "60003455",
+        "country": "SR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
