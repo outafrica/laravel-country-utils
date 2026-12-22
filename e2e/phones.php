@@ -1299,6 +1299,18 @@ const MORE = [
     ['9612 3456', 'HT'],  // VoIP
     ['3412 345', 'HT'],  // a digit short
     ['3412 34567', 'HT'],  // a digit too many
+    ['876 240 1234', 'JM'],  // Digicel
+    ['876 201 1234', 'JM'],  // Cable & Wireless
+    ['876 502 1234', 'JM'],  // C&W, as Google names some ranges
+    ['658 200 1234', 'JM'],  // Flow, area code 658
+    ['876 211 1234', 'JM'],  // a mobile range Google names no carrier for
+    ['876 523 1234', 'JM'],  // Digicel, fixed line or mobile
+    ['+1 876 350 1234', 'JM'],
+    ['18764401234', 'JM'],  // the calling code without +
+    ['1 658 210 1234', 'JM'],  // with the trunk 1
+    ['876 601 1234', 'JM'],  // a landline
+    ['876 240 123', 'JM'],  // a digit short
+    ['876 240 12345', 'JM'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
