@@ -2364,6 +2364,17 @@ const MORE = [
     ['01481 256789', 'GG'],  // a landline
     ['0778112345', 'GG'],  // a digit short
     ['077811234565', 'GG'],  // a digit too many
+    ['611 0234', 'IS'],  // Vodafone
+    ['630 0234', 'IS'],  // IMC
+    ['632 0234', 'IS'],  // Tismi
+    ['636 0234', 'IS'],  // Öryggisfjarskipti
+    ['644 0234', 'IS'],  // Nova
+    ['647 0234', 'IS'],  // Síminn
+    ['+354 611 0234', 'IS'],
+    ['3546110234', 'IS'],  // the calling code without +
+    ['410 1234', 'IS'],  // a landline
+    ['611023', 'IS'],  // a digit short
+    ['61102345', 'IS'],  // a digit too many
 ];
 
 /**
