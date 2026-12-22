@@ -1993,6 +1993,13 @@ const MORE = [
     ['021 234 56 78', 'CH'],  // a landline
     ['068003456', 'CH'],  // a digit short
     ['06800345675', 'CH'],  // a digit too many
+    ['0191 023 4567', 'KP'],  // Koryolink
+    ['0193 023 4567', 'KP'],  // KPTC
+    ['+850 191 023 4567', 'KP'],
+    ['8501910234567', 'KP'],  // the calling code without +
+    ['02 123 4567', 'KP'],  // a landline
+    ['0191023456', 'KP'],  // a digit short
+    ['019102345675', 'KP'],  // a digit too many
 ];
 
 /**

@@ -37205,5 +37205,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0191 023 4567",
+        "country": "KP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8501910234567",
+        "international": "+850 191 023 4567",
+        "national": "0191 023 4567",
+        "rfc3966": "tel:+850-191-023-4567",
+        "country_of": "KP",
+        "carrier": "Koryolink"
+    },
+    {
+        "number": "0193 023 4567",
+        "country": "KP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8501930234567",
+        "international": "+850 193 023 4567",
+        "national": "0193 023 4567",
+        "rfc3966": "tel:+850-193-023-4567",
+        "country_of": "KP",
+        "carrier": "KPTC"
+    },
+    {
+        "number": "+850 191 023 4567",
+        "country": "KP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8501910234567",
+        "international": "+850 191 023 4567",
+        "national": "0191 023 4567",
+        "rfc3966": "tel:+850-191-023-4567",
+        "country_of": "KP",
+        "carrier": "Koryolink"
+    },
+    {
+        "number": "8501910234567",
+        "country": "KP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8501910234567",
+        "international": "+850 191 023 4567",
+        "national": "0191 023 4567",
+        "rfc3966": "tel:+850-191-023-4567",
+        "country_of": "KP",
+        "carrier": "Koryolink"
+    },
+    {
+        "number": "02 123 4567",
+        "country": "KP",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+85021234567",
+        "international": "+850 2 123 4567",
+        "national": "02 123 4567",
+        "rfc3966": "tel:+850-2-123-4567",
+        "country_of": "KP",
+        "carrier": null
+    },
+    {
+        "number": "0191023456",
+        "country": "KP",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "019102345675",
+        "country": "KP",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
