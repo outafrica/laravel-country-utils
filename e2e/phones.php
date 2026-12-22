@@ -2119,6 +2119,13 @@ const MORE = [
     ['0590 27 12 34', 'MF'],  // a landline
     ['069000123', 'MF'],  // a digit short
     ['06900012345', 'MF'],  // a digit too many
+    ['(784) 430-1234', 'VC'],  // AT&T
+    ['(784) 530-1234', 'VC'],  // Digicel
+    ['+1 784-430-1234', 'VC'],
+    ['17844301234', 'VC'],  // the calling code without +
+    ['(784) 266-1234', 'VC'],  // a landline
+    ['784430123', 'VC'],  // a digit short
+    ['78443012345', 'VC'],  // a digit too many
 ];
 
 /**

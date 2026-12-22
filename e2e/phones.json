@@ -38651,5 +38651,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(784) 430-1234",
+        "country": "VC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17844301234",
+        "international": "+1 784-430-1234",
+        "national": "(784) 430-1234",
+        "rfc3966": "tel:+1-784-430-1234",
+        "country_of": "VC",
+        "carrier": "AT&T"
+    },
+    {
+        "number": "(784) 530-1234",
+        "country": "VC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17845301234",
+        "international": "+1 784-530-1234",
+        "national": "(784) 530-1234",
+        "rfc3966": "tel:+1-784-530-1234",
+        "country_of": "VC",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "+1 784-430-1234",
+        "country": "VC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17844301234",
+        "international": "+1 784-430-1234",
+        "national": "(784) 430-1234",
+        "rfc3966": "tel:+1-784-430-1234",
+        "country_of": "VC",
+        "carrier": "AT&T"
+    },
+    {
+        "number": "17844301234",
+        "country": "VC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17844301234",
+        "international": "+1 784-430-1234",
+        "national": "(784) 430-1234",
+        "rfc3966": "tel:+1-784-430-1234",
+        "country_of": "VC",
+        "carrier": "AT&T"
+    },
+    {
+        "number": "(784) 266-1234",
+        "country": "VC",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+17842661234",
+        "international": "+1 784-266-1234",
+        "national": "(784) 266-1234",
+        "rfc3966": "tel:+1-784-266-1234",
+        "country_of": "VC",
+        "carrier": null
+    },
+    {
+        "number": "784430123",
+        "country": "VC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "78443012345",
+        "country": "VC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
