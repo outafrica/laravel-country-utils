@@ -1947,6 +1947,17 @@ const MORE = [
     ['01 23 45 67 89', 'FR'],  // a landline
     ['060004567', 'FR'],  // a digit short
     ['06000456785', 'FR'],  // a digit too many
+    ['0160 3456789', 'DE'],  // T-Mobile
+    ['0162 3456789', 'DE'],  // Vodafone
+    ['0163 3456789', 'DE'],  // Eplus
+    ['0176 3456789', 'DE'],  // O2
+    ['01521 3456789', 'DE'],  // Vodafone/Lycamobile
+    ['01529 3456789', 'DE'],  // Vodafone/Truphone
+    ['015003 456789', 'DE'],  // a mobile range Google names no carrier for
+    ['+49 160 3456789', 'DE'],
+    ['491603456789', 'DE'],  // the calling code without +
+    ['030 123456', 'DE'],  // a landline
+    ['0160345678', 'DE'],  // a digit short
 ];
 
 /**
