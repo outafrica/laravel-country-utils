@@ -2435,6 +2435,18 @@ const MORE = [
     ['79 12 34 56', 'SJ'],  // a landline
     ['4000456', 'SJ'],  // a digit short
     ['400045675', 'SJ'],  // a digit too many
+    ['07106 123456', 'GB'],  // O2
+    ['07300 123456', 'GB'],  // EE
+    ['07305 123456', 'GB'],  // Virgin Mobile
+    ['07340 123456', 'GB'],  // Vodafone
+    ['07343 123456', 'GB'],  // Lebara
+    ['07356 123456', 'GB'],  // Gamma Telecom
+    ['07100 123456', 'GB'],  // a mobile range Google names no carrier for
+    ['+44 7106 123456', 'GB'],
+    ['447106123456', 'GB'],  // the calling code without +
+    ['0121 234 5678', 'GB'],  // a landline
+    ['0710612345', 'GB'],  // a digit short
+    ['071061234565', 'GB'],  // a digit too many
 ];
 
 /**
