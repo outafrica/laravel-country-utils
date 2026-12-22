@@ -1100,6 +1100,16 @@ const MORE = [
     ['372 21 2345', 'TJ'],  // a landline in Dushanbe
     ['90 012 345', 'TJ'],  // a digit short
     ['90 012 34567', 'TJ'],  // a digit too many
+    ['077 123456', 'AM'],  // VivaCell-MTS
+    ['091 234567', 'AM'],  // Team Telecom Armenia
+    ['055 123456', 'AM'],  // Ucom
+    ['+374 98 123456', 'AM'],
+    ['37493123456', 'AM'],  // the calling code without +
+    ['77123456', 'AM'],  // without the trunk 0
+    ['092 123456', 'AM'],  // not a mobile range
+    ['010 123456', 'AM'],  // a landline in Yerevan
+    ['077 12345', 'AM'],  // a digit short
+    ['077 1234567', 'AM'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

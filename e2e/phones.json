@@ -26738,6 +26738,118 @@
         "mobile_length": false
     },
     {
+        "number": "077 123456",
+        "country": "AM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37477123456",
+        "international": "+374 77 123456",
+        "national": "077 123456",
+        "rfc3966": "tel:+374-77-123456",
+        "country_of": "AM",
+        "carrier": "VivaCell-MTS"
+    },
+    {
+        "number": "091 234567",
+        "country": "AM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37491234567",
+        "international": "+374 91 234567",
+        "national": "091 234567",
+        "rfc3966": "tel:+374-91-234567",
+        "country_of": "AM",
+        "carrier": "Team Telecom Armenia"
+    },
+    {
+        "number": "055 123456",
+        "country": "AM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37455123456",
+        "international": "+374 55 123456",
+        "national": "055 123456",
+        "rfc3966": "tel:+374-55-123456",
+        "country_of": "AM",
+        "carrier": "Ucom"
+    },
+    {
+        "number": "+374 98 123456",
+        "country": "AM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37498123456",
+        "international": "+374 98 123456",
+        "national": "098 123456",
+        "rfc3966": "tel:+374-98-123456",
+        "country_of": "AM",
+        "carrier": "VivaCell-MTS"
+    },
+    {
+        "number": "37493123456",
+        "country": "AM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37493123456",
+        "international": "+374 93 123456",
+        "national": "093 123456",
+        "rfc3966": "tel:+374-93-123456",
+        "country_of": "AM",
+        "carrier": "VivaCell-MTS"
+    },
+    {
+        "number": "77123456",
+        "country": "AM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37477123456",
+        "international": "+374 77 123456",
+        "national": "077 123456",
+        "rfc3966": "tel:+374-77-123456",
+        "country_of": "AM",
+        "carrier": "VivaCell-MTS"
+    },
+    {
+        "number": "092 123456",
+        "country": "AM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "010 123456",
+        "country": "AM",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+37410123456",
+        "international": "+374 10 123456",
+        "national": "(010) 123456",
+        "rfc3966": "tel:+374-10-123456",
+        "country_of": "AM",
+        "carrier": null
+    },
+    {
+        "number": "077 12345",
+        "country": "AM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "077 1234567",
+        "country": "AM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
