@@ -1806,6 +1806,18 @@ const MORE = [
     ['+358 40 045678', 'FI'],
     ['35840045678', 'FI'],  // the calling code without +
     ['013 1234567', 'FI'],  // a landline
+    ['40 00 23 45', 'NO'],  // telia
+    ['40 04 23 45', 'NO'],  // telenor norge
+    ['40 25 23 45', 'NO'],  // sierra wireless
+    ['40 65 23 45', 'NO'],  // telia telecom solution
+    ['40 66 23 45', 'NO'],  // Billity
+    ['40 67 23 45', 'NO'],  // nextgentel
+    ['46 99 23 45', 'NO'],  // a mobile range Google names no carrier for
+    ['+47 40 00 23 45', 'NO'],
+    ['4740002345', 'NO'],  // the calling code without +
+    ['21 23 45 67', 'NO'],  // a landline
+    ['4000234', 'NO'],  // a digit short
+    ['400023455', 'NO'],  // a digit too many
 ];
 
 /**
