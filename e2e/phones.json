@@ -43812,5 +43812,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "380 0234",
+        "country": "IO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2463800234",
+        "international": "+246 380 0234",
+        "national": "380 0234",
+        "rfc3966": "tel:+246-380-0234",
+        "country_of": "IO",
+        "carrier": "Sure Ltd"
+    },
+    {
+        "number": "+246 380 0234",
+        "country": "IO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2463800234",
+        "international": "+246 380 0234",
+        "national": "380 0234",
+        "rfc3966": "tel:+246-380-0234",
+        "country_of": "IO",
+        "carrier": "Sure Ltd"
+    },
+    {
+        "number": "2463800234",
+        "country": "IO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2463800234",
+        "international": "+246 380 0234",
+        "national": "380 0234",
+        "rfc3966": "tel:+246-380-0234",
+        "country_of": "IO",
+        "carrier": "Sure Ltd"
+    },
+    {
+        "number": "370 9100",
+        "country": "IO",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+2463709100",
+        "international": "+246 370 9100",
+        "national": "370 9100",
+        "rfc3966": "tel:+246-370-9100",
+        "country_of": "IO",
+        "carrier": null
+    },
+    {
+        "number": "380023",
+        "country": "IO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "38002345",
+        "country": "IO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

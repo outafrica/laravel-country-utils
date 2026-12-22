@@ -2564,6 +2564,12 @@ const MORE = [
     ['2908999', 'TA'],  // the calling code without +
     ['899', 'TA'],  // a digit short
     ['89995', 'TA'],  // a digit too many
+    ['380 0234', 'IO'],  // Sure Ltd
+    ['+246 380 0234', 'IO'],
+    ['2463800234', 'IO'],  // the calling code without +
+    ['370 9100', 'IO'],  // a landline
+    ['380023', 'IO'],  // a digit short
+    ['38002345', 'IO'],  // a digit too many
 ];
 
 /**
