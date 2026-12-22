@@ -1344,6 +1344,16 @@ const MORE = [
     ['2212 3456', 'GT'],  // a landline
     ['3012 345', 'GT'],  // a digit short
     ['3012 34567', 'GT'],  // a digit too many
+    ['3012 3456', 'HN'],  // Sercom (Claro)
+    ['7012 3456', 'HN'],  // HONDUTEL
+    ['8012 3456', 'HN'],  // Digicel Honduras
+    ['9012 3456', 'HN'],  // Celtel (Tigo)
+    ['+504 9123 4567', 'HN'],
+    ['50490123456', 'HN'],  // the calling code without +
+    ['2232 1234', 'HN'],  // a landline
+    ['6012 3456', 'HN'],  // no range in Google's data
+    ['9012 345', 'HN'],  // a digit short
+    ['9012 34567', 'HN'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
