@@ -1634,6 +1634,17 @@ const MORE = [
     ['(02) 212-3456', 'EC'],  // a landline
     ['093003456', 'EC'],  // a digit short
     ['09300345675', 'EC'],  // a digit too many
+    ['900 045 678', 'PE'],  // Claro
+    ['902 045 678', 'PE'],  // Entel
+    ['909 045 678', 'PE'],  // Americatel
+    ['919 945 678', 'PE'],  // Intermax
+    ['920 045 678', 'PE'],  // Movistar
+    ['911 045 678', 'PE'],  // a mobile range Google names no carrier for
+    ['+51 900 045 678', 'PE'],
+    ['51900045678', 'PE'],  // the calling code without +
+    ['(01) 1234567', 'PE'],  // a landline
+    ['90004567', 'PE'],  // a digit short
+    ['9000456785', 'PE'],  // a digit too many
 ];
 
 /**
