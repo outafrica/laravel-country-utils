@@ -2021,6 +2021,16 @@ const MORE = [
     ['521 2345', 'AW'],  // a landline
     ['290023', 'AW'],  // a digit short
     ['29002345', 'AW'],  // a digit too many
+    ['318 1234', 'BQ'],  // Telcell
+    ['319 1234', 'BQ'],  // Chippie
+    ['416 9234', 'BQ'],  // Satel
+    ['700 0234', 'BQ'],  // Digicel
+    ['770 0234', 'BQ'],  // Kla
+    ['+599 318 1234', 'BQ'],
+    ['5993181234', 'BQ'],  // the calling code without +
+    ['715 1234', 'BQ'],  // a landline
+    ['318123', 'BQ'],  // a digit short
+    ['31812345', 'BQ'],  // a digit too many
 ];
 
 /**

@@ -37521,5 +37521,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "318 1234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5993181234",
+        "international": "+599 318 1234",
+        "national": "318 1234",
+        "rfc3966": "tel:+599-318-1234",
+        "country_of": "BQ",
+        "carrier": "Telcell"
+    },
+    {
+        "number": "319 1234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5993191234",
+        "international": "+599 319 1234",
+        "national": "319 1234",
+        "rfc3966": "tel:+599-319-1234",
+        "country_of": "BQ",
+        "carrier": "Chippie"
+    },
+    {
+        "number": "416 9234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5994169234",
+        "international": "+599 416 9234",
+        "national": "416 9234",
+        "rfc3966": "tel:+599-416-9234",
+        "country_of": "BQ",
+        "carrier": "Satel"
+    },
+    {
+        "number": "700 0234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5997000234",
+        "international": "+599 700 0234",
+        "national": "700 0234",
+        "rfc3966": "tel:+599-700-0234",
+        "country_of": "BQ",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "770 0234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5997700234",
+        "international": "+599 770 0234",
+        "national": "770 0234",
+        "rfc3966": "tel:+599-770-0234",
+        "country_of": "BQ",
+        "carrier": "Kla"
+    },
+    {
+        "number": "+599 318 1234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5993181234",
+        "international": "+599 318 1234",
+        "national": "318 1234",
+        "rfc3966": "tel:+599-318-1234",
+        "country_of": "BQ",
+        "carrier": "Telcell"
+    },
+    {
+        "number": "5993181234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5993181234",
+        "international": "+599 318 1234",
+        "national": "318 1234",
+        "rfc3966": "tel:+599-318-1234",
+        "country_of": "BQ",
+        "carrier": "Telcell"
+    },
+    {
+        "number": "715 1234",
+        "country": "BQ",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+5997151234",
+        "international": "+599 715 1234",
+        "national": "715 1234",
+        "rfc3966": "tel:+599-715-1234",
+        "country_of": "BQ",
+        "carrier": null
+    },
+    {
+        "number": "318123",
+        "country": "BQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "31812345",
+        "country": "BQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
