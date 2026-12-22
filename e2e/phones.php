@@ -2529,6 +2529,17 @@ const MORE = [
     ['0549 886377', 'SM'],  // a landline
     ['6100121', 'SM'],  // a digit short
     ['610012125', 'SM'],  // a digit too many
+    ['645 034 567', 'LI'],  // Telecom Liechtenstein
+    ['651 034 567', 'LI'],  // Cubic
+    ['661 034 567', 'LI'],  // Dimoco
+    ['661 134 567', 'LI'],  // FL1
+    ['666 034 567', 'LI'],  // Datamobile AG
+    ['668 034 567', 'LI'],  // Velos IoT
+    ['+423 645 034 567', 'LI'],
+    ['423645034567', 'LI'],  // the calling code without +
+    ['234 56 78', 'LI'],  // a landline
+    ['64503456', 'LI'],  // a digit short
+    ['6450345675', 'LI'],  // a digit too many
 ];
 
 /**
