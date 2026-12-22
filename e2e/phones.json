@@ -37284,5 +37284,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(264) 235-1234",
+        "country": "AI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12642351234",
+        "international": "+1 264-235-1234",
+        "national": "(264) 235-1234",
+        "rfc3966": "tel:+1-264-235-1234",
+        "country_of": "AI",
+        "carrier": null
+    },
+    {
+        "number": "+1 264-235-1234",
+        "country": "AI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12642351234",
+        "international": "+1 264-235-1234",
+        "national": "(264) 235-1234",
+        "rfc3966": "tel:+1-264-235-1234",
+        "country_of": "AI",
+        "carrier": null
+    },
+    {
+        "number": "12642351234",
+        "country": "AI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12642351234",
+        "international": "+1 264-235-1234",
+        "national": "(264) 235-1234",
+        "rfc3966": "tel:+1-264-235-1234",
+        "country_of": "AI",
+        "carrier": null
+    },
+    {
+        "number": "(264) 461-2345",
+        "country": "AI",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+12644612345",
+        "international": "+1 264-461-2345",
+        "national": "(264) 461-2345",
+        "rfc3966": "tel:+1-264-461-2345",
+        "country_of": "AI",
+        "carrier": null
+    },
+    {
+        "number": "264235123",
+        "country": "AI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "26423512345",
+        "country": "AI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

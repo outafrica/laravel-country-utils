@@ -2000,6 +2000,12 @@ const MORE = [
     ['02 123 4567', 'KP'],  // a landline
     ['0191023456', 'KP'],  // a digit short
     ['019102345675', 'KP'],  // a digit too many
+    ['(264) 235-1234', 'AI'],  // Google names no carrier
+    ['+1 264-235-1234', 'AI'],
+    ['12642351234', 'AI'],  // the calling code without +
+    ['(264) 461-2345', 'AI'],  // a landline
+    ['264235123', 'AI'],  // a digit short
+    ['26423512345', 'AI'],  // a digit too many
 ];
 
 /**
