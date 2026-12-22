@@ -980,6 +980,20 @@ const MORE = [
     ['712 345', 'BN'],  // a digit short
     ['712 34567', 'BN'],  // a digit too many
     ['+60 12-345 6789', 'BN'],  // a Malaysian mobile is not from Brunei
+    ['0780 123 4567', 'IQ'],  // Zain
+    ['0790 123 4567', 'IQ'],  // Zain
+    ['0770 123 4567', 'IQ'],  // Asiacell
+    ['0750 123 4567', 'IQ'],  // Korek
+    ['0760 123 4567', 'IQ'],  // Omnnea
+    ['0740 123 4567', 'IQ'],  // Itisaluna
+    ['0730 123 4567', 'IQ'],  // ITPC
+    ['780 123 4567', 'IQ'],  // without the 0
+    ['+964 780 123 4567', 'IQ'],
+    ['9647801234567', 'IQ'],  // the calling code without +
+    ['01 712 3456', 'IQ'],  // a landline in Baghdad
+    ['0780 123 456', 'IQ'],  // a digit short
+    ['0780 123 45678', 'IQ'],  // a digit too many
+    ['+98 912 345 6789', 'IQ'],  // an Iranian mobile is not Iraqi
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
