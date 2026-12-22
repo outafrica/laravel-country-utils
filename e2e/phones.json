@@ -41372,5 +41372,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "07781 123456",
+        "country": "GG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447781123456",
+        "international": "+44 7781 123456",
+        "national": "07781 123456",
+        "rfc3966": "tel:+44-7781-123456",
+        "country_of": "GG",
+        "carrier": "Sure"
+    },
+    {
+        "number": "07839 123456",
+        "country": "GG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447839123456",
+        "international": "+44 7839 123456",
+        "national": "07839 123456",
+        "rfc3966": "tel:+44-7839-123456",
+        "country_of": "GG",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "07911 123456",
+        "country": "GG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447911123456",
+        "international": "+44 7911 123456",
+        "national": "07911 123456",
+        "rfc3966": "tel:+44-7911-123456",
+        "country_of": "GG",
+        "carrier": "JT"
+    },
+    {
+        "number": "+44 7781 123456",
+        "country": "GG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447781123456",
+        "international": "+44 7781 123456",
+        "national": "07781 123456",
+        "rfc3966": "tel:+44-7781-123456",
+        "country_of": "GG",
+        "carrier": "Sure"
+    },
+    {
+        "number": "447781123456",
+        "country": "GG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447781123456",
+        "international": "+44 7781 123456",
+        "national": "07781 123456",
+        "rfc3966": "tel:+44-7781-123456",
+        "country_of": "GG",
+        "carrier": "Sure"
+    },
+    {
+        "number": "01481 256789",
+        "country": "GG",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+441481256789",
+        "international": "+44 1481 256789",
+        "national": "01481 256789",
+        "rfc3966": "tel:+44-1481-256789",
+        "country_of": "GG",
+        "carrier": null
+    },
+    {
+        "number": "0778112345",
+        "country": "GG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "077811234565",
+        "country": "GG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
