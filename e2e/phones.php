@@ -1785,6 +1785,17 @@ const MORE = [
     ['02 212 345 67', 'SK'],  // a landline
     ['090102345', 'SK'],  // a digit short
     ['09010234565', 'SK'],  // a digit too many
+    ['20 10 23 45', 'DK'],  // tdc
+    ['20 60 23 45', 'DK'],  // telenor
+    ['23 10 23 45', 'DK'],  // Nuuday
+    ['23 95 23 45', 'DK'],  // telia
+    ['25 90 23 45', 'DK'],  // mi carrier services
+    ['25 91 23 45', 'DK'],  // link mobile
+    ['34 30 23 45', 'DK'],  // a mobile range Google names no carrier for
+    ['+45 20 10 23 45', 'DK'],
+    ['4520102345', 'DK'],  // the calling code without +
+    ['2010234', 'DK'],  // a digit short
+    ['201023455', 'DK'],  // a digit too many
 ];
 
 /**
