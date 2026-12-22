@@ -2262,6 +2262,12 @@ const MORE = [
     ['6907290', 'TK'],  // the calling code without +
     ['3101', 'TK'],  // a landline
     ['729', 'TK'],  // a digit short
+    ['90 0234', 'TV'],  // Tuvalu Telecom
+    ['+688 90 0234', 'TV'],
+    ['688900234', 'TV'],  // the calling code without +
+    ['20 123', 'TV'],  // a landline
+    ['90023', 'TV'],  // a digit short
+    ['9002345', 'TV'],  // a digit too many
 ];
 
 /**

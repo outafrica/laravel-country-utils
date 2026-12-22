@@ -40264,5 +40264,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "90 0234",
+        "country": "TV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+688900234",
+        "international": "+688 90 0234",
+        "national": "90 0234",
+        "rfc3966": "tel:+688-90-0234",
+        "country_of": "TV",
+        "carrier": "Tuvalu Telecom"
+    },
+    {
+        "number": "+688 90 0234",
+        "country": "TV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+688900234",
+        "international": "+688 90 0234",
+        "national": "90 0234",
+        "rfc3966": "tel:+688-90-0234",
+        "country_of": "TV",
+        "carrier": "Tuvalu Telecom"
+    },
+    {
+        "number": "688900234",
+        "country": "TV",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+688900234",
+        "international": "+688 90 0234",
+        "national": "90 0234",
+        "rfc3966": "tel:+688-90-0234",
+        "country_of": "TV",
+        "carrier": "Tuvalu Telecom"
+    },
+    {
+        "number": "20 123",
+        "country": "TV",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+68820123",
+        "international": "+688 20 123",
+        "national": "20 123",
+        "rfc3966": "tel:+688-20-123",
+        "country_of": "TV",
+        "carrier": null
+    },
+    {
+        "number": "90023",
+        "country": "TV",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "9002345",
+        "country": "TV",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
     }
 ]
