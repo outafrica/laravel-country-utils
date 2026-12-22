@@ -1385,6 +1385,15 @@ const MORE = [
     ['2 2123456', 'BO'],  // a landline
     ['5700456', 'BO'],  // a digit short
     ['570045675', 'BO'],  // a digit too many
+    ['(11) 97123-4567', 'BR'],  // Vivo
+    ['(11) 98123-4567', 'BR'],  // TIM
+    ['(11) 99123-4567', 'BR'],  // Claro
+    ['(11) 7123-4567', 'BR'],  // a mobile range Google names no carrier for
+    ['+55 11 97123-4567', 'BR'],
+    ['5511971234567', 'BR'],  // the calling code without +
+    ['(11) 2345-6789', 'BR'],  // a landline
+    ['1197123456', 'BR'],  // a digit short
+    ['119712345675', 'BR'],  // a digit too many
 ];
 
 /**

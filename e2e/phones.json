@@ -30009,5 +30009,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(11) 97123-4567",
+        "country": "BR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5511971234567",
+        "international": "+55 11 97123-4567",
+        "national": "(11) 97123-4567",
+        "rfc3966": "tel:+55-11-97123-4567",
+        "country_of": "BR",
+        "carrier": "Vivo"
+    },
+    {
+        "number": "(11) 98123-4567",
+        "country": "BR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5511981234567",
+        "international": "+55 11 98123-4567",
+        "national": "(11) 98123-4567",
+        "rfc3966": "tel:+55-11-98123-4567",
+        "country_of": "BR",
+        "carrier": "TIM"
+    },
+    {
+        "number": "(11) 99123-4567",
+        "country": "BR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5511991234567",
+        "international": "+55 11 99123-4567",
+        "national": "(11) 99123-4567",
+        "rfc3966": "tel:+55-11-99123-4567",
+        "country_of": "BR",
+        "carrier": "Claro"
+    },
+    {
+        "number": "(11) 7123-4567",
+        "country": "BR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+551171234567",
+        "international": "+55 11 7123-4567",
+        "national": "(11) 7123-4567",
+        "rfc3966": "tel:+55-11-7123-4567",
+        "country_of": "BR",
+        "carrier": null
+    },
+    {
+        "number": "+55 11 97123-4567",
+        "country": "BR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5511971234567",
+        "international": "+55 11 97123-4567",
+        "national": "(11) 97123-4567",
+        "rfc3966": "tel:+55-11-97123-4567",
+        "country_of": "BR",
+        "carrier": "Vivo"
+    },
+    {
+        "number": "5511971234567",
+        "country": "BR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5511971234567",
+        "international": "+55 11 97123-4567",
+        "national": "(11) 97123-4567",
+        "rfc3966": "tel:+55-11-97123-4567",
+        "country_of": "BR",
+        "carrier": "Vivo"
+    },
+    {
+        "number": "(11) 2345-6789",
+        "country": "BR",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+551123456789",
+        "international": "+55 11 2345-6789",
+        "national": "(11) 2345-6789",
+        "rfc3966": "tel:+55-11-2345-6789",
+        "country_of": "BR",
+        "carrier": null
+    },
+    {
+        "number": "1197123456",
+        "country": "BR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "119712345675",
+        "country": "BR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
