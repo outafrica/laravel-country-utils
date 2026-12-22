@@ -2191,6 +2191,12 @@ const MORE = [
     ['508400234', 'PM'],  // the calling code without +
     ['040023', 'PM'],  // a digit short
     ['04002345', 'PM'],  // a digit too many
+    ['50.02.34', 'NC'],  // OPT-NC
+    ['+687 50.02.34', 'NC'],
+    ['687500234', 'NC'],  // the calling code without +
+    ['20.12.34', 'NC'],  // a landline
+    ['50023', 'NC'],  // a digit short
+    ['5002345', 'NC'],  // a digit too many
 ];
 
 /**

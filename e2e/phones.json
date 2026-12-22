@@ -39467,5 +39467,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "50.02.34",
+        "country": "NC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+687500234",
+        "international": "+687 50.02.34",
+        "national": "50.02.34",
+        "rfc3966": "tel:+687-50-02-34",
+        "country_of": "NC",
+        "carrier": "OPT-NC"
+    },
+    {
+        "number": "+687 50.02.34",
+        "country": "NC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+687500234",
+        "international": "+687 50.02.34",
+        "national": "50.02.34",
+        "rfc3966": "tel:+687-50-02-34",
+        "country_of": "NC",
+        "carrier": "OPT-NC"
+    },
+    {
+        "number": "687500234",
+        "country": "NC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+687500234",
+        "international": "+687 50.02.34",
+        "national": "50.02.34",
+        "rfc3966": "tel:+687-50-02-34",
+        "country_of": "NC",
+        "carrier": "OPT-NC"
+    },
+    {
+        "number": "20.12.34",
+        "country": "NC",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+687201234",
+        "international": "+687 20.12.34",
+        "national": "20.12.34",
+        "rfc3966": "tel:+687-20-12-34",
+        "country_of": "NC",
+        "carrier": null
+    },
+    {
+        "number": "50023",
+        "country": "NC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "5002345",
+        "country": "NC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
