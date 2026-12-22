@@ -2109,6 +2109,16 @@ const MORE = [
     ['(758) 430-5678', 'LC'],  // a landline
     ['758284567', 'LC'],  // a digit short
     ['75828456785', 'LC'],  // a digit too many
+    ['0690 00 12 34', 'MF'],  // SFR/Rife
+    ['0690 10 12 34', 'MF'],  // UTS
+    ['0690 20 12 34', 'MF'],  // Digicel
+    ['0690 30 12 34', 'MF'],  // Orange
+    ['0709 00 12 34', 'MF'],  // Free Caraïbe
+    ['+590 690 00 12 34', 'MF'],
+    ['590690001234', 'MF'],  // the calling code without +
+    ['0590 27 12 34', 'MF'],  // a landline
+    ['069000123', 'MF'],  // a digit short
+    ['06900012345', 'MF'],  // a digit too many
 ];
 
 /**
