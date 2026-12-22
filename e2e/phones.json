@@ -39981,5 +39981,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(684) 733-1234",
+        "country": "AS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16847331234",
+        "international": "+1 684-733-1234",
+        "national": "(684) 733-1234",
+        "rfc3966": "tel:+1-684-733-1234",
+        "country_of": "AS",
+        "carrier": "ASTCA"
+    },
+    {
+        "number": "+1 684-733-1234",
+        "country": "AS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16847331234",
+        "international": "+1 684-733-1234",
+        "national": "(684) 733-1234",
+        "rfc3966": "tel:+1-684-733-1234",
+        "country_of": "AS",
+        "carrier": "ASTCA"
+    },
+    {
+        "number": "16847331234",
+        "country": "AS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16847331234",
+        "international": "+1 684-733-1234",
+        "national": "(684) 733-1234",
+        "rfc3966": "tel:+1-684-733-1234",
+        "country_of": "AS",
+        "carrier": "ASTCA"
+    },
+    {
+        "number": "(684) 622-1234",
+        "country": "AS",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+16846221234",
+        "international": "+1 684-622-1234",
+        "national": "(684) 622-1234",
+        "rfc3966": "tel:+1-684-622-1234",
+        "country_of": "AS",
+        "carrier": null
+    },
+    {
+        "number": "684733123",
+        "country": "AS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "68473312345",
+        "country": "AS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

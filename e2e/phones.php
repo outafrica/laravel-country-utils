@@ -2237,6 +2237,12 @@ const MORE = [
     ['277 1234', 'PW'],  // a landline
     ['450023', 'PW'],  // a digit short
     ['45002345', 'PW'],  // a digit too many
+    ['(684) 733-1234', 'AS'],  // ASTCA
+    ['+1 684-733-1234', 'AS'],
+    ['16847331234', 'AS'],  // the calling code without +
+    ['(684) 622-1234', 'AS'],  // a landline
+    ['684733123', 'AS'],  // a digit short
+    ['68473312345', 'AS'],  // a digit too many
 ];
 
 /**
