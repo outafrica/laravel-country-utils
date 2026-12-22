@@ -39007,5 +39007,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "50234",
+        "country": "FK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50050234",
+        "international": "+500 50234",
+        "national": "50234",
+        "rfc3966": "tel:+500-50234",
+        "country_of": "FK",
+        "carrier": "Sure South Atlantic Limited"
+    },
+    {
+        "number": "+500 50234",
+        "country": "FK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50050234",
+        "international": "+500 50234",
+        "national": "50234",
+        "rfc3966": "tel:+500-50234",
+        "country_of": "FK",
+        "carrier": "Sure South Atlantic Limited"
+    },
+    {
+        "number": "50050234",
+        "country": "FK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50050234",
+        "international": "+500 50234",
+        "national": "50234",
+        "rfc3966": "tel:+500-50234",
+        "country_of": "FK",
+        "carrier": "Sure South Atlantic Limited"
+    },
+    {
+        "number": "31234",
+        "country": "FK",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+50031234",
+        "international": "+500 31234",
+        "national": "31234",
+        "rfc3966": "tel:+500-31234",
+        "country_of": "FK",
+        "carrier": null
+    },
+    {
+        "number": "5023",
+        "country": "FK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "502345",
+        "country": "FK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

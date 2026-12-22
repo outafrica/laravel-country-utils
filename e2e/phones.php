@@ -2151,6 +2151,12 @@ const MORE = [
     ['13406421234', 'VI'],  // the calling code without +
     ['340642123', 'VI'],  // a digit short
     ['34064212345', 'VI'],  // a digit too many
+    ['50234', 'FK'],  // Sure South Atlantic Limited
+    ['+500 50234', 'FK'],
+    ['50050234', 'FK'],  // the calling code without +
+    ['31234', 'FK'],  // a landline
+    ['5023', 'FK'],  // a digit short
+    ['502345', 'FK'],  // a digit too many
 ];
 
 /**
