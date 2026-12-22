@@ -2086,6 +2086,16 @@ const MORE = [
     ['17874345678', 'PR'],  // the calling code without +
     ['787434567', 'PR'],  // a digit short
     ['78743456785', 'PR'],  // a digit too many
+    ['0690 00 12 34', 'BL'],  // SFR/Rife
+    ['0690 10 12 34', 'BL'],  // UTS
+    ['0690 20 12 34', 'BL'],  // Digicel
+    ['0690 30 12 34', 'BL'],  // Orange
+    ['0709 00 12 34', 'BL'],  // Free Caraïbe
+    ['+590 690 00 12 34', 'BL'],
+    ['590690001234', 'BL'],  // the calling code without +
+    ['0590 27 12 34', 'BL'],  // a landline
+    ['069000123', 'BL'],  // a digit short
+    ['06900012345', 'BL'],  // a digit too many
 ];
 
 /**
