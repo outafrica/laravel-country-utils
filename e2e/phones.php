@@ -2297,6 +2297,17 @@ const MORE = [
     ['(08) 9162 1234', 'CC'],  // a landline
     ['040004567', 'CC'],  // a digit short
     ['04000456785', 'CC'],  // a digit too many
+    ['021 034 567', 'NZ'],  // Vodafone
+    ['026 034 567', 'NZ'],  // 2degrees
+    ['026 134 567', 'NZ'],  // Spark
+    ['020 103 4567', 'NZ'],  // Callplus
+    ['020 303 4567', 'NZ'],  // Voyager Internet Limted
+    ['020 403 4567', 'NZ'],  // Sure (Guernsey) New Zealand Limited
+    ['026 534 567', 'NZ'],  // a mobile range Google names no carrier for
+    ['+64 21 034 567', 'NZ'],
+    ['6421034567', 'NZ'],  // the calling code without +
+    ['03 234 5678', 'NZ'],  // a landline
+    ['02103456', 'NZ'],  // a digit short
 ];
 
 /**
