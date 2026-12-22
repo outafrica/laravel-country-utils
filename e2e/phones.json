@@ -33796,5 +33796,58 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(201) 255-0123",
+        "country": "US",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12012550123",
+        "international": "+1 201-255-0123",
+        "national": "(201) 255-0123",
+        "rfc3966": "tel:+1-201-255-0123",
+        "country_of": "US",
+        "carrier": null
+    },
+    {
+        "number": "+1 201-255-0123",
+        "country": "US",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12012550123",
+        "international": "+1 201-255-0123",
+        "national": "(201) 255-0123",
+        "rfc3966": "tel:+1-201-255-0123",
+        "country_of": "US",
+        "carrier": null
+    },
+    {
+        "number": "12012550123",
+        "country": "US",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12012550123",
+        "international": "+1 201-255-0123",
+        "national": "(201) 255-0123",
+        "rfc3966": "tel:+1-201-255-0123",
+        "country_of": "US",
+        "carrier": null
+    },
+    {
+        "number": "201255012",
+        "country": "US",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "20125501235",
+        "country": "US",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

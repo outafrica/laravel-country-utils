@@ -1710,6 +1710,11 @@ const MORE = [
     ['12042345678', 'CA'],  // the calling code without +
     ['204234567', 'CA'],  // a digit short
     ['20423456785', 'CA'],  // a digit too many
+    ['(201) 255-0123', 'US'],  // Google names no carrier; a mobile or landline range
+    ['+1 201-255-0123', 'US'],
+    ['12012550123', 'US'],  // the calling code without +
+    ['201255012', 'US'],  // a digit short
+    ['20125501235', 'US'],  // a digit too many
 ];
 
 /**
