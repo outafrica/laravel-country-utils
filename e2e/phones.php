@@ -2146,6 +2146,11 @@ const MORE = [
     ['(284) 229-1234', 'VG'],  // a landline
     ['284300123', 'VG'],  // a digit short
     ['28430012345', 'VG'],  // a digit too many
+    ['(340) 642-1234', 'VI'],  // Google names no carrier; a mobile or landline range
+    ['+1 340-642-1234', 'VI'],
+    ['13406421234', 'VI'],  // the calling code without +
+    ['340642123', 'VI'],  // a digit short
+    ['34064212345', 'VI'],  // a digit too many
 ];
 
 /**
