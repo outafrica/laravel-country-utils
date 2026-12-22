@@ -30376,5 +30376,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0951 056789",
+        "country": "PY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+595951056789",
+        "international": "+595 951 056789",
+        "national": "0951 056789",
+        "rfc3966": "tel:+595-951-056789",
+        "country_of": "PY",
+        "carrier": "VOX"
+    },
+    {
+        "number": "0971 056789",
+        "country": "PY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+595971056789",
+        "international": "+595 971 056789",
+        "national": "0971 056789",
+        "rfc3966": "tel:+595-971-056789",
+        "country_of": "PY",
+        "carrier": "Personal"
+    },
+    {
+        "number": "0981 056789",
+        "country": "PY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+595981056789",
+        "international": "+595 981 056789",
+        "national": "0981 056789",
+        "rfc3966": "tel:+595-981-056789",
+        "country_of": "PY",
+        "carrier": "Tigo"
+    },
+    {
+        "number": "0991 056789",
+        "country": "PY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+595991056789",
+        "international": "+595 991 056789",
+        "national": "0991 056789",
+        "rfc3966": "tel:+595-991-056789",
+        "country_of": "PY",
+        "carrier": "Claro"
+    },
+    {
+        "number": "+595 951 056789",
+        "country": "PY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+595951056789",
+        "international": "+595 951 056789",
+        "national": "0951 056789",
+        "rfc3966": "tel:+595-951-056789",
+        "country_of": "PY",
+        "carrier": "VOX"
+    },
+    {
+        "number": "595951056789",
+        "country": "PY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+595951056789",
+        "international": "+595 951 056789",
+        "national": "0951 056789",
+        "rfc3966": "tel:+595-951-056789",
+        "country_of": "PY",
+        "carrier": "VOX"
+    },
+    {
+        "number": "(021) 234 5678",
+        "country": "PY",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+595212345678",
+        "international": "+595 21 234 5678",
+        "national": "(021) 234 5678",
+        "rfc3966": "tel:+595-21-234-5678",
+        "country_of": "PY",
+        "carrier": null
+    },
+    {
+        "number": "095105678",
+        "country": "PY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "09510567895",
+        "country": "PY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

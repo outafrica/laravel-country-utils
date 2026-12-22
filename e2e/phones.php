@@ -1416,6 +1416,15 @@ const MORE = [
     ['220 1234', 'GY'],  // a landline
     ['600023', 'GY'],  // a digit short
     ['60002345', 'GY'],  // a digit too many
+    ['0951 056789', 'PY'],  // VOX
+    ['0971 056789', 'PY'],  // Personal
+    ['0981 056789', 'PY'],  // Tigo
+    ['0991 056789', 'PY'],  // Claro
+    ['+595 951 056789', 'PY'],
+    ['595951056789', 'PY'],  // the calling code without +
+    ['(021) 234 5678', 'PY'],  // a landline
+    ['095105678', 'PY'],  // a digit short
+    ['09510567895', 'PY'],  // a digit too many
 ];
 
 /**
