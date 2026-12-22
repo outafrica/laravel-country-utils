@@ -1773,6 +1773,18 @@ const MORE = [
     ['021 123 4567', 'RO'],  // a landline
     ['070003456', 'RO'],  // a digit short
     ['07000345675', 'RO'],  // a digit too many
+    ['0901 023 456', 'SK'],  // T-Mobile (Slovak Telekom)
+    ['0905 023 456', 'SK'],  // Orange
+    ['0940 023 456', 'SK'],  // Telefonica O2
+    ['0943 023 456', 'SK'],  // BSG Estonia
+    ['0943 123 456', 'SK'],  // Alternet, s.r.o.
+    ['0950 023 456', 'SK'],  // 4ka of SWAN
+    ['0943 223 456', 'SK'],  // a mobile range Google names no carrier for
+    ['+421 901 023 456', 'SK'],
+    ['421901023456', 'SK'],  // the calling code without +
+    ['02 212 345 67', 'SK'],  // a landline
+    ['090102345', 'SK'],  // a digit short
+    ['09010234565', 'SK'],  // a digit too many
 ];
 
 /**
