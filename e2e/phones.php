@@ -1857,6 +1857,18 @@ const MORE = [
     ['21 2345 6789', 'GR'],  // a landline
     ['690034567', 'GR'],  // a digit short
     ['69003456785', 'GR'],  // a digit too many
+    ['319 045 6789', 'IT'],  // Intermatica
+    ['320 045 6789', 'IT'],  // WIND
+    ['330 045 6789', 'IT'],  // TIM
+    ['340 045 6789', 'IT'],  // Vodafone
+    ['373 045 6789', 'IT'],  // 3 Italia
+    ['378 045 6789', 'IT'],  // spusu
+    ['310 045 6789', 'IT'],  // a mobile range Google names no carrier for
+    ['+39 319 045 6789', 'IT'],
+    ['393190456789', 'IT'],  // the calling code without +
+    ['02 1234 5678', 'IT'],  // a landline
+    ['319045678', 'IT'],  // a digit short
+    ['31904567895', 'IT'],  // a digit too many
 ];
 
 /**
