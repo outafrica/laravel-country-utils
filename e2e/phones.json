@@ -33218,5 +33218,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "62001234",
+        "country": "KI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68662001234",
+        "international": "+686 62001234",
+        "national": "62001234",
+        "rfc3966": "tel:+686-62001234",
+        "country_of": "KI",
+        "carrier": "Ocean Link"
+    },
+    {
+        "number": "70001234",
+        "country": "KI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68670001234",
+        "international": "+686 70001234",
+        "national": "70001234",
+        "rfc3966": "tel:+686-70001234",
+        "country_of": "KI",
+        "carrier": "ATHKL"
+    },
+    {
+        "number": "+686 62001234",
+        "country": "KI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68662001234",
+        "international": "+686 62001234",
+        "national": "62001234",
+        "rfc3966": "tel:+686-62001234",
+        "country_of": "KI",
+        "carrier": "Ocean Link"
+    },
+    {
+        "number": "68662001234",
+        "country": "KI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68662001234",
+        "international": "+686 62001234",
+        "national": "62001234",
+        "rfc3966": "tel:+686-62001234",
+        "country_of": "KI",
+        "carrier": "Ocean Link"
+    },
+    {
+        "number": "31234",
+        "country": "KI",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+68631234",
+        "international": "+686 31234",
+        "national": "31234",
+        "rfc3966": "tel:+686-31234",
+        "country_of": "KI",
+        "carrier": null
+    },
+    {
+        "number": "6200123",
+        "country": "KI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "620012345",
+        "country": "KI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

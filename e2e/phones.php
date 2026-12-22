@@ -1660,6 +1660,13 @@ const MORE = [
     ['2123 1234', 'UY'],  // a landline
     ['09100123', 'UY'],  // a digit short
     ['0910012345', 'UY'],  // a digit too many
+    ['62001234', 'KI'],  // Ocean Link
+    ['70001234', 'KI'],  // ATHKL
+    ['+686 62001234', 'KI'],
+    ['68662001234', 'KI'],  // the calling code without +
+    ['31234', 'KI'],  // a landline
+    ['6200123', 'KI'],  // a digit short
+    ['620012345', 'KI'],  // a digit too many
 ];
 
 /**
