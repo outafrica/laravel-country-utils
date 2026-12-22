@@ -1739,6 +1739,16 @@ const MORE = [
     ['212 345 678', 'CZ'],  // a landline
     ['60102345', 'CZ'],  // a digit short
     ['6010234565', 'CZ'],  // a digit too many
+    ['06 20 003 4567', 'HU'],  // Yettel Hungary
+    ['06 30 003 4567', 'HU'],  // Magyar Telekom
+    ['06 31 213 4567', 'HU'],  // One
+    ['06 50 803 4567', 'HU'],  // MVM Net
+    ['06 31 003 4567', 'HU'],  // a mobile range Google names no carrier for
+    ['+36 20 003 4567', 'HU'],
+    ['36200034567', 'HU'],  // the calling code without +
+    ['(06 1) 234 5678', 'HU'],  // a landline
+    ['20003456', 'HU'],  // a digit short
+    ['2000345675', 'HU'],  // a digit too many
 ];
 
 /**

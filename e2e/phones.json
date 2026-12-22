@@ -34137,5 +34137,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "06 20 003 4567",
+        "country": "HU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+36200034567",
+        "international": "+36 20 003 4567",
+        "national": "06 20 003 4567",
+        "rfc3966": "tel:+36-20-003-4567",
+        "country_of": "HU",
+        "carrier": "Yettel Hungary"
+    },
+    {
+        "number": "06 30 003 4567",
+        "country": "HU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+36300034567",
+        "international": "+36 30 003 4567",
+        "national": "06 30 003 4567",
+        "rfc3966": "tel:+36-30-003-4567",
+        "country_of": "HU",
+        "carrier": "Magyar Telekom"
+    },
+    {
+        "number": "06 31 213 4567",
+        "country": "HU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+36312134567",
+        "international": "+36 31 213 4567",
+        "national": "06 31 213 4567",
+        "rfc3966": "tel:+36-31-213-4567",
+        "country_of": "HU",
+        "carrier": "One"
+    },
+    {
+        "number": "06 50 803 4567",
+        "country": "HU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+36508034567",
+        "international": "+36 50 803 4567",
+        "national": "06 50 803 4567",
+        "rfc3966": "tel:+36-50-803-4567",
+        "country_of": "HU",
+        "carrier": "MVM Net"
+    },
+    {
+        "number": "06 31 003 4567",
+        "country": "HU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+36310034567",
+        "international": "+36 31 003 4567",
+        "national": "06 31 003 4567",
+        "rfc3966": "tel:+36-31-003-4567",
+        "country_of": "HU",
+        "carrier": null
+    },
+    {
+        "number": "+36 20 003 4567",
+        "country": "HU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+36200034567",
+        "international": "+36 20 003 4567",
+        "national": "06 20 003 4567",
+        "rfc3966": "tel:+36-20-003-4567",
+        "country_of": "HU",
+        "carrier": "Yettel Hungary"
+    },
+    {
+        "number": "36200034567",
+        "country": "HU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+36200034567",
+        "international": "+36 20 003 4567",
+        "national": "06 20 003 4567",
+        "rfc3966": "tel:+36-20-003-4567",
+        "country_of": "HU",
+        "carrier": "Yettel Hungary"
+    },
+    {
+        "number": "(06 1) 234 5678",
+        "country": "HU",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+3612345678",
+        "international": "+36 1 234 5678",
+        "national": "(06 1) 234 5678",
+        "rfc3966": "tel:+36-1-234-5678",
+        "country_of": "HU",
+        "carrier": null
+    },
+    {
+        "number": "20003456",
+        "country": "HU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "2000345675",
+        "country": "HU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
