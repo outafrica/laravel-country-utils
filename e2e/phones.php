@@ -1625,6 +1625,15 @@ const MORE = [
     ['600 123 456', 'CL'],  // a landline
     ['22203456', 'CL'],  // a digit short
     ['2220345675', 'CL'],  // a digit too many
+    ['093 003 4567', 'EC'],  // Tigo
+    ['093 903 4567', 'EC'],  // Claro
+    ['096 003 4567', 'EC'],  // CNT
+    ['095 803 4567', 'EC'],  // a mobile range Google names no carrier for
+    ['+593 93 003 4567', 'EC'],
+    ['593930034567', 'EC'],  // the calling code without +
+    ['(02) 212-3456', 'EC'],  // a landline
+    ['093003456', 'EC'],  // a digit short
+    ['09300345675', 'EC'],  // a digit too many
 ];
 
 /**

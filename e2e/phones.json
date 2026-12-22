@@ -32811,5 +32811,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "093 003 4567",
+        "country": "EC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+593930034567",
+        "international": "+593 93 003 4567",
+        "national": "093 003 4567",
+        "rfc3966": "tel:+593-93-003-4567",
+        "country_of": "EC",
+        "carrier": "Tigo"
+    },
+    {
+        "number": "093 903 4567",
+        "country": "EC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+593939034567",
+        "international": "+593 93 903 4567",
+        "national": "093 903 4567",
+        "rfc3966": "tel:+593-93-903-4567",
+        "country_of": "EC",
+        "carrier": "Claro"
+    },
+    {
+        "number": "096 003 4567",
+        "country": "EC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+593960034567",
+        "international": "+593 96 003 4567",
+        "national": "096 003 4567",
+        "rfc3966": "tel:+593-96-003-4567",
+        "country_of": "EC",
+        "carrier": "CNT"
+    },
+    {
+        "number": "095 803 4567",
+        "country": "EC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+593958034567",
+        "international": "+593 95 803 4567",
+        "national": "095 803 4567",
+        "rfc3966": "tel:+593-95-803-4567",
+        "country_of": "EC",
+        "carrier": null
+    },
+    {
+        "number": "+593 93 003 4567",
+        "country": "EC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+593930034567",
+        "international": "+593 93 003 4567",
+        "national": "093 003 4567",
+        "rfc3966": "tel:+593-93-003-4567",
+        "country_of": "EC",
+        "carrier": "Tigo"
+    },
+    {
+        "number": "593930034567",
+        "country": "EC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+593930034567",
+        "international": "+593 93 003 4567",
+        "national": "093 003 4567",
+        "rfc3966": "tel:+593-93-003-4567",
+        "country_of": "EC",
+        "carrier": "Tigo"
+    },
+    {
+        "number": "(02) 212-3456",
+        "country": "EC",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+59322123456",
+        "international": "+593 2-212-3456",
+        "national": "(02) 212-3456",
+        "rfc3966": "tel:+593-2-212-3456",
+        "country_of": "EC",
+        "carrier": null
+    },
+    {
+        "number": "093003456",
+        "country": "EC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "09300345675",
+        "country": "EC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
