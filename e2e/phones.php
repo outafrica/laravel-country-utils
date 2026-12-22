@@ -1110,6 +1110,19 @@ const MORE = [
     ['010 123456', 'AM'],  // a landline in Yerevan
     ['077 12345', 'AM'],  // a digit short
     ['077 1234567', 'AM'],  // a digit too many
+    ['050 123 45 67', 'AZ'],  // Azercell
+    ['055 123 45 67', 'AZ'],  // Bakcell
+    ['070 123 45 67', 'AZ'],  // Nar Mobile
+    ['040 123 45 67', 'AZ'],  // FONEX
+    ['044 123 45 67', 'AZ'],  // Aztelekom
+    ['036 554 12 34', 'AZ'],  // Naxtel
+    ['+994 99 123 45 67', 'AZ'],
+    ['994511234567', 'AZ'],  // the calling code without +
+    ['501234567', 'AZ'],  // without the trunk 0
+    ['052 123 45 67', 'AZ'],  // not a mobile range
+    ['012 345 67 89', 'AZ'],  // a landline in Baku
+    ['050 123 45 6', 'AZ'],  // a digit short
+    ['050 123 45 678', 'AZ'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
