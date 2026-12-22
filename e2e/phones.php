@@ -1370,6 +1370,12 @@ const MORE = [
     ['2123 4567', 'NI'],  // a landline
     ['5500456', 'NI'],  // a digit short
     ['550045675', 'NI'],  // a digit too many
+    ['0675-345-6789', 'AR'],  // Google names no carrier
+    ['+54 675-345-6789', 'AR'],
+    ['546753456789', 'AR'],  // the calling code without +
+    ['011 2345-6789', 'AR'],  // a landline
+    ['0675345678', 'AR'],  // a digit short
+    ['067534567895', 'AR'],  // a digit too many
 ];
 
 /**

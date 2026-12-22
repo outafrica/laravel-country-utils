@@ -29838,5 +29838,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0675-345-6789",
+        "country": "AR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+546753456789",
+        "international": "+54 675-345-6789",
+        "national": "0675-345-6789",
+        "rfc3966": "tel:+54-675-345-6789",
+        "country_of": "AR",
+        "carrier": null
+    },
+    {
+        "number": "+54 675-345-6789",
+        "country": "AR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+546753456789",
+        "international": "+54 675-345-6789",
+        "national": "0675-345-6789",
+        "rfc3966": "tel:+54-675-345-6789",
+        "country_of": "AR",
+        "carrier": null
+    },
+    {
+        "number": "546753456789",
+        "country": "AR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+546753456789",
+        "international": "+54 675-345-6789",
+        "national": "0675-345-6789",
+        "rfc3966": "tel:+54-675-345-6789",
+        "country_of": "AR",
+        "carrier": null
+    },
+    {
+        "number": "011 2345-6789",
+        "country": "AR",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+541123456789",
+        "international": "+54 11 2345-6789",
+        "national": "011 2345-6789",
+        "rfc3966": "tel:+54-11-2345-6789",
+        "country_of": "AR",
+        "carrier": null
+    },
+    {
+        "number": "0675345678",
+        "country": "AR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "067534567895",
+        "country": "AR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
     }
 ]
