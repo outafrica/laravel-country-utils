@@ -2273,6 +2273,18 @@ const MORE = [
     ['681720234', 'WF'],  // the calling code without +
     ['72023', 'WF'],  // a digit short
     ['7202345', 'WF'],  // a digit too many
+    ['0400 045 678', 'CX'],  // Telstra
+    ['0401 045 678', 'CX'],  // Optus
+    ['0404 045 678', 'CX'],  // Vodafone
+    ['0420 045 678', 'CX'],  // Symbio Networks
+    ['0420 145 678', 'CX'],  // Pivotel Satellite
+    ['0440 045 678', 'CX'],  // Aazad distribution discretionary trust
+    ['0444 045 678', 'CX'],  // a mobile range Google names no carrier for
+    ['+61 400 045 678', 'CX'],
+    ['61400045678', 'CX'],  // the calling code without +
+    ['(08) 9164 1234', 'CX'],  // a landline
+    ['040004567', 'CX'],  // a digit short
+    ['04000456785', 'CX'],  // a digit too many
 ];
 
 /**
