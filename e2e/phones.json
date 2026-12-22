@@ -40330,5 +40330,58 @@
         "valid": false,
         "mobile": false,
         "mobile_length": true
+    },
+    {
+        "number": "72 02 34",
+        "country": "WF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+681720234",
+        "international": "+681 72 02 34",
+        "national": "72 02 34",
+        "rfc3966": "tel:+681-72-02-34",
+        "country_of": "WF",
+        "carrier": "Service des Postes et Télécommunications"
+    },
+    {
+        "number": "+681 72 02 34",
+        "country": "WF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+681720234",
+        "international": "+681 72 02 34",
+        "national": "72 02 34",
+        "rfc3966": "tel:+681-72-02-34",
+        "country_of": "WF",
+        "carrier": "Service des Postes et Télécommunications"
+    },
+    {
+        "number": "681720234",
+        "country": "WF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+681720234",
+        "international": "+681 72 02 34",
+        "national": "72 02 34",
+        "rfc3966": "tel:+681-72-02-34",
+        "country_of": "WF",
+        "carrier": "Service des Postes et Télécommunications"
+    },
+    {
+        "number": "72023",
+        "country": "WF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "7202345",
+        "country": "WF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

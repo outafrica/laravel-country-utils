@@ -2268,6 +2268,11 @@ const MORE = [
     ['20 123', 'TV'],  // a landline
     ['90023', 'TV'],  // a digit short
     ['9002345', 'TV'],  // a digit too many
+    ['72 02 34', 'WF'],  // Service des Postes et Télécommunications
+    ['+681 72 02 34', 'WF'],
+    ['681720234', 'WF'],  // the calling code without +
+    ['72023', 'WF'],  // a digit short
+    ['7202345', 'WF'],  // a digit too many
 ];
 
 /**
