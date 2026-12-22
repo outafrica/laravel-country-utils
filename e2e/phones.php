@@ -2559,6 +2559,11 @@ const MORE = [
     ['22158', 'SH'],  // a landline
     ['5123', 'SH'],  // a digit short
     ['512345', 'SH'],  // a digit too many
+    ['8999', 'TA'],  // Google names no carrier
+    ['+290 8999', 'TA'],
+    ['2908999', 'TA'],  // the calling code without +
+    ['899', 'TA'],  // a digit short
+    ['89995', 'TA'],  // a digit too many
 ];
 
 /**

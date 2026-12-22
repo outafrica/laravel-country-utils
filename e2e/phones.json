@@ -43759,5 +43759,58 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "8999",
+        "country": "TA",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2908999",
+        "international": "+290 8999",
+        "national": "8999",
+        "rfc3966": "tel:+290-8999",
+        "country_of": "TA",
+        "carrier": null
+    },
+    {
+        "number": "+290 8999",
+        "country": "TA",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2908999",
+        "international": "+290 8999",
+        "national": "8999",
+        "rfc3966": "tel:+290-8999",
+        "country_of": "TA",
+        "carrier": null
+    },
+    {
+        "number": "2908999",
+        "country": "TA",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2908999",
+        "international": "+290 8999",
+        "national": "8999",
+        "rfc3966": "tel:+290-8999",
+        "country_of": "TA",
+        "carrier": null
+    },
+    {
+        "number": "899",
+        "country": "TA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "89995",
+        "country": "TA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
