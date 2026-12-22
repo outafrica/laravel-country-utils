@@ -1440,6 +1440,15 @@ const MORE = [
     ['312 3456', 'PG'],  // a landline
     ['7000345', 'PG'],  // a digit short
     ['700034565', 'PG'],  // a digit too many
+    ['68 00234', 'SB'],  // Satsol
+    ['71 00234', 'SB'],  // Solomon Telekom
+    ['84 00234', 'SB'],  // BMobile
+    ['99 00234', 'SB'],  // Smile
+    ['+677 68 00234', 'SB'],
+    ['6776800234', 'SB'],  // the calling code without +
+    ['40123', 'SB'],  // a landline
+    ['680023', 'SB'],  // a digit short
+    ['68002345', 'SB'],  // a digit too many
 ];
 
 /**

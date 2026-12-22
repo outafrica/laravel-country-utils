@@ -30652,5 +30652,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "68 00234",
+        "country": "SB",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6776800234",
+        "international": "+677 68 00234",
+        "national": "68 00234",
+        "rfc3966": "tel:+677-68-00234",
+        "country_of": "SB",
+        "carrier": "Satsol"
+    },
+    {
+        "number": "71 00234",
+        "country": "SB",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6777100234",
+        "international": "+677 71 00234",
+        "national": "71 00234",
+        "rfc3966": "tel:+677-71-00234",
+        "country_of": "SB",
+        "carrier": "Solomon Telekom"
+    },
+    {
+        "number": "84 00234",
+        "country": "SB",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6778400234",
+        "international": "+677 84 00234",
+        "national": "84 00234",
+        "rfc3966": "tel:+677-84-00234",
+        "country_of": "SB",
+        "carrier": "BMobile"
+    },
+    {
+        "number": "99 00234",
+        "country": "SB",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6779900234",
+        "international": "+677 99 00234",
+        "national": "99 00234",
+        "rfc3966": "tel:+677-99-00234",
+        "country_of": "SB",
+        "carrier": "Smile"
+    },
+    {
+        "number": "+677 68 00234",
+        "country": "SB",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6776800234",
+        "international": "+677 68 00234",
+        "national": "68 00234",
+        "rfc3966": "tel:+677-68-00234",
+        "country_of": "SB",
+        "carrier": "Satsol"
+    },
+    {
+        "number": "6776800234",
+        "country": "SB",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6776800234",
+        "international": "+677 68 00234",
+        "national": "68 00234",
+        "rfc3966": "tel:+677-68-00234",
+        "country_of": "SB",
+        "carrier": "Satsol"
+    },
+    {
+        "number": "40123",
+        "country": "SB",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+67740123",
+        "international": "+677 40123",
+        "national": "40123",
+        "rfc3966": "tel:+677-40123",
+        "country_of": "SB",
+        "carrier": null
+    },
+    {
+        "number": "680023",
+        "country": "SB",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "68002345",
+        "country": "SB",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
