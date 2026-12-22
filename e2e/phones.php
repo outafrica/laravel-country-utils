@@ -1457,6 +1457,12 @@ const MORE = [
     ['22123', 'VU'],  // a landline
     ['500034', 'VU'],  // a digit short
     ['50003455', 'VU'],  // a digit too many
+    ['50 234', 'CK'],  // Bluesky
+    ['+682 50 234', 'CK'],
+    ['68250234', 'CK'],  // the calling code without +
+    ['21 234', 'CK'],  // a landline
+    ['5023', 'CK'],  // a digit short
+    ['502345', 'CK'],  // a digit too many
 ];
 
 /**

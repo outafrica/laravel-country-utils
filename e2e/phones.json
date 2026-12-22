@@ -30849,5 +30849,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "50 234",
+        "country": "CK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68250234",
+        "international": "+682 50 234",
+        "national": "50 234",
+        "rfc3966": "tel:+682-50-234",
+        "country_of": "CK",
+        "carrier": "Bluesky"
+    },
+    {
+        "number": "+682 50 234",
+        "country": "CK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68250234",
+        "international": "+682 50 234",
+        "national": "50 234",
+        "rfc3966": "tel:+682-50-234",
+        "country_of": "CK",
+        "carrier": "Bluesky"
+    },
+    {
+        "number": "68250234",
+        "country": "CK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68250234",
+        "international": "+682 50 234",
+        "national": "50 234",
+        "rfc3966": "tel:+682-50-234",
+        "country_of": "CK",
+        "carrier": "Bluesky"
+    },
+    {
+        "number": "21 234",
+        "country": "CK",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+68221234",
+        "international": "+682 21 234",
+        "national": "21 234",
+        "rfc3966": "tel:+682-21-234",
+        "country_of": "CK",
+        "carrier": null
+    },
+    {
+        "number": "5023",
+        "country": "CK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "502345",
+        "country": "CK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
