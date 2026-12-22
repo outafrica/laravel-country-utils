@@ -1958,6 +1958,17 @@ const MORE = [
     ['491603456789', 'DE'],  // the calling code without +
     ['030 123456', 'DE'],  // a landline
     ['0160345678', 'DE'],  // a digit short
+    ['621 023 456', 'LU'],  // POST
+    ['655 023 456', 'LU'],  // MTX
+    ['661 023 456', 'LU'],  // Orange
+    ['671 023 456', 'LU'],  // JOIN
+    ['691 023 456', 'LU'],  // Tango
+    ['656 023 456', 'LU'],  // a mobile range Google names no carrier for
+    ['+352 621 023 456', 'LU'],
+    ['352621023456', 'LU'],  // the calling code without +
+    ['27 12 34 56', 'LU'],  // a landline
+    ['62102345', 'LU'],  // a digit short
+    ['6210234565', 'LU'],  // a digit too many
 ];
 
 /**
