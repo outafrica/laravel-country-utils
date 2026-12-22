@@ -37416,5 +37416,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "290 0234",
+        "country": "AW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2972900234",
+        "international": "+297 290 0234",
+        "national": "290 0234",
+        "rfc3966": "tel:+297-290-0234",
+        "country_of": "AW",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "560 0234",
+        "country": "AW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2975600234",
+        "international": "+297 560 0234",
+        "national": "560 0234",
+        "rfc3966": "tel:+297-560-0234",
+        "country_of": "AW",
+        "carrier": "SETAR"
+    },
+    {
+        "number": "622 0234",
+        "country": "AW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2976220234",
+        "international": "+297 622 0234",
+        "national": "622 0234",
+        "rfc3966": "tel:+297-622-0234",
+        "country_of": "AW",
+        "carrier": "MIO Wireless"
+    },
+    {
+        "number": "691 0234",
+        "country": "AW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2976910234",
+        "international": "+297 691 0234",
+        "national": "691 0234",
+        "rfc3966": "tel:+297-691-0234",
+        "country_of": "AW",
+        "carrier": null
+    },
+    {
+        "number": "+297 290 0234",
+        "country": "AW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2972900234",
+        "international": "+297 290 0234",
+        "national": "290 0234",
+        "rfc3966": "tel:+297-290-0234",
+        "country_of": "AW",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "2972900234",
+        "country": "AW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+2972900234",
+        "international": "+297 290 0234",
+        "national": "290 0234",
+        "rfc3966": "tel:+297-290-0234",
+        "country_of": "AW",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "521 2345",
+        "country": "AW",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+2975212345",
+        "international": "+297 521 2345",
+        "national": "521 2345",
+        "rfc3966": "tel:+297-521-2345",
+        "country_of": "AW",
+        "carrier": null
+    },
+    {
+        "number": "290023",
+        "country": "AW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "29002345",
+        "country": "AW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

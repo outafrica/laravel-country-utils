@@ -2012,6 +2012,15 @@ const MORE = [
     ['(268) 460-1234', 'AG'],  // a landline
     ['268464123', 'AG'],  // a digit short
     ['26846412345', 'AG'],  // a digit too many
+    ['290 0234', 'AW'],  // Digicel
+    ['560 0234', 'AW'],  // SETAR
+    ['622 0234', 'AW'],  // MIO Wireless
+    ['691 0234', 'AW'],  // a mobile range Google names no carrier for
+    ['+297 290 0234', 'AW'],
+    ['2972900234', 'AW'],  // the calling code without +
+    ['521 2345', 'AW'],  // a landline
+    ['290023', 'AW'],  // a digit short
+    ['29002345', 'AW'],  // a digit too many
 ];
 
 /**
