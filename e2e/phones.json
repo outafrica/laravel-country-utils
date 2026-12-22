@@ -27969,6 +27969,125 @@
         "mobile_length": false
     },
     {
+        "number": "7123 4567",
+        "country": "OM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96871234567",
+        "international": "+968 7123 4567",
+        "national": "7123 4567",
+        "rfc3966": "tel:+968-7123-4567",
+        "country_of": "OM",
+        "carrier": "Omantel"
+    },
+    {
+        "number": "7412 3456",
+        "country": "OM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96874123456",
+        "international": "+968 7412 3456",
+        "national": "7412 3456",
+        "rfc3966": "tel:+968-7412-3456",
+        "country_of": "OM",
+        "carrier": "Ooredoo"
+    },
+    {
+        "number": "7512 3456",
+        "country": "OM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96875123456",
+        "international": "+968 7512 3456",
+        "national": "7512 3456",
+        "rfc3966": "tel:+968-7512-3456",
+        "country_of": "OM",
+        "carrier": "Vodafone Oman"
+    },
+    {
+        "number": "+968 9912 3456",
+        "country": "OM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96899123456",
+        "international": "+968 9912 3456",
+        "national": "9912 3456",
+        "rfc3966": "tel:+968-9912-3456",
+        "country_of": "OM",
+        "carrier": "Omantel"
+    },
+    {
+        "number": "96877123456",
+        "country": "OM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+96877123456",
+        "international": "+968 7712 3456",
+        "national": "7712 3456",
+        "rfc3966": "tel:+968-7712-3456",
+        "country_of": "OM",
+        "carrier": "Vodafone Oman"
+    },
+    {
+        "number": "0 9212 3456",
+        "country": "OM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "7312 3456",
+        "country": "OM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "9001 2345",
+        "country": "OM",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+96890012345",
+        "international": "+968 9001 2345",
+        "national": "9001 2345",
+        "rfc3966": "tel:+968-9001-2345",
+        "country_of": "OM",
+        "carrier": null
+    },
+    {
+        "number": "2412 3456",
+        "country": "OM",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+96824123456",
+        "international": "+968 24 123456",
+        "national": "24 123456",
+        "rfc3966": "tel:+968-24-123456",
+        "country_of": "OM",
+        "carrier": null
+    },
+    {
+        "number": "9212 345",
+        "country": "OM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "9212 34567",
+        "country": "OM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,

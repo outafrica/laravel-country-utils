@@ -1209,6 +1209,17 @@ const MORE = [
     ['2212 3456', 'KW'],  // a landline
     ['9012 345', 'KW'],  // a digit short
     ['9012 34567', 'KW'],  // a digit too many
+    ['7123 4567', 'OM'],  // Omantel
+    ['7412 3456', 'OM'],  // Ooredoo
+    ['7512 3456', 'OM'],  // Vodafone Oman
+    ['+968 9912 3456', 'OM'],
+    ['96877123456', 'OM'],  // the calling code without +
+    ['0 9212 3456', 'OM'],  // a 0 in front: Oman has no trunk prefix
+    ['7312 3456', 'OM'],  // 73 isn't a mobile range
+    ['9001 2345', 'OM'],  // premium rate: 900 isn't mobile, though 901-909 are
+    ['2412 3456', 'OM'],  // a landline
+    ['9212 345', 'OM'],  // a digit short
+    ['9212 34567', 'OM'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
