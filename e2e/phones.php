@@ -1220,6 +1220,19 @@ const MORE = [
     ['2412 3456', 'OM'],  // a landline
     ['9212 345', 'OM'],  // a digit short
     ['9212 34567', 'OM'],  // a digit too many
+    ['9412 3456', 'CY'],  // Cablenet
+    ['9423 4567', 'CY'],  // Epic
+    ['9512 3456', 'CY'],  // PrimeTel
+    ['9612 3456', 'CY'],  // MTN
+    ['9712 3456', 'CY'],  // Cytamobile-Vodafone
+    ['+357 9912 3456', 'CY'],
+    ['35796123456', 'CY'],  // the calling code without +
+    ['9101 2345', 'CY'],  // 910 is mobile, though the rest of 91 isn't
+    ['0 9912 3456', 'CY'],  // a 0 in front: Cyprus has no trunk prefix
+    ['9812 3456', 'CY'],  // 98 isn't a mobile range
+    ['2212 3456', 'CY'],  // a landline
+    ['9912 345', 'CY'],  // a digit short
+    ['9912 34567', 'CY'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
