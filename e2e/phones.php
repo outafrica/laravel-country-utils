@@ -1761,6 +1761,18 @@ const MORE = [
     ['12 345 67 89', 'PL'],  // a landline
     ['21104567', 'PL'],  // a digit short
     ['2110456785', 'PL'],  // a digit too many
+    ['0700 034 567', 'RO'],  // Enigma-System
+    ['0701 334 567', 'RO'],  // Lycamobile
+    ['0705 034 567', 'RO'],  // Iristel
+    ['0711 034 567', 'RO'],  // Orange
+    ['0720 034 567', 'RO'],  // Vodafone
+    ['0770 034 567', 'RO'],  // Digi Mobil
+    ['0700 134 567', 'RO'],  // a mobile range Google names no carrier for
+    ['+40 700 034 567', 'RO'],
+    ['40700034567', 'RO'],  // the calling code without +
+    ['021 123 4567', 'RO'],  // a landline
+    ['070003456', 'RO'],  // a digit short
+    ['07000345675', 'RO'],  // a digit too many
 ];
 
 /**
