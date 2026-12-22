@@ -1276,6 +1276,19 @@ const MORE = [
     ['767 448 1234', 'DM'],  // a landline
     ['767 225 123', 'DM'],  // a digit short
     ['767 225 12345', 'DM'],  // a digit too many
+    ['809 220 1234', 'DO'],  // Claro
+    ['809 204 1234', 'DO'],  // Altice
+    ['809 290 1234', 'DO'],  // Tricom
+    ['809 300 1234', 'DO'],  // Viva
+    ['809 800 1234', 'DO'],  // Orange
+    ['809 210 1234', 'DO'],  // fixed line or mobile, no carrier named
+    ['829 261 1234', 'DO'],  // a mobile range Google names no carrier for
+    ['+1 849 301 1234', 'DO'],
+    ['18092201234', 'DO'],  // the calling code without +
+    ['1 809 220 1234', 'DO'],  // with the trunk 1
+    ['809 200 1234', 'DO'],  // toll-free
+    ['809 220 123', 'DO'],  // a digit short
+    ['809 220 12345', 'DO'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
