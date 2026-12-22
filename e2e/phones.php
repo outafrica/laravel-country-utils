@@ -945,6 +945,21 @@ const MORE = [
     ['081 234 567', 'TH'],  // a digit short
     ['081 234 56789', 'TH'],  // a digit too many
     ['+95 9 7812 34567', 'TH'],  // a Myanmar mobile is not Thai
+    ['0981 234 567', 'VN'],  // Viettel
+    ['0912 345 678', 'VN'],  // Vinaphone
+    ['0701 234 567', 'VN'],  // MobiFone
+    ['0561 234 567', 'VN'],  // Vietnamobile
+    ['0591 234 567', 'VN'],  // G-Mobile
+    ['0991 234 567', 'VN'],  // a mobile with no carrier named
+    ['0521 234 567', 'VN'],  // not a range in use
+    ['912 345 678', 'VN'],  // without the 0
+    ['+84 91 234 5678', 'VN'],
+    ['84912345678', 'VN'],  // the calling code without +
+    ['028 3812 3456', 'VN'],  // a landline in Ho Chi Minh City
+    ['1800 1234', 'VN'],  // a toll-free number
+    ['091 234 567', 'VN'],  // a digit short
+    ['0912 345 6789', 'VN'],  // a digit too many
+    ['+66 81 234 5678', 'VN'],  // a Thai mobile is not Vietnamese
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
