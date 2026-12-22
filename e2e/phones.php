@@ -2447,6 +2447,16 @@ const MORE = [
     ['0121 234 5678', 'GB'],  // a landline
     ['0710612345', 'GB'],  // a digit short
     ['071061234565', 'GB'],  // a digit too many
+    ['040 045678', 'AX'],  // Telia
+    ['041 045678', 'AX'],  // DNA
+    ['043 245678', 'AX'],  // Nord Connect SIA
+    ['045 145678', 'AX'],  // Elisa
+    ['045 445678', 'AX'],  // Nokia
+    ['045 545678', 'AX'],  // Suomen Virveverkko
+    ['043 045678', 'AX'],  // a mobile range Google names no carrier for
+    ['+358 40 045678', 'AX'],
+    ['35840045678', 'AX'],  // the calling code without +
+    ['018 1234567', 'AX'],  // a landline
 ];
 
 /**
