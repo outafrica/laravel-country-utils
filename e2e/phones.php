@@ -1028,6 +1028,18 @@ const MORE = [
     ['3312 345', 'QA'],  // a digit short
     ['3312 34567', 'QA'],  // a digit too many
     ['+971 50 123 4567', 'QA'],  // an Emirati mobile is not Qatari
+    ['0532 123 45 67', 'TR'],  // Turkcell
+    ['0542 123 45 67', 'TR'],  // Vodafone
+    ['0505 123 45 67', 'TR'],  // Turk Telekom
+    ['0555 123 45 67', 'TR'],  // Turk Telekom
+    ['532 123 45 67', 'TR'],  // without the 0
+    ['+90 532 123 45 67', 'TR'],
+    ['905321234567', 'TR'],  // the calling code without +
+    ['0561 123 45 67', 'TR'],  // not a mobile range
+    ['0212 123 45 67', 'TR'],  // a landline
+    ['0532 123 45 6', 'TR'],  // a digit short
+    ['0532 123 45 678', 'TR'],  // a digit too many
+    ['+30 691 234 5678', 'TR'],  // a Greek mobile is not Turkish
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
