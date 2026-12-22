@@ -1135,6 +1135,19 @@ const MORE = [
     ['01 123 456', 'LB'],  // a landline in Beirut
     ['03 123 45', 'LB'],  // a digit short
     ['71 123 4567', 'LB'],  // a digit too many
+    ['050 123 4567', 'SA'],  // STC
+    ['051 123 4567', 'SA'],  // Salam
+    ['054 123 4567', 'SA'],  // Mobily
+    ['057 123 4567', 'SA'],  // Virgin
+    ['059 123 4567', 'SA'],  // Zain
+    ['+966 55 123 4567', 'SA'],
+    ['966531234567', 'SA'],  // the calling code without +
+    ['501234567', 'SA'],  // without the trunk 0
+    ['052 123 4567', 'SA'],  // not a mobile range
+    ['0579 912345', 'SA'],  // 5799 isn't a mobile range, though 5790-5798 are
+    ['011 234 5678', 'SA'],  // a landline in Riyadh
+    ['050 123 456', 'SA'],  // a digit short
+    ['050 123 45678', 'SA'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
