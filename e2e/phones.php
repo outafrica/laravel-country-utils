@@ -1148,6 +1148,17 @@ const MORE = [
     ['011 234 5678', 'SA'],  // a landline in Riyadh
     ['050 123 456', 'SA'],  // a digit short
     ['050 123 45678', 'SA'],  // a digit too many
+    ['0930 123 456', 'SY'],  // Syriatel
+    ['0991 234 567', 'SY'],  // Syriatel
+    ['0944 123 456', 'SY'],  // MTN
+    ['0501 234 567', 'SY'],  // Rcell
+    ['+963 98 123 4567', 'SY'],
+    ['963901234567', 'SY'],  // the calling code without +
+    ['930123456', 'SY'],  // without the trunk 0
+    ['0921 234 567', 'SY'],  // not a mobile range
+    ['011 234 5678', 'SY'],  // a landline in Damascus
+    ['0930 123 45', 'SY'],  // a digit short
+    ['0930 123 4567', 'SY'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
