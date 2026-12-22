@@ -1332,6 +1332,18 @@ const MORE = [
     ['2212 3456', 'SV'],  // a landline
     ['7012 345', 'SV'],  // a digit short
     ['7012 34567', 'SV'],  // a digit too many
+    ['3012 3456', 'GT'],  // Tigo
+    ['4012 3456', 'GT'],  // Tigo
+    ['3940 1234', 'GT'],  // Telgua
+    ['5012 3456', 'GT'],  // Telgua
+    ['3400 1234', 'GT'],  // Movistar
+    ['8001 2345', 'GT'],  // Tigo, in the 800-804 mobile range
+    ['3570 1234', 'GT'],  // a mobile range Google names no carrier for
+    ['+502 3012 3456', 'GT'],
+    ['50230123456', 'GT'],  // the calling code without +
+    ['2212 3456', 'GT'],  // a landline
+    ['3012 345', 'GT'],  // a digit short
+    ['3012 34567', 'GT'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
