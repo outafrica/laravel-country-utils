@@ -1006,6 +1006,16 @@ const MORE = [
     ['079 123 456', 'JO'],  // a digit short
     ['079 123 45678', 'JO'],  // a digit too many
     ['+966 50 123 4567', 'JO'],  // a Saudi mobile is not Jordanian
+    ['059 123 4567', 'PS'],  // Palestine Cellular Communications (Jawwal)
+    ['056 987 6543', 'PS'],  // Ooredoo Group
+    ['052 123 4567', 'PS'],  // not given to a network
+    ['59 123 4567', 'PS'],  // without the 0
+    ['+970 59 123 4567', 'PS'],
+    ['970591234567', 'PS'],  // the calling code without +
+    ['02 241 2345', 'PS'],  // a landline
+    ['059 123 456', 'PS'],  // a digit short
+    ['059 123 45678', 'PS'],  // a digit too many
+    ['+972 50 123 4567', 'PS'],  // an Israeli mobile is not Palestinian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
