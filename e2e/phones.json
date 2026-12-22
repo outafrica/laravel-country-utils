@@ -32483,5 +32483,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(868) 291-1234",
+        "country": "TT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18682911234",
+        "international": "+1 868-291-1234",
+        "national": "(868) 291-1234",
+        "rfc3966": "tel:+1-868-291-1234",
+        "country_of": "TT",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(868) 491-1234",
+        "country": "TT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18684911234",
+        "international": "+1 868-491-1234",
+        "national": "(868) 491-1234",
+        "rfc3966": "tel:+1-868-491-1234",
+        "country_of": "TT",
+        "carrier": "bmobile"
+    },
+    {
+        "number": "+1 868-291-1234",
+        "country": "TT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18682911234",
+        "international": "+1 868-291-1234",
+        "national": "(868) 291-1234",
+        "rfc3966": "tel:+1-868-291-1234",
+        "country_of": "TT",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "18682911234",
+        "country": "TT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18682911234",
+        "international": "+1 868-291-1234",
+        "national": "(868) 291-1234",
+        "rfc3966": "tel:+1-868-291-1234",
+        "country_of": "TT",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(868) 221-1234",
+        "country": "TT",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+18682211234",
+        "international": "+1 868-221-1234",
+        "national": "(868) 221-1234",
+        "rfc3966": "tel:+1-868-221-1234",
+        "country_of": "TT",
+        "carrier": null
+    },
+    {
+        "number": "868291123",
+        "country": "TT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "86829112345",
+        "country": "TT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

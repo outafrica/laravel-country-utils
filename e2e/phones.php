@@ -1597,6 +1597,13 @@ const MORE = [
     ['(07) 1234567', 'CU'],  // a landline
     ['05000456', 'CU'],  // a digit short
     ['0500045675', 'CU'],  // a digit too many
+    ['(868) 291-1234', 'TT'],  // Digicel
+    ['(868) 491-1234', 'TT'],  // bmobile
+    ['+1 868-291-1234', 'TT'],
+    ['18682911234', 'TT'],  // the calling code without +
+    ['(868) 221-1234', 'TT'],  // a landline
+    ['868291123', 'TT'],  // a digit short
+    ['86829112345', 'TT'],  // a digit too many
 ];
 
 /**
