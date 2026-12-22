@@ -2215,6 +2215,14 @@ const MORE = [
     ['6913201234', 'FM'],  // the calling code without +
     ['320123', 'FM'],  // a digit short
     ['32012345', 'FM'],  // a digit too many
+    ['222 0234', 'NR'],  // NEOTEL
+    ['553 0234', 'NR'],  // Digicel
+    ['555 0234', 'NR'],  // a mobile range Google names no carrier for
+    ['+674 222 0234', 'NR'],
+    ['6742220234', 'NR'],  // the calling code without +
+    ['444 1234', 'NR'],  // a landline
+    ['222023', 'NR'],  // a digit short
+    ['22202345', 'NR'],  // a digit too many
 ];
 
 /**

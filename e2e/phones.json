@@ -39731,5 +39731,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "222 0234",
+        "country": "NR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6742220234",
+        "international": "+674 222 0234",
+        "national": "222 0234",
+        "rfc3966": "tel:+674-222-0234",
+        "country_of": "NR",
+        "carrier": "NEOTEL"
+    },
+    {
+        "number": "553 0234",
+        "country": "NR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6745530234",
+        "international": "+674 553 0234",
+        "national": "553 0234",
+        "rfc3966": "tel:+674-553-0234",
+        "country_of": "NR",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "555 0234",
+        "country": "NR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6745550234",
+        "international": "+674 555 0234",
+        "national": "555 0234",
+        "rfc3966": "tel:+674-555-0234",
+        "country_of": "NR",
+        "carrier": null
+    },
+    {
+        "number": "+674 222 0234",
+        "country": "NR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6742220234",
+        "international": "+674 222 0234",
+        "national": "222 0234",
+        "rfc3966": "tel:+674-222-0234",
+        "country_of": "NR",
+        "carrier": "NEOTEL"
+    },
+    {
+        "number": "6742220234",
+        "country": "NR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6742220234",
+        "international": "+674 222 0234",
+        "national": "222 0234",
+        "rfc3966": "tel:+674-222-0234",
+        "country_of": "NR",
+        "carrier": "NEOTEL"
+    },
+    {
+        "number": "444 1234",
+        "country": "NR",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+6744441234",
+        "international": "+674 444 1234",
+        "national": "444 1234",
+        "rfc3966": "tel:+674-444-1234",
+        "country_of": "NR",
+        "carrier": null
+    },
+    {
+        "number": "222023",
+        "country": "NR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "22202345",
+        "country": "NR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
