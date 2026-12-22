@@ -1818,6 +1818,18 @@ const MORE = [
     ['21 23 45 67', 'NO'],  // a landline
     ['4000234', 'NO'],  // a digit short
     ['400023455', 'NO'],  // a digit too many
+    ['070-003 45 67', 'SE'],  // Tele2 Sverige
+    ['070-103 45 67', 'SE'],  // SPINBOX AB
+    ['070-113 45 67', 'SE'],  // Telenor Sverige
+    ['070-133 45 67', 'SE'],  // EU Tel AB
+    ['070-193 45 67', 'SE'],  // Com Hem
+    ['070-203 45 67', 'SE'],  // TeliaSonera
+    ['070-173 45 67', 'SE'],  // a mobile range Google names no carrier for
+    ['+46 70 003 45 67', 'SE'],
+    ['46700034567', 'SE'],  // the calling code without +
+    ['08-12 34 56', 'SE'],  // a landline
+    ['070003456', 'SE'],  // a digit short
+    ['07000345675', 'SE'],  // a digit too many
 ];
 
 /**
