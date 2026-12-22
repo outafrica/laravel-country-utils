@@ -40985,5 +40985,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "043 002 345",
+        "country": "BG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35943002345",
+        "international": "+359 43 002 345",
+        "national": "043 002 345",
+        "rfc3966": "tel:+359-43-002-345",
+        "country_of": "BG",
+        "carrier": null
+    },
+    {
+        "number": "+359 43 002 345",
+        "country": "BG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35943002345",
+        "international": "+359 43 002 345",
+        "national": "043 002 345",
+        "rfc3966": "tel:+359-43-002-345",
+        "country_of": "BG",
+        "carrier": null
+    },
+    {
+        "number": "35943002345",
+        "country": "BG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35943002345",
+        "international": "+359 43 002 345",
+        "national": "043 002 345",
+        "rfc3966": "tel:+359-43-002-345",
+        "country_of": "BG",
+        "carrier": null
+    },
+    {
+        "number": "02 123 456",
+        "country": "BG",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+3592123456",
+        "international": "+359 2 123 456",
+        "national": "02 123 456",
+        "rfc3966": "tel:+359-2-123-456",
+        "country_of": "BG",
+        "carrier": null
+    },
+    {
+        "number": "04300234",
+        "country": "BG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0430023455",
+        "country": "BG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
     }
 ]

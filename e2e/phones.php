@@ -2323,6 +2323,12 @@ const MORE = [
     ['8 0152 45-09-11', 'BY'],  // a landline
     ['25501191', 'BY'],  // a digit short
     ['2550119115', 'BY'],  // a digit too many
+    ['043 002 345', 'BG'],  // Google names no carrier
+    ['+359 43 002 345', 'BG'],
+    ['35943002345', 'BG'],  // the calling code without +
+    ['02 123 456', 'BG'],  // a landline
+    ['04300234', 'BG'],  // a digit short
+    ['0430023455', 'BG'],  // a digit too many
 ];
 
 /**
