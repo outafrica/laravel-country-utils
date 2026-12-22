@@ -1556,6 +1556,17 @@ const MORE = [
     ['2821 2345', 'MO'],  // a landline
     ['6200345', 'MO'],  // a digit short
     ['620034565', 'MO'],  // a digit too many
+    ['5000 3456', 'MN'],  // Unitel
+    ['5050 3456', 'MN'],  // Mobicom
+    ['6000 3456', 'MN'],  // ONDO
+    ['6900 3456', 'MN'],  // Skytel
+    ['7200 3456', 'MN'],  // Lime
+    ['7800 3456', 'MN'],  // G-Mobile
+    ['+976 5000 3456', 'MN'],
+    ['97650003456', 'MN'],  // the calling code without +
+    ['5312 3456', 'MN'],  // a landline
+    ['5000345', 'MN'],  // a digit short
+    ['500034565', 'MN'],  // a digit too many
 ];
 
 /**
