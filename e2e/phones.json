@@ -41739,5 +41739,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "07620 123456",
+        "country": "IM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447620123456",
+        "international": "+44 7620 123456",
+        "national": "07620 123456",
+        "rfc3966": "tel:+44-7620-123456",
+        "country_of": "IM",
+        "carrier": "Manx Telecom"
+    },
+    {
+        "number": "07524 123456",
+        "country": "IM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447524123456",
+        "international": "+44 7524 123456",
+        "national": "07524 123456",
+        "rfc3966": "tel:+44-7524-123456",
+        "country_of": "IM",
+        "carrier": null
+    },
+    {
+        "number": "+44 7620 123456",
+        "country": "IM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447620123456",
+        "international": "+44 7620 123456",
+        "national": "07620 123456",
+        "rfc3966": "tel:+44-7620-123456",
+        "country_of": "IM",
+        "carrier": "Manx Telecom"
+    },
+    {
+        "number": "447620123456",
+        "country": "IM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447620123456",
+        "international": "+44 7620 123456",
+        "national": "07620 123456",
+        "rfc3966": "tel:+44-7620-123456",
+        "country_of": "IM",
+        "carrier": "Manx Telecom"
+    },
+    {
+        "number": "01624 756789",
+        "country": "IM",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+441624756789",
+        "international": "+44 1624 756789",
+        "national": "01624 756789",
+        "rfc3966": "tel:+44-1624-756789",
+        "country_of": "IM",
+        "carrier": null
+    },
+    {
+        "number": "0762012345",
+        "country": "IM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "076201234565",
+        "country": "IM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

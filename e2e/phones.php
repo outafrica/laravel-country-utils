@@ -2387,6 +2387,13 @@ const MORE = [
     ['(022) 12345', 'IE'],  // a landline
     ['083002345', 'IE'],  // a digit short
     ['08300234565', 'IE'],  // a digit too many
+    ['07620 123456', 'IM'],  // Manx Telecom
+    ['07524 123456', 'IM'],  // a mobile range Google names no carrier for
+    ['+44 7620 123456', 'IM'],
+    ['447620123456', 'IM'],  // the calling code without +
+    ['01624 756789', 'IM'],  // a landline
+    ['0762012345', 'IM'],  // a digit short
+    ['076201234565', 'IM'],  // a digit too many
 ];
 
 /**
