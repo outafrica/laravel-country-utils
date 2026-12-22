@@ -1267,6 +1267,15 @@ const MORE = [
     ['246 420 1234', 'BB'],  // a landline
     ['246 230 123', 'BB'],  // a digit short
     ['246 230 12345', 'BB'],  // a digit too many
+    ['(767) 225-1234', 'DM'],  // Cable & Wireless
+    ['767 615 1234', 'DM'],  // Digicel
+    ['767 701 1234', 'DM'],  // a mobile range Google names no carrier for
+    ['+1 767 275 1234', 'DM'],
+    ['17673151234', 'DM'],  // the calling code without +
+    ['1 767 225 1234', 'DM'],  // with the trunk 1
+    ['767 448 1234', 'DM'],  // a landline
+    ['767 225 123', 'DM'],  // a digit short
+    ['767 225 12345', 'DM'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
