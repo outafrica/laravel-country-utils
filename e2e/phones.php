@@ -1501,6 +1501,13 @@ const MORE = [
     ['8 (301) 123-45-67', 'RU'],  // a landline
     ['900045678', 'RU'],  // a digit short
     ['90004567895', 'RU'],  // a digit too many
+    ['067 202 3456', 'AL'],  // One
+    ['069 002 3456', 'AL'],  // Vodafone
+    ['+355 67 202 3456', 'AL'],
+    ['355672023456', 'AL'],  // the calling code without +
+    ['022 345 678', 'AL'],  // a landline
+    ['067202345', 'AL'],  // a digit short
+    ['06720234565', 'AL'],  // a digit too many
 ];
 
 /**

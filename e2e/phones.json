@@ -31361,5 +31361,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "067 202 3456",
+        "country": "AL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+355672023456",
+        "international": "+355 67 202 3456",
+        "national": "067 202 3456",
+        "rfc3966": "tel:+355-67-202-3456",
+        "country_of": "AL",
+        "carrier": "One"
+    },
+    {
+        "number": "069 002 3456",
+        "country": "AL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+355690023456",
+        "international": "+355 69 002 3456",
+        "national": "069 002 3456",
+        "rfc3966": "tel:+355-69-002-3456",
+        "country_of": "AL",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "+355 67 202 3456",
+        "country": "AL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+355672023456",
+        "international": "+355 67 202 3456",
+        "national": "067 202 3456",
+        "rfc3966": "tel:+355-67-202-3456",
+        "country_of": "AL",
+        "carrier": "One"
+    },
+    {
+        "number": "355672023456",
+        "country": "AL",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+355672023456",
+        "international": "+355 67 202 3456",
+        "national": "067 202 3456",
+        "rfc3966": "tel:+355-67-202-3456",
+        "country_of": "AL",
+        "carrier": "One"
+    },
+    {
+        "number": "022 345 678",
+        "country": "AL",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+35522345678",
+        "international": "+355 22 345 678",
+        "national": "022 345 678",
+        "rfc3966": "tel:+355-22-345-678",
+        "country_of": "AL",
+        "carrier": null
+    },
+    {
+        "number": "067202345",
+        "country": "AL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06720234565",
+        "country": "AL",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
