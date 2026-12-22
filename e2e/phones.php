@@ -1515,6 +1515,16 @@ const MORE = [
     ['22 21 23 45', 'TG'],  // a landline
     ['7000234', 'TG'],  // a digit short
     ['700023455', 'TG'],  // a digit too many
+    ['0111 03 45 67', 'MW'],  // Malawi Telecom-munications Ltd (MTL)
+    ['0210 03 45 67', 'MW'],  // Zero2
+    ['0310 03 45 67', 'MW'],  // TNM
+    ['0770 03 45 67', 'MW'],  // Globally Advanced Integrated Networks Ltd
+    ['0980 03 45 67', 'MW'],  // Airtel
+    ['+265 111 03 45 67', 'MW'],
+    ['265111034567', 'MW'],  // the calling code without +
+    ['01 234 567', 'MW'],  // a landline
+    ['011103456', 'MW'],  // a digit short
+    ['01110345675', 'MW'],  // a digit too many
 ];
 
 /**

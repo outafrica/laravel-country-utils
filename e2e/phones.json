@@ -31519,5 +31519,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0111 03 45 67",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265111034567",
+        "international": "+265 111 03 45 67",
+        "national": "0111 03 45 67",
+        "rfc3966": "tel:+265-111-03-45-67",
+        "country_of": "MW",
+        "carrier": "Malawi Telecom-munications Ltd (MTL)"
+    },
+    {
+        "number": "0210 03 45 67",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265210034567",
+        "international": "+265 210 03 45 67",
+        "national": "0210 03 45 67",
+        "rfc3966": "tel:+265-210-03-45-67",
+        "country_of": "MW",
+        "carrier": "Zero2"
+    },
+    {
+        "number": "0310 03 45 67",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265310034567",
+        "international": "+265 310 03 45 67",
+        "national": "0310 03 45 67",
+        "rfc3966": "tel:+265-310-03-45-67",
+        "country_of": "MW",
+        "carrier": "TNM"
+    },
+    {
+        "number": "0770 03 45 67",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265770034567",
+        "international": "+265 770 03 45 67",
+        "national": "0770 03 45 67",
+        "rfc3966": "tel:+265-770-03-45-67",
+        "country_of": "MW",
+        "carrier": "Globally Advanced Integrated Networks Ltd"
+    },
+    {
+        "number": "0980 03 45 67",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265980034567",
+        "international": "+265 980 03 45 67",
+        "national": "0980 03 45 67",
+        "rfc3966": "tel:+265-980-03-45-67",
+        "country_of": "MW",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "+265 111 03 45 67",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265111034567",
+        "international": "+265 111 03 45 67",
+        "national": "0111 03 45 67",
+        "rfc3966": "tel:+265-111-03-45-67",
+        "country_of": "MW",
+        "carrier": "Malawi Telecom-munications Ltd (MTL)"
+    },
+    {
+        "number": "265111034567",
+        "country": "MW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+265111034567",
+        "international": "+265 111 03 45 67",
+        "national": "0111 03 45 67",
+        "rfc3966": "tel:+265-111-03-45-67",
+        "country_of": "MW",
+        "carrier": "Malawi Telecom-munications Ltd (MTL)"
+    },
+    {
+        "number": "01 234 567",
+        "country": "MW",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+2651234567",
+        "international": "+265 1 234 567",
+        "national": "01 234 567",
+        "rfc3966": "tel:+265-1-234-567",
+        "country_of": "MW",
+        "carrier": null
+    },
+    {
+        "number": "011103456",
+        "country": "MW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "01110345675",
+        "country": "MW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
