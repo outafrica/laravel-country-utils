@@ -32417,5 +32417,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "05 0004567",
+        "country": "CU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5350004567",
+        "international": "+53 5 0004567",
+        "national": "05 0004567",
+        "rfc3966": "tel:+53-5-0004567",
+        "country_of": "CU",
+        "carrier": "etecsa"
+    },
+    {
+        "number": "+53 5 0004567",
+        "country": "CU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5350004567",
+        "international": "+53 5 0004567",
+        "national": "05 0004567",
+        "rfc3966": "tel:+53-5-0004567",
+        "country_of": "CU",
+        "carrier": "etecsa"
+    },
+    {
+        "number": "5350004567",
+        "country": "CU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5350004567",
+        "international": "+53 5 0004567",
+        "national": "05 0004567",
+        "rfc3966": "tel:+53-5-0004567",
+        "country_of": "CU",
+        "carrier": "etecsa"
+    },
+    {
+        "number": "(07) 1234567",
+        "country": "CU",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+5371234567",
+        "international": "+53 7 1234567",
+        "national": "(07) 1234567",
+        "rfc3966": "tel:+53-7-1234567",
+        "country_of": "CU",
+        "carrier": null
+    },
+    {
+        "number": "05000456",
+        "country": "CU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0500045675",
+        "country": "CU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

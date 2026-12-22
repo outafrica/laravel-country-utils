@@ -1591,6 +1591,12 @@ const MORE = [
     ['(242) 345-6789', 'BS'],  // a landline
     ['242359123', 'BS'],  // a digit short
     ['24235912345', 'BS'],  // a digit too many
+    ['05 0004567', 'CU'],  // etecsa
+    ['+53 5 0004567', 'CU'],
+    ['5350004567', 'CU'],  // the calling code without +
+    ['(07) 1234567', 'CU'],  // a landline
+    ['05000456', 'CU'],  // a digit short
+    ['0500045675', 'CU'],  // a digit too many
 ];
 
 /**
