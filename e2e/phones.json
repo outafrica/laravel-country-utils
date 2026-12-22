@@ -32562,5 +32562,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "6000-4567",
+        "country": "PA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50760004567",
+        "international": "+507 6000-4567",
+        "national": "6000-4567",
+        "rfc3966": "tel:+507-6000-4567",
+        "country_of": "PA",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "6160-4567",
+        "country": "PA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50761604567",
+        "international": "+507 6160-4567",
+        "national": "6160-4567",
+        "rfc3966": "tel:+507-6160-4567",
+        "country_of": "PA",
+        "carrier": "Telefónica Móviles"
+    },
+    {
+        "number": "6170-4567",
+        "country": "PA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50761704567",
+        "international": "+507 6170-4567",
+        "national": "6170-4567",
+        "rfc3966": "tel:+507-6170-4567",
+        "country_of": "PA",
+        "carrier": "Claro"
+    },
+    {
+        "number": "6330-4567",
+        "country": "PA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50763304567",
+        "international": "+507 6330-4567",
+        "national": "6330-4567",
+        "rfc3966": "tel:+507-6330-4567",
+        "country_of": "PA",
+        "carrier": "Cable & Wireless"
+    },
+    {
+        "number": "+507 6000-4567",
+        "country": "PA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50760004567",
+        "international": "+507 6000-4567",
+        "national": "6000-4567",
+        "rfc3966": "tel:+507-6000-4567",
+        "country_of": "PA",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "50760004567",
+        "country": "PA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50760004567",
+        "international": "+507 6000-4567",
+        "national": "6000-4567",
+        "rfc3966": "tel:+507-6000-4567",
+        "country_of": "PA",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "200-1234",
+        "country": "PA",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+5072001234",
+        "international": "+507 200-1234",
+        "national": "200-1234",
+        "rfc3966": "tel:+507-200-1234",
+        "country_of": "PA",
+        "carrier": null
+    },
+    {
+        "number": "6000456",
+        "country": "PA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "600045675",
+        "country": "PA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

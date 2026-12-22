@@ -1604,6 +1604,15 @@ const MORE = [
     ['(868) 221-1234', 'TT'],  // a landline
     ['868291123', 'TT'],  // a digit short
     ['86829112345', 'TT'],  // a digit too many
+    ['6000-4567', 'PA'],  // Digicel
+    ['6160-4567', 'PA'],  // Telefónica Móviles
+    ['6170-4567', 'PA'],  // Claro
+    ['6330-4567', 'PA'],  // Cable & Wireless
+    ['+507 6000-4567', 'PA'],
+    ['50760004567', 'PA'],  // the calling code without +
+    ['200-1234', 'PA'],  // a landline
+    ['6000456', 'PA'],  // a digit short
+    ['600045675', 'PA'],  // a digit too many
 ];
 
 /**
