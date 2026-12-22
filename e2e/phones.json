@@ -35236,5 +35236,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "300 345",
+        "country": "AD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+376300345",
+        "international": "+376 300 345",
+        "national": "300 345",
+        "rfc3966": "tel:+376-300-345",
+        "country_of": "AD",
+        "carrier": "Andorra Telecom"
+    },
+    {
+        "number": "+376 300 345",
+        "country": "AD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+376300345",
+        "international": "+376 300 345",
+        "national": "300 345",
+        "rfc3966": "tel:+376-300-345",
+        "country_of": "AD",
+        "carrier": "Andorra Telecom"
+    },
+    {
+        "number": "376300345",
+        "country": "AD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+376300345",
+        "international": "+376 300 345",
+        "national": "300 345",
+        "rfc3966": "tel:+376-300-345",
+        "country_of": "AD",
+        "carrier": "Andorra Telecom"
+    },
+    {
+        "number": "712 345",
+        "country": "AD",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+376712345",
+        "international": "+376 712 345",
+        "national": "712 345",
+        "rfc3966": "tel:+376-712-345",
+        "country_of": "AD",
+        "carrier": null
+    },
+    {
+        "number": "30034",
+        "country": "AD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "3003455",
+        "country": "AD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

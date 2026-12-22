@@ -1830,6 +1830,12 @@ const MORE = [
     ['08-12 34 56', 'SE'],  // a landline
     ['070003456', 'SE'],  // a digit short
     ['07000345675', 'SE'],  // a digit too many
+    ['300 345', 'AD'],  // Andorra Telecom
+    ['+376 300 345', 'AD'],
+    ['376300345', 'AD'],  // the calling code without +
+    ['712 345', 'AD'],  // a landline
+    ['30034', 'AD'],  // a digit short
+    ['3003455', 'AD'],  // a digit too many
 ];
 
 /**
