@@ -1845,6 +1845,18 @@ const MORE = [
     ['38598034567', 'HR'],  // the calling code without +
     ['01 2345 678', 'HR'],  // a landline
     ['09803456', 'HR'],  // a digit short
+    ['690 034 5678', 'GR'],  // BWS
+    ['690 634 5678', 'GR'],  // Nova
+    ['691 234 5678', 'GR'],  // M-STAT
+    ['694 034 5678', 'GR'],  // Vodafone
+    ['695 434 5678', 'GR'],  // OTE
+    ['697 034 5678', 'GR'],  // Cosmote
+    ['685 034 5678', 'GR'],  // a mobile range Google names no carrier for
+    ['+30 690 034 5678', 'GR'],
+    ['306900345678', 'GR'],  // the calling code without +
+    ['21 2345 6789', 'GR'],  // a landline
+    ['690034567', 'GR'],  // a digit short
+    ['69003456785', 'GR'],  // a digit too many
 ];
 
 /**
