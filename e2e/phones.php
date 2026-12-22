@@ -1320,6 +1320,18 @@ const MORE = [
     ['822 1234', 'BZ'],  // a landline
     ['600 123', 'BZ'],  // a digit short
     ['600 12345', 'BZ'],  // a digit too many
+    ['7012 3456', 'SV'],  // Claro
+    ['6012 3456', 'SV'],  // Tigo
+    ['5005 1234', 'SV'],  // Digicel
+    ['6080 1234', 'SV'],  // Movistar
+    ['6320 1234', 'SV'],  // SIGET
+    ['7980 1234', 'SV'],  // Intelfon
+    ['6060 1234', 'SV'],  // a mobile range Google names no carrier for
+    ['+503 7123 4567', 'SV'],
+    ['50370123456', 'SV'],  // the calling code without +
+    ['2212 3456', 'SV'],  // a landline
+    ['7012 345', 'SV'],  // a digit short
+    ['7012 34567', 'SV'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
