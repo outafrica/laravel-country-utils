@@ -1613,6 +1613,18 @@ const MORE = [
     ['200-1234', 'PA'],  // a landline
     ['6000456', 'PA'],  // a digit short
     ['600045675', 'PA'],  // a digit too many
+    ['(2) 2203 4567', 'CL'],  // Compania De Telecomunicaciones De Chile S.A.
+    ['(2) 2243 4567', 'CL'],  // Gtd Manquehue S.A.
+    ['(2) 2253 4567', 'CL'],  // Complejo Manufacturero De Equipos Telefonicos S.A.C.I.
+    ['(2) 2303 4567', 'CL'],  // Entel
+    ['(2) 2313 4567', 'CL'],  // Vtr Banda Ancha (Chile) S.A.
+    ['(2) 2383 4567', 'CL'],  // Gtd Telesat S.A.
+    ['(2) 2003 4567', 'CL'],  // a mobile range Google names no carrier for
+    ['+56 2 2203 4567', 'CL'],
+    ['56222034567', 'CL'],  // the calling code without +
+    ['600 123 456', 'CL'],  // a landline
+    ['22203456', 'CL'],  // a digit short
+    ['2220345675', 'CL'],  // a digit too many
 ];
 
 /**
