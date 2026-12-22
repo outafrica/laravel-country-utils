@@ -2223,6 +2223,11 @@ const MORE = [
     ['444 1234', 'NR'],  // a landline
     ['222023', 'NR'],  // a digit short
     ['22202345', 'NR'],  // a digit too many
+    ['(670) 234-5678', 'MP'],  // Google names no carrier; a mobile or landline range
+    ['+1 670-234-5678', 'MP'],
+    ['16702345678', 'MP'],  // the calling code without +
+    ['670234567', 'MP'],  // a digit short
+    ['67023456785', 'MP'],  // a digit too many
 ];
 
 /**

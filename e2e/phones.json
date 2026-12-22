@@ -39823,5 +39823,58 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(670) 234-5678",
+        "country": "MP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16702345678",
+        "international": "+1 670-234-5678",
+        "national": "(670) 234-5678",
+        "rfc3966": "tel:+1-670-234-5678",
+        "country_of": "MP",
+        "carrier": null
+    },
+    {
+        "number": "+1 670-234-5678",
+        "country": "MP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16702345678",
+        "international": "+1 670-234-5678",
+        "national": "(670) 234-5678",
+        "rfc3966": "tel:+1-670-234-5678",
+        "country_of": "MP",
+        "carrier": null
+    },
+    {
+        "number": "16702345678",
+        "country": "MP",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16702345678",
+        "international": "+1 670-234-5678",
+        "national": "(670) 234-5678",
+        "rfc3966": "tel:+1-670-234-5678",
+        "country_of": "MP",
+        "carrier": null
+    },
+    {
+        "number": "670234567",
+        "country": "MP",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "67023456785",
+        "country": "MP",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
