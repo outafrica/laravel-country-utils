@@ -2257,6 +2257,11 @@ const MORE = [
     ['7012', 'NU'],  // a landline
     ['888101', 'NU'],  // a digit short
     ['88810125', 'NU'],  // a digit too many
+    ['7290', 'TK'],  // Teletok telecommunications
+    ['+690 7290', 'TK'],
+    ['6907290', 'TK'],  // the calling code without +
+    ['3101', 'TK'],  // a landline
+    ['729', 'TK'],  // a digit short
 ];
 
 /**

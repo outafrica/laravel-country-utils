@@ -40205,5 +40205,64 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "7290",
+        "country": "TK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6907290",
+        "international": "+690 7290",
+        "national": "7290",
+        "rfc3966": "tel:+690-7290",
+        "country_of": "TK",
+        "carrier": "Teletok telecommunications"
+    },
+    {
+        "number": "+690 7290",
+        "country": "TK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6907290",
+        "international": "+690 7290",
+        "national": "7290",
+        "rfc3966": "tel:+690-7290",
+        "country_of": "TK",
+        "carrier": "Teletok telecommunications"
+    },
+    {
+        "number": "6907290",
+        "country": "TK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6907290",
+        "international": "+690 7290",
+        "national": "7290",
+        "rfc3966": "tel:+690-7290",
+        "country_of": "TK",
+        "carrier": "Teletok telecommunications"
+    },
+    {
+        "number": "3101",
+        "country": "TK",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+6903101",
+        "international": "+690 3101",
+        "national": "3101",
+        "rfc3966": "tel:+690-3101",
+        "country_of": "TK",
+        "carrier": null
+    },
+    {
+        "number": "729",
+        "country": "TK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
