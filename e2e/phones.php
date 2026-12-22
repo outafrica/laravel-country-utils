@@ -902,6 +902,21 @@ const MORE = [
     ['09 4212 3456', 'MM'],  // an MPT range, a digit short
     ['09 1234 5678', 'MM'],  // a range no one has
     ['+66 81 234 5678', 'MM'],  // a Thai mobile is not from Myanmar
+    ['0917 123 4567', 'PH'],  // Globe
+    ['0918 123 4567', 'PH'],  // Smart
+    ['0991 123 4567', 'PH'],  // Dito
+    ['0895 123 4567', 'PH'],  // Dito, a number starting 08
+    ['0973 123 4567', 'PH'],  // a mobile range with no network named
+    ['917 123 4567', 'PH'],  // without the 0
+    ['+63 917 123 4567', 'PH'],
+    ['639171234567', 'PH'],  // the calling code without +
+    ['02 8123 4567', 'PH'],  // a landline in Metro Manila
+    ['032 234 5678', 'PH'],  // a landline in Cebu
+    ['1800 1234 5678', 'PH'],  // a toll-free number
+    ['0917 123 456', 'PH'],  // a digit short
+    ['0917 123 45678', 'PH'],  // a digit too many
+    ['0900 123 4567', 'PH'],  // a range no one has
+    ['+65 9123 4567', 'PH'],  // a Singaporean mobile is not Philippine
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
