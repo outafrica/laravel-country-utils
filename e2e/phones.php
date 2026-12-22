@@ -2157,6 +2157,16 @@ const MORE = [
     ['31234', 'FK'],  // a landline
     ['5023', 'FK'],  // a digit short
     ['502345', 'FK'],  // a digit too many
+    ['0694 00 12 34', 'GF'],  // SFR
+    ['0694 20 12 34', 'GF'],  // Orange
+    ['0694 90 12 34', 'GF'],  // Digicel
+    ['0709 30 12 34', 'GF'],  // Free Caraibe
+    ['0694 10 12 34', 'GF'],  // a mobile range Google names no carrier for
+    ['+594 694 00 12 34', 'GF'],
+    ['594694001234', 'GF'],  // the calling code without +
+    ['0594 10 12 34', 'GF'],  // a landline
+    ['069400123', 'GF'],  // a digit short
+    ['06940012345', 'GF'],  // a digit too many
 ];
 
 /**

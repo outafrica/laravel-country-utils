@@ -39073,5 +39073,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0694 00 12 34",
+        "country": "GF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+594694001234",
+        "international": "+594 694 00 12 34",
+        "national": "0694 00 12 34",
+        "rfc3966": "tel:+594-694-00-12-34",
+        "country_of": "GF",
+        "carrier": "SFR"
+    },
+    {
+        "number": "0694 20 12 34",
+        "country": "GF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+594694201234",
+        "international": "+594 694 20 12 34",
+        "national": "0694 20 12 34",
+        "rfc3966": "tel:+594-694-20-12-34",
+        "country_of": "GF",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0694 90 12 34",
+        "country": "GF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+594694901234",
+        "international": "+594 694 90 12 34",
+        "national": "0694 90 12 34",
+        "rfc3966": "tel:+594-694-90-12-34",
+        "country_of": "GF",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "0709 30 12 34",
+        "country": "GF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+594709301234",
+        "international": "+594 709 30 12 34",
+        "national": "0709 30 12 34",
+        "rfc3966": "tel:+594-709-30-12-34",
+        "country_of": "GF",
+        "carrier": "Free Caraibe"
+    },
+    {
+        "number": "0694 10 12 34",
+        "country": "GF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+594694101234",
+        "international": "+594 694 10 12 34",
+        "national": "0694 10 12 34",
+        "rfc3966": "tel:+594-694-10-12-34",
+        "country_of": "GF",
+        "carrier": null
+    },
+    {
+        "number": "+594 694 00 12 34",
+        "country": "GF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+594694001234",
+        "international": "+594 694 00 12 34",
+        "national": "0694 00 12 34",
+        "rfc3966": "tel:+594-694-00-12-34",
+        "country_of": "GF",
+        "carrier": "SFR"
+    },
+    {
+        "number": "594694001234",
+        "country": "GF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+594694001234",
+        "international": "+594 694 00 12 34",
+        "national": "0694 00 12 34",
+        "rfc3966": "tel:+594-694-00-12-34",
+        "country_of": "GF",
+        "carrier": "SFR"
+    },
+    {
+        "number": "0594 10 12 34",
+        "country": "GF",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+594594101234",
+        "international": "+594 594 10 12 34",
+        "national": "0594 10 12 34",
+        "rfc3966": "tel:+594-594-10-12-34",
+        "country_of": "GF",
+        "carrier": null
+    },
+    {
+        "number": "069400123",
+        "country": "GF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06940012345",
+        "country": "GF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
