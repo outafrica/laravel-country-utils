@@ -1705,6 +1705,11 @@ const MORE = [
     ['0212-1234567', 'VE'],  // a landline
     ['0412023456', 'VE'],  // a digit short
     ['041202345675', 'VE'],  // a digit too many
+    ['(204) 234-5678', 'CA'],  // Google names no carrier; a mobile or landline range
+    ['+1 204-234-5678', 'CA'],
+    ['12042345678', 'CA'],  // the calling code without +
+    ['204234567', 'CA'],  // a digit short
+    ['20423456785', 'CA'],  // a digit too many
 ];
 
 /**

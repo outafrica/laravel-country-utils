@@ -33743,5 +33743,58 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(204) 234-5678",
+        "country": "CA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12042345678",
+        "international": "+1 204-234-5678",
+        "national": "(204) 234-5678",
+        "rfc3966": "tel:+1-204-234-5678",
+        "country_of": "CA",
+        "carrier": null
+    },
+    {
+        "number": "+1 204-234-5678",
+        "country": "CA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12042345678",
+        "international": "+1 204-234-5678",
+        "national": "(204) 234-5678",
+        "rfc3966": "tel:+1-204-234-5678",
+        "country_of": "CA",
+        "carrier": null
+    },
+    {
+        "number": "12042345678",
+        "country": "CA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12042345678",
+        "international": "+1 204-234-5678",
+        "national": "(204) 234-5678",
+        "rfc3966": "tel:+1-204-234-5678",
+        "country_of": "CA",
+        "carrier": null
+    },
+    {
+        "number": "204234567",
+        "country": "CA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "20423456785",
+        "country": "CA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
