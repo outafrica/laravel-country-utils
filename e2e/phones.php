@@ -866,6 +866,25 @@ const MORE = [
     ['020 5512 34567', 'LA'],  // a digit too many
     ['030 5123 4567', 'LA'],  // a digit too many
     ['+66 81 234 5678', 'LA'],  // a Thai mobile is not Lao
+    ['012-345 6789', 'MY'],  // Maxis
+    ['013-345 6789', 'MY'],  // Celcom
+    ['014-345 6789', 'MY'],  // DiGi
+    ['018-345 6789', 'MY'],  // YTL
+    ['018-901 2345', 'MY'],  // U Mobile
+    ['011-1234 5678', 'MY'],  // Maxis, a longer number
+    ['011-5678 1234', 'MY'],  // XOX
+    ['12-345 6789', 'MY'],  // without the 0
+    ['+60 12-345 6789', 'MY'],
+    ['60123456789', 'MY'],  // the calling code without +
+    ['015-4600 1234', 'MY'],  // an internet phone number, not a mobile
+    ['015-345 6789', 'MY'],  // a range no one has yet
+    ['03-2345 6789', 'MY'],  // a landline in Kuala Lumpur
+    ['1800 88 1234', 'MY'],  // a toll-free number
+    ['012-345 678', 'MY'],  // a digit short
+    ['012-345 67890', 'MY'],  // a digit too many, as long as a number starting 011
+    ['011-1234 567', 'MY'],  // a digit short
+    ['011-1234 56789', 'MY'],  // a digit too many
+    ['+65 9123 4567', 'MY'],  // a Singaporean mobile is not Malaysian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
