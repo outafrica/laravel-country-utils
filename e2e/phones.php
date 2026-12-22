@@ -2522,6 +2522,13 @@ const MORE = [
     ['02 201 2345', 'MK'],  // a landline
     ['07000567', 'MK'],  // a digit short
     ['0700056785', 'MK'],  // a digit too many
+    ['61 00 12 12', 'SM'],  // TELENET
+    ['66 00 12 12', 'SM'],  // Telecom Italia San Marino
+    ['+378 61 00 12 12', 'SM'],
+    ['37861001212', 'SM'],  // the calling code without +
+    ['0549 886377', 'SM'],  // a landline
+    ['6100121', 'SM'],  // a digit short
+    ['610012125', 'SM'],  // a digit too many
 ];
 
 /**

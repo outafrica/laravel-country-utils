@@ -43338,5 +43338,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "61 00 12 12",
+        "country": "SM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37861001212",
+        "international": "+378 61 00 12 12",
+        "national": "61 00 12 12",
+        "rfc3966": "tel:+378-61-00-12-12",
+        "country_of": "SM",
+        "carrier": "TELENET"
+    },
+    {
+        "number": "66 00 12 12",
+        "country": "SM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37866001212",
+        "international": "+378 66 00 12 12",
+        "national": "66 00 12 12",
+        "rfc3966": "tel:+378-66-00-12-12",
+        "country_of": "SM",
+        "carrier": "Telecom Italia San Marino"
+    },
+    {
+        "number": "+378 61 00 12 12",
+        "country": "SM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37861001212",
+        "international": "+378 61 00 12 12",
+        "national": "61 00 12 12",
+        "rfc3966": "tel:+378-61-00-12-12",
+        "country_of": "SM",
+        "carrier": "TELENET"
+    },
+    {
+        "number": "37861001212",
+        "country": "SM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37861001212",
+        "international": "+378 61 00 12 12",
+        "national": "61 00 12 12",
+        "rfc3966": "tel:+378-61-00-12-12",
+        "country_of": "SM",
+        "carrier": "TELENET"
+    },
+    {
+        "number": "0549 886377",
+        "country": "SM",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+3780549886377",
+        "international": "+378 0549 886377",
+        "national": "0549 886377",
+        "rfc3966": "tel:+378-0549-886377",
+        "country_of": "SM",
+        "carrier": null
+    },
+    {
+        "number": "6100121",
+        "country": "SM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "610012125",
+        "country": "SM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
