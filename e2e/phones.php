@@ -2132,6 +2132,14 @@ const MORE = [
     ['(721) 542-5678', 'SX'],  // a landline
     ['721520567', 'SX'],  // a digit short
     ['72152056785', 'SX'],  // a digit too many
+    ['(649) 231-1234', 'TC'],  // C&W
+    ['(649) 331-1234', 'TC'],  // Digicel
+    ['(649) 431-1234', 'TC'],  // Islandcom
+    ['+1 649-231-1234', 'TC'],
+    ['16492311234', 'TC'],  // the calling code without +
+    ['(649) 712-1234', 'TC'],  // a landline
+    ['649231123', 'TC'],  // a digit short
+    ['64923112345', 'TC'],  // a digit too many
 ];
 
 /**

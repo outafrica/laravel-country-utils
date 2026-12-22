@@ -38796,5 +38796,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(649) 231-1234",
+        "country": "TC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16492311234",
+        "international": "+1 649-231-1234",
+        "national": "(649) 231-1234",
+        "rfc3966": "tel:+1-649-231-1234",
+        "country_of": "TC",
+        "carrier": "C&W"
+    },
+    {
+        "number": "(649) 331-1234",
+        "country": "TC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16493311234",
+        "international": "+1 649-331-1234",
+        "national": "(649) 331-1234",
+        "rfc3966": "tel:+1-649-331-1234",
+        "country_of": "TC",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(649) 431-1234",
+        "country": "TC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16494311234",
+        "international": "+1 649-431-1234",
+        "national": "(649) 431-1234",
+        "rfc3966": "tel:+1-649-431-1234",
+        "country_of": "TC",
+        "carrier": "Islandcom"
+    },
+    {
+        "number": "+1 649-231-1234",
+        "country": "TC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16492311234",
+        "international": "+1 649-231-1234",
+        "national": "(649) 231-1234",
+        "rfc3966": "tel:+1-649-231-1234",
+        "country_of": "TC",
+        "carrier": "C&W"
+    },
+    {
+        "number": "16492311234",
+        "country": "TC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16492311234",
+        "international": "+1 649-231-1234",
+        "national": "(649) 231-1234",
+        "rfc3966": "tel:+1-649-231-1234",
+        "country_of": "TC",
+        "carrier": "C&W"
+    },
+    {
+        "number": "(649) 712-1234",
+        "country": "TC",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+16497121234",
+        "international": "+1 649-712-1234",
+        "national": "(649) 712-1234",
+        "rfc3966": "tel:+1-649-712-1234",
+        "country_of": "TC",
+        "carrier": null
+    },
+    {
+        "number": "649231123",
+        "country": "TC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "64923112345",
+        "country": "TC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
