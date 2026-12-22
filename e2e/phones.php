@@ -1184,6 +1184,20 @@ const MORE = [
     ['1712 3456', 'BH'],  // a landline in Manama
     ['3212 345', 'BH'],  // a digit short
     ['3212 34567', 'BH'],  // a digit too many
+    ['050 234 5678', 'IL'],  // Pelephone
+    ['052 234 5678', 'IL'],  // Cellcom
+    ['053 234 5678', 'IL'],  // Hot Mobile
+    ['054 234 5678', 'IL'],  // Orange
+    ['055 234 5678', 'IL'],  // Home Cellular
+    ['056 234 5678', 'IL'],  // Ooredoo
+    ['058 434 5678', 'IL'],  // Golan Telecom
+    ['+972 50 234 5678', 'IL'],
+    ['972522345678', 'IL'],  // the calling code without +
+    ['502345678', 'IL'],  // without the trunk 0
+    ['058 234 5678', 'IL'],  // 0582 isn't a mobile range, though 0583-0587 are
+    ['02 123 4567', 'IL'],  // a landline in Jerusalem
+    ['050 234 567', 'IL'],  // a digit short
+    ['050 234 56789', 'IL'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
