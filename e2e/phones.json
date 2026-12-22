@@ -38388,5 +38388,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(869) 665-2917",
+        "country": "KN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18696652917",
+        "international": "+1 869-665-2917",
+        "national": "(869) 665-2917",
+        "rfc3966": "tel:+1-869-665-2917",
+        "country_of": "KN",
+        "carrier": "Cable & Wireless"
+    },
+    {
+        "number": "(869) 765-2917",
+        "country": "KN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18697652917",
+        "international": "+1 869-765-2917",
+        "national": "(869) 765-2917",
+        "rfc3966": "tel:+1-869-765-2917",
+        "country_of": "KN",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "+1 869-665-2917",
+        "country": "KN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18696652917",
+        "international": "+1 869-665-2917",
+        "national": "(869) 665-2917",
+        "rfc3966": "tel:+1-869-665-2917",
+        "country_of": "KN",
+        "carrier": "Cable & Wireless"
+    },
+    {
+        "number": "18696652917",
+        "country": "KN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+18696652917",
+        "international": "+1 869-665-2917",
+        "national": "(869) 665-2917",
+        "rfc3966": "tel:+1-869-665-2917",
+        "country_of": "KN",
+        "carrier": "Cable & Wireless"
+    },
+    {
+        "number": "(869) 236-1234",
+        "country": "KN",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+18692361234",
+        "international": "+1 869-236-1234",
+        "national": "(869) 236-1234",
+        "rfc3966": "tel:+1-869-236-1234",
+        "country_of": "KN",
+        "carrier": null
+    },
+    {
+        "number": "869665291",
+        "country": "KN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "86966529175",
+        "country": "KN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

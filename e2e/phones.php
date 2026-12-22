@@ -2096,6 +2096,13 @@ const MORE = [
     ['0590 27 12 34', 'BL'],  // a landline
     ['069000123', 'BL'],  // a digit short
     ['06900012345', 'BL'],  // a digit too many
+    ['(869) 665-2917', 'KN'],  // Cable & Wireless
+    ['(869) 765-2917', 'KN'],  // Digicel
+    ['+1 869-665-2917', 'KN'],
+    ['18696652917', 'KN'],  // the calling code without +
+    ['(869) 236-1234', 'KN'],  // a landline
+    ['869665291', 'KN'],  // a digit short
+    ['86966529175', 'KN'],  // a digit too many
 ];
 
 /**
