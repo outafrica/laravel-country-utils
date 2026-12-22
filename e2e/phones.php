@@ -1172,6 +1172,18 @@ const MORE = [
     ['71 123 45 67', 'UZ'],  // a landline in Tashkent
     ['90 123 45 6', 'UZ'],  // a digit short
     ['90 123 45 678', 'UZ'],  // a digit too many
+    ['3212 3456', 'BH'],  // Batelco
+    ['3312 3456', 'BH'],  // STC
+    ['3612 3456', 'BH'],  // zain BH
+    ['6630 1234', 'BH'],  // zain BH
+    ['3012 3456', 'BH'],  // Telecommunications Regulatory Authority
+    ['+973 3912 3456', 'BH'],
+    ['97335123456', 'BH'],  // the calling code without +
+    ['0 3212 3456', 'BH'],  // a 0 in front: Bahrain has no trunk prefix
+    ['3861 2345', 'BH'],  // 386 isn't a mobile range, though 380-385 and 387-389 are
+    ['1712 3456', 'BH'],  // a landline in Manama
+    ['3212 345', 'BH'],  // a digit short
+    ['3212 34567', 'BH'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 

@@ -27554,6 +27554,138 @@
         "mobile_length": false
     },
     {
+        "number": "3212 3456",
+        "country": "BH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97332123456",
+        "international": "+973 3212 3456",
+        "national": "3212 3456",
+        "rfc3966": "tel:+973-3212-3456",
+        "country_of": "BH",
+        "carrier": "Batelco"
+    },
+    {
+        "number": "3312 3456",
+        "country": "BH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97333123456",
+        "international": "+973 3312 3456",
+        "national": "3312 3456",
+        "rfc3966": "tel:+973-3312-3456",
+        "country_of": "BH",
+        "carrier": "STC"
+    },
+    {
+        "number": "3612 3456",
+        "country": "BH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97336123456",
+        "international": "+973 3612 3456",
+        "national": "3612 3456",
+        "rfc3966": "tel:+973-3612-3456",
+        "country_of": "BH",
+        "carrier": "zain BH"
+    },
+    {
+        "number": "6630 1234",
+        "country": "BH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97366301234",
+        "international": "+973 6630 1234",
+        "national": "6630 1234",
+        "rfc3966": "tel:+973-6630-1234",
+        "country_of": "BH",
+        "carrier": "zain BH"
+    },
+    {
+        "number": "3012 3456",
+        "country": "BH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97330123456",
+        "international": "+973 3012 3456",
+        "national": "3012 3456",
+        "rfc3966": "tel:+973-3012-3456",
+        "country_of": "BH",
+        "carrier": "Telecommunications Regulatory Authority"
+    },
+    {
+        "number": "+973 3912 3456",
+        "country": "BH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97339123456",
+        "international": "+973 3912 3456",
+        "national": "3912 3456",
+        "rfc3966": "tel:+973-3912-3456",
+        "country_of": "BH",
+        "carrier": "Batelco"
+    },
+    {
+        "number": "97335123456",
+        "country": "BH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+97335123456",
+        "international": "+973 3512 3456",
+        "national": "3512 3456",
+        "rfc3966": "tel:+973-3512-3456",
+        "country_of": "BH",
+        "carrier": "STC"
+    },
+    {
+        "number": "0 3212 3456",
+        "country": "BH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "3861 2345",
+        "country": "BH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "1712 3456",
+        "country": "BH",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+97317123456",
+        "international": "+973 1712 3456",
+        "national": "1712 3456",
+        "rfc3966": "tel:+973-1712-3456",
+        "country_of": "BH",
+        "carrier": null
+    },
+    {
+        "number": "3212 345",
+        "country": "BH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "3212 34567",
+        "country": "BH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
