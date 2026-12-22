@@ -1159,6 +1159,19 @@ const MORE = [
     ['011 234 5678', 'SY'],  // a landline in Damascus
     ['0930 123 45', 'SY'],  // a digit short
     ['0930 123 4567', 'SY'],  // a digit too many
+    ['90 123 45 67', 'UZ'],  // Beeline
+    ['33 123 45 67', 'UZ'],  // HUMANS
+    ['93 123 45 67', 'UZ'],  // Ucell
+    ['99 123 45 67', 'UZ'],  // Uzbektelecom
+    ['98 123 45 67', 'UZ'],  // Perfectum
+    ['97 123 45 67', 'UZ'],  // MobiUZ
+    ['+998 91 234 56 78', 'UZ'],
+    ['998501234567', 'UZ'],  // the calling code without +
+    ['8 90 123 45 67', 'UZ'],  // the old 8 prefix, which Google's data doesn't take
+    ['40 123 45 67', 'UZ'],  // not a mobile range
+    ['71 123 45 67', 'UZ'],  // a landline in Tashkent
+    ['90 123 45 6', 'UZ'],  // a digit short
+    ['90 123 45 678', 'UZ'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
