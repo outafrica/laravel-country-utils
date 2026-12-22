@@ -39533,5 +39533,58 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(671) 200-1234",
+        "country": "GU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16712001234",
+        "international": "+1 671-200-1234",
+        "national": "(671) 200-1234",
+        "rfc3966": "tel:+1-671-200-1234",
+        "country_of": "GU",
+        "carrier": null
+    },
+    {
+        "number": "+1 671-200-1234",
+        "country": "GU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16712001234",
+        "international": "+1 671-200-1234",
+        "national": "(671) 200-1234",
+        "rfc3966": "tel:+1-671-200-1234",
+        "country_of": "GU",
+        "carrier": null
+    },
+    {
+        "number": "16712001234",
+        "country": "GU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16712001234",
+        "international": "+1 671-200-1234",
+        "national": "(671) 200-1234",
+        "rfc3966": "tel:+1-671-200-1234",
+        "country_of": "GU",
+        "carrier": null
+    },
+    {
+        "number": "671200123",
+        "country": "GU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "67120012345",
+        "country": "GU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

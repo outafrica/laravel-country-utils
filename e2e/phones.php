@@ -2197,6 +2197,11 @@ const MORE = [
     ['20.12.34', 'NC'],  // a landline
     ['50023', 'NC'],  // a digit short
     ['5002345', 'NC'],  // a digit too many
+    ['(671) 200-1234', 'GU'],  // Google names no carrier; a mobile or landline range
+    ['+1 671-200-1234', 'GU'],
+    ['16712001234', 'GU'],  // the calling code without +
+    ['671200123', 'GU'],  // a digit short
+    ['67120012345', 'GU'],  // a digit too many
 ];
 
 /**
