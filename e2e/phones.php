@@ -1652,6 +1652,14 @@ const MORE = [
     ['211-234', 'SR'],  // a landline
     ['600034', 'SR'],  // a digit short
     ['60003455', 'SR'],  // a digit too many
+    ['091 001 234', 'UY'],  // Antel
+    ['093 001 234', 'UY'],  // Movistar
+    ['096 001 234', 'UY'],  // Claro
+    ['+598 91 001 234', 'UY'],
+    ['59891001234', 'UY'],  // the calling code without +
+    ['2123 1234', 'UY'],  // a landline
+    ['09100123', 'UY'],  // a digit short
+    ['0910012345', 'UY'],  // a digit too many
 ];
 
 /**

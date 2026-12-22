@@ -33126,5 +33126,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "091 001 234",
+        "country": "UY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59891001234",
+        "international": "+598 91 001 234",
+        "national": "091 001 234",
+        "rfc3966": "tel:+598-91-001-234",
+        "country_of": "UY",
+        "carrier": "Antel"
+    },
+    {
+        "number": "093 001 234",
+        "country": "UY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59893001234",
+        "international": "+598 93 001 234",
+        "national": "093 001 234",
+        "rfc3966": "tel:+598-93-001-234",
+        "country_of": "UY",
+        "carrier": "Movistar"
+    },
+    {
+        "number": "096 001 234",
+        "country": "UY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59896001234",
+        "international": "+598 96 001 234",
+        "national": "096 001 234",
+        "rfc3966": "tel:+598-96-001-234",
+        "country_of": "UY",
+        "carrier": "Claro"
+    },
+    {
+        "number": "+598 91 001 234",
+        "country": "UY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59891001234",
+        "international": "+598 91 001 234",
+        "national": "091 001 234",
+        "rfc3966": "tel:+598-91-001-234",
+        "country_of": "UY",
+        "carrier": "Antel"
+    },
+    {
+        "number": "59891001234",
+        "country": "UY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59891001234",
+        "international": "+598 91 001 234",
+        "national": "091 001 234",
+        "rfc3966": "tel:+598-91-001-234",
+        "country_of": "UY",
+        "carrier": "Antel"
+    },
+    {
+        "number": "2123 1234",
+        "country": "UY",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+59821231234",
+        "international": "+598 2123 1234",
+        "national": "2123 1234",
+        "rfc3966": "tel:+598-2123-1234",
+        "country_of": "UY",
+        "carrier": null
+    },
+    {
+        "number": "09100123",
+        "country": "UY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0910012345",
+        "country": "UY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
