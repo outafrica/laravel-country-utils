@@ -1394,6 +1394,18 @@ const MORE = [
     ['(11) 2345-6789', 'BR'],  // a landline
     ['1197123456', 'BR'],  // a digit short
     ['119712345675', 'BR'],  // a digit too many
+    ['300 0234567', 'CO'],  // Tigo
+    ['302 5234567', 'CO'],  // Partners Telecom Colombia
+    ['303 0234567', 'CO'],  // Uff!
+    ['305 4234567', 'CO'],  // Movil Exito
+    ['310 2234567', 'CO'],  // Claro
+    ['315 0234567', 'CO'],  // Movistar
+    ['300 1234567', 'CO'],  // a mobile range Google names no carrier for
+    ['+57 300 0234567', 'CO'],
+    ['573000234567', 'CO'],  // the calling code without +
+    ['(601) 2345678', 'CO'],  // a landline
+    ['300023456', 'CO'],  // a digit short
+    ['30002345675', 'CO'],  // a digit too many
 ];
 
 /**
