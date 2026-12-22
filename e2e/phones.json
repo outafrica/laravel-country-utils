@@ -38112,5 +38112,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(664) 392-3456",
+        "country": "MS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16643923456",
+        "international": "+1 664-392-3456",
+        "national": "(664) 392-3456",
+        "rfc3966": "tel:+1-664-392-3456",
+        "country_of": "MS",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(664) 492-3456",
+        "country": "MS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16644923456",
+        "international": "+1 664-492-3456",
+        "national": "(664) 492-3456",
+        "rfc3966": "tel:+1-664-492-3456",
+        "country_of": "MS",
+        "carrier": null
+    },
+    {
+        "number": "+1 664-392-3456",
+        "country": "MS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16643923456",
+        "international": "+1 664-392-3456",
+        "national": "(664) 392-3456",
+        "rfc3966": "tel:+1-664-392-3456",
+        "country_of": "MS",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "16643923456",
+        "country": "MS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+16643923456",
+        "international": "+1 664-392-3456",
+        "national": "(664) 392-3456",
+        "rfc3966": "tel:+1-664-392-3456",
+        "country_of": "MS",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(664) 491-2345",
+        "country": "MS",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+16644912345",
+        "international": "+1 664-491-2345",
+        "national": "(664) 491-2345",
+        "rfc3966": "tel:+1-664-491-2345",
+        "country_of": "MS",
+        "carrier": null
+    },
+    {
+        "number": "664392345",
+        "country": "MS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "66439234565",
+        "country": "MS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

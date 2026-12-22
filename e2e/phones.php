@@ -2072,6 +2072,13 @@ const MORE = [
     ['0596 30 12 34', 'MQ'],  // a landline
     ['069600123', 'MQ'],  // a digit short
     ['06960012345', 'MQ'],  // a digit too many
+    ['(664) 392-3456', 'MS'],  // Digicel
+    ['(664) 492-3456', 'MS'],  // a mobile range Google names no carrier for
+    ['+1 664-392-3456', 'MS'],
+    ['16643923456', 'MS'],  // the calling code without +
+    ['(664) 491-2345', 'MS'],  // a landline
+    ['664392345', 'MS'],  // a digit short
+    ['66439234565', 'MS'],  // a digit too many
 ];
 
 /**
