@@ -1256,6 +1256,17 @@ const MORE = [
     ['8 12 34 56 78', 'TM'],  // a landline in Ashgabat
     ['8 65 12 34 5', 'TM'],  // a digit short
     ['8 65 12 34 567', 'TM'],  // a digit too many
+    ['(246) 230-1234', 'BB'],  // Cable & Wireless
+    ['246 256 1234', 'BB'],  // Digicel
+    ['246 450 1234', 'BB'],  // Sunbeach Communications
+    ['246 446 1234', 'BB'],  // Neptune Communications
+    ['246 695 1234', 'BB'],  // Ozone
+    ['+1 246 821 1234', 'BB'],
+    ['12462301234', 'BB'],  // the calling code without +
+    ['1 246 230 1234', 'BB'],  // with the trunk 1
+    ['246 420 1234', 'BB'],  // a landline
+    ['246 230 123', 'BB'],  // a digit short
+    ['246 230 12345', 'BB'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
