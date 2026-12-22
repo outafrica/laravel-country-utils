@@ -37810,5 +37810,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(473) 403-1234",
+        "country": "GD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+14734031234",
+        "international": "+1 473-403-1234",
+        "national": "(473) 403-1234",
+        "rfc3966": "tel:+1-473-403-1234",
+        "country_of": "GD",
+        "carrier": null
+    },
+    {
+        "number": "+1 473-403-1234",
+        "country": "GD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+14734031234",
+        "international": "+1 473-403-1234",
+        "national": "(473) 403-1234",
+        "rfc3966": "tel:+1-473-403-1234",
+        "country_of": "GD",
+        "carrier": null
+    },
+    {
+        "number": "14734031234",
+        "country": "GD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+14734031234",
+        "international": "+1 473-403-1234",
+        "national": "(473) 403-1234",
+        "rfc3966": "tel:+1-473-403-1234",
+        "country_of": "GD",
+        "carrier": null
+    },
+    {
+        "number": "(473) 269-1234",
+        "country": "GD",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+14732691234",
+        "international": "+1 473-269-1234",
+        "national": "(473) 269-1234",
+        "rfc3966": "tel:+1-473-269-1234",
+        "country_of": "GD",
+        "carrier": null
+    },
+    {
+        "number": "473403123",
+        "country": "GD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "47340312345",
+        "country": "GD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

@@ -2046,6 +2046,12 @@ const MORE = [
     ['9 435 1234', 'CW'],  // a landline
     ['9510123', 'CW'],  // a digit short
     ['951012345', 'CW'],  // a digit too many
+    ['(473) 403-1234', 'GD'],  // Google names no carrier
+    ['+1 473-403-1234', 'GD'],
+    ['14734031234', 'GD'],  // the calling code without +
+    ['(473) 269-1234', 'GD'],  // a landline
+    ['473403123', 'GD'],  // a digit short
+    ['47340312345', 'GD'],  // a digit too many
 ];
 
 /**
