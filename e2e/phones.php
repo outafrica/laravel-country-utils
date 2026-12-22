@@ -2062,6 +2062,16 @@ const MORE = [
     ['0590 20 12 34', 'GP'],  // a landline
     ['069000123', 'GP'],  // a digit short
     ['06900012345', 'GP'],  // a digit too many
+    ['0696 00 12 34', 'MQ'],  // SFR Caraibe
+    ['0696 10 12 34', 'MQ'],  // Digicel
+    ['0696 20 12 34', 'MQ'],  // Orange
+    ['0709 10 12 34', 'MQ'],  // Free Caraïbe
+    ['0697 00 12 34', 'MQ'],  // a mobile range Google names no carrier for
+    ['+596 696 00 12 34', 'MQ'],
+    ['596696001234', 'MQ'],  // the calling code without +
+    ['0596 30 12 34', 'MQ'],  // a landline
+    ['069600123', 'MQ'],  // a digit short
+    ['06960012345', 'MQ'],  // a digit too many
 ];
 
 /**

@@ -37994,5 +37994,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0696 00 12 34",
+        "country": "MQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+596696001234",
+        "international": "+596 696 00 12 34",
+        "national": "0696 00 12 34",
+        "rfc3966": "tel:+596-696-00-12-34",
+        "country_of": "MQ",
+        "carrier": "SFR Caraibe"
+    },
+    {
+        "number": "0696 10 12 34",
+        "country": "MQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+596696101234",
+        "international": "+596 696 10 12 34",
+        "national": "0696 10 12 34",
+        "rfc3966": "tel:+596-696-10-12-34",
+        "country_of": "MQ",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "0696 20 12 34",
+        "country": "MQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+596696201234",
+        "international": "+596 696 20 12 34",
+        "national": "0696 20 12 34",
+        "rfc3966": "tel:+596-696-20-12-34",
+        "country_of": "MQ",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0709 10 12 34",
+        "country": "MQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+596709101234",
+        "international": "+596 709 10 12 34",
+        "national": "0709 10 12 34",
+        "rfc3966": "tel:+596-709-10-12-34",
+        "country_of": "MQ",
+        "carrier": "Free Caraïbe"
+    },
+    {
+        "number": "0697 00 12 34",
+        "country": "MQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+596697001234",
+        "international": "+596 697 00 12 34",
+        "national": "0697 00 12 34",
+        "rfc3966": "tel:+596-697-00-12-34",
+        "country_of": "MQ",
+        "carrier": null
+    },
+    {
+        "number": "+596 696 00 12 34",
+        "country": "MQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+596696001234",
+        "international": "+596 696 00 12 34",
+        "national": "0696 00 12 34",
+        "rfc3966": "tel:+596-696-00-12-34",
+        "country_of": "MQ",
+        "carrier": "SFR Caraibe"
+    },
+    {
+        "number": "596696001234",
+        "country": "MQ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+596696001234",
+        "international": "+596 696 00 12 34",
+        "national": "0696 00 12 34",
+        "rfc3966": "tel:+596-696-00-12-34",
+        "country_of": "MQ",
+        "carrier": "SFR Caraibe"
+    },
+    {
+        "number": "0596 30 12 34",
+        "country": "MQ",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+596596301234",
+        "international": "+596 596 30 12 34",
+        "national": "0596 30 12 34",
+        "rfc3966": "tel:+596-596-30-12-34",
+        "country_of": "MQ",
+        "carrier": null
+    },
+    {
+        "number": "069600123",
+        "country": "MQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06960012345",
+        "country": "MQ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
