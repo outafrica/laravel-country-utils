@@ -1923,6 +1923,18 @@ const MORE = [
     ['+43 650 23456', 'AT'],
     ['4365023456', 'AT'],  // the calling code without +
     ['01 234567890', 'AT'],  // a landline
+    ['0451 00 12 34', 'BE'],  // DIGI Communications
+    ['0455 00 12 34', 'BE'],  // VOO
+    ['0456 00 12 34', 'BE'],  // Proximus
+    ['0458 00 12 34', 'BE'],  // Citymesh
+    ['0461 80 12 34', 'BE'],  // N.M.B.S.
+    ['0463 00 12 34', 'BE'],  // Lancelot Telecom
+    ['0450 00 12 34', 'BE'],  // a mobile range Google names no carrier for
+    ['+32 451 00 12 34', 'BE'],
+    ['32451001234', 'BE'],  // the calling code without +
+    ['012 34 56 78', 'BE'],  // a landline
+    ['045100123', 'BE'],  // a digit short
+    ['04510012345', 'BE'],  // a digit too many
 ];
 
 /**
