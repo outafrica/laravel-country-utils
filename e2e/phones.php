@@ -931,6 +931,20 @@ const MORE = [
     ['9123 456', 'SG'],  // a digit short
     ['9123 45678', 'SG'],  // a digit too many
     ['+60 12-345 6789', 'SG'],  // a Malaysian mobile is not Singaporean
+    ['081 234 5678', 'TH'],  // True Move
+    ['086 234 5678', 'TH'],  // AIS
+    ['065 234 5678', 'TH'],  // DTAC
+    ['064 234 5678', 'TH'],  // Penguin SIM
+    ['060 234 5678', 'TH'],  // an internet phone number, not a mobile
+    ['81 234 5678', 'TH'],  // without the 0
+    ['+66 81 234 5678', 'TH'],
+    ['66812345678', 'TH'],  // the calling code without +
+    ['02 123 4567', 'TH'],  // a landline in Bangkok
+    ['053 123 456', 'TH'],  // a landline in Chiang Mai
+    ['1800 123 456', 'TH'],  // a toll-free number
+    ['081 234 567', 'TH'],  // a digit short
+    ['081 234 56789', 'TH'],  // a digit too many
+    ['+95 9 7812 34567', 'TH'],  // a Myanmar mobile is not Thai
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
