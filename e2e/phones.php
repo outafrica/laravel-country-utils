@@ -1869,6 +1869,18 @@ const MORE = [
     ['02 1234 5678', 'IT'],  // a landline
     ['319045678', 'IT'],  // a digit short
     ['31904567895', 'IT'],  // a digit too many
+    ['169 345 678', 'PT'],  // NOS
+    ['639 245 678', 'PT'],  // MEO
+    ['910 045 678', 'PT'],  // Vodafone
+    ['920 045 678', 'PT'],  // Lycamobile
+    ['923 345 678', 'PT'],  // Digi Communications
+    ['923 445 678', 'PT'],  // G9 Telecom
+    ['920 645 678', 'PT'],  // a mobile range Google names no carrier for
+    ['+351 169 345 678', 'PT'],
+    ['351169345678', 'PT'],  // the calling code without +
+    ['21 234 5678', 'PT'],  // a landline
+    ['16934567', 'PT'],  // a digit short
+    ['1693456785', 'PT'],  // a digit too many
 ];
 
 /**
