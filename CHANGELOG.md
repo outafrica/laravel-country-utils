@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.5.1 (2026-12-22)
 
 - Rust reads a number typed without `+` that starts with its own country's calling code as PHP and Go do. It took the code off too readily, so it refused a whole Norwegian mobile number starting 47, such as `47 03 42 51`, and took South Africa's landline `278175404` for a mobile number. Numbers starting `00` with too few digits, such as `0023168362` in Liberia, are no longer valid either
 - Needs libphonenumber for PHP 9.0.46 or later, and Go and Rust answer from the same data. Norwegian mobile numbers are written in pairs, `40 61 23 45` rather than `406 12 345`; many French and a few Israeli and Malaysian ranges name a different carrier; and landlines of Saint Barthélemy and Saint Martin, such as `+590 590 27 12 34`, now give Guadeloupe as their country. It also has the fix for a slow search in long text (GHSA-3cvc-gvcf-v335), which country-utils doesn't use
 - Rust takes the prefix dialled inside a country off by Google's rule, as PHP and Go do. It could take it off twice, so it accepted `00712 345678` in Kenya, with a 0 too many. It also refused `+254712-345678`, with a hyphen before any space, and wrote some numbers that aren't valid as if they were
+- Tests the mobile numbers of every country and territory in every language, from Google's data: a number for each network Google names and one in a range it names none for, with and without the calling code, a landline, and a digit short and too many where those aren't valid
 
 ## 0.5.0 (2026-12-19)
 
