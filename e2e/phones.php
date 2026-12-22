@@ -2349,6 +2349,13 @@ const MORE = [
     ['37250004567', 'EE'],  // the calling code without +
     ['321 2345', 'EE'],  // a landline
     ['500045675', 'EE'],  // a digit too many
+    ['21 02 34', 'FO'],  // Faroese Telecom
+    ['50 02 34', 'FO'],  // Vodafone
+    ['+298 21 02 34', 'FO'],
+    ['298210234', 'FO'],  // the calling code without +
+    ['20 12 34', 'FO'],  // a landline
+    ['21023', 'FO'],  // a digit short
+    ['2102345', 'FO'],  // a digit too many
 ];
 
 /**

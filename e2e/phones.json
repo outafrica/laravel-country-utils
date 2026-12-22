@@ -41293,5 +41293,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "21 02 34",
+        "country": "FO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+298210234",
+        "international": "+298 21 02 34",
+        "national": "21 02 34",
+        "rfc3966": "tel:+298-21-02-34",
+        "country_of": "FO",
+        "carrier": "Faroese Telecom"
+    },
+    {
+        "number": "50 02 34",
+        "country": "FO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+298500234",
+        "international": "+298 50 02 34",
+        "national": "50 02 34",
+        "rfc3966": "tel:+298-50-02-34",
+        "country_of": "FO",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "+298 21 02 34",
+        "country": "FO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+298210234",
+        "international": "+298 21 02 34",
+        "national": "21 02 34",
+        "rfc3966": "tel:+298-21-02-34",
+        "country_of": "FO",
+        "carrier": "Faroese Telecom"
+    },
+    {
+        "number": "298210234",
+        "country": "FO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+298210234",
+        "international": "+298 21 02 34",
+        "national": "21 02 34",
+        "rfc3966": "tel:+298-21-02-34",
+        "country_of": "FO",
+        "carrier": "Faroese Telecom"
+    },
+    {
+        "number": "20 12 34",
+        "country": "FO",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+298201234",
+        "international": "+298 20 12 34",
+        "national": "20 12 34",
+        "rfc3966": "tel:+298-20-12-34",
+        "country_of": "FO",
+        "carrier": null
+    },
+    {
+        "number": "21023",
+        "country": "FO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "2102345",
+        "country": "FO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
