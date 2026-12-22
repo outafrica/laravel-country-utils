@@ -2329,6 +2329,18 @@ const MORE = [
     ['02 123 456', 'BG'],  // a landline
     ['04300234', 'BG'],  // a digit short
     ['0430023455', 'BG'],  // a digit too many
+    ['039 003 4567', 'UA'],  // Kyivstar
+    ['050 003 4567', 'UA'],  // Vodafone
+    ['063 003 4567', 'UA'],  // lifecell
+    ['079 003 4567', 'UA'],  // J&Y
+    ['091 003 4567', 'UA'],  // TriMob
+    ['092 003 4567', 'UA'],  // PEOPLEnet
+    ['071 003 4567', 'UA'],  // a mobile range Google names no carrier for
+    ['+380 39 003 4567', 'UA'],
+    ['380390034567', 'UA'],  // the calling code without +
+    ['03112 34567', 'UA'],  // a landline
+    ['039003456', 'UA'],  // a digit short
+    ['03900345675', 'UA'],  // a digit too many
 ];
 
 /**
