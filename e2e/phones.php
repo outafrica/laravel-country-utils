@@ -2578,6 +2578,15 @@ const MORE = [
     ['0269 60 12 34', 'YT'],  // a landline
     ['063901234', 'YT'],  // a digit short
     ['06390123455', 'YT'],  // a digit too many
+    ['0692 02 34 56', 'RE'],  // Orange
+    ['0692 12 34 56', 'RE'],  // SFR
+    ['0692 92 34 56', 'RE'],  // Telco OI
+    ['0693 12 34 56', 'RE'],  // ZEOP Mobile
+    ['+262 692 02 34 56', 'RE'],
+    ['262692023456', 'RE'],  // the calling code without +
+    ['0262 16 12 34', 'RE'],  // a landline
+    ['069202345', 'RE'],  // a digit short
+    ['06920234565', 'RE'],  // a digit too many
 ];
 
 /**

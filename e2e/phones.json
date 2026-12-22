@@ -43970,5 +43970,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0692 02 34 56",
+        "country": "RE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262692023456",
+        "international": "+262 692 02 34 56",
+        "national": "0692 02 34 56",
+        "rfc3966": "tel:+262-692-02-34-56",
+        "country_of": "RE",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0692 12 34 56",
+        "country": "RE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262692123456",
+        "international": "+262 692 12 34 56",
+        "national": "0692 12 34 56",
+        "rfc3966": "tel:+262-692-12-34-56",
+        "country_of": "RE",
+        "carrier": "SFR"
+    },
+    {
+        "number": "0692 92 34 56",
+        "country": "RE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262692923456",
+        "international": "+262 692 92 34 56",
+        "national": "0692 92 34 56",
+        "rfc3966": "tel:+262-692-92-34-56",
+        "country_of": "RE",
+        "carrier": "Telco OI"
+    },
+    {
+        "number": "0693 12 34 56",
+        "country": "RE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262693123456",
+        "international": "+262 693 12 34 56",
+        "national": "0693 12 34 56",
+        "rfc3966": "tel:+262-693-12-34-56",
+        "country_of": "RE",
+        "carrier": "ZEOP Mobile"
+    },
+    {
+        "number": "+262 692 02 34 56",
+        "country": "RE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262692023456",
+        "international": "+262 692 02 34 56",
+        "national": "0692 02 34 56",
+        "rfc3966": "tel:+262-692-02-34-56",
+        "country_of": "RE",
+        "carrier": "Orange"
+    },
+    {
+        "number": "262692023456",
+        "country": "RE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+262692023456",
+        "international": "+262 692 02 34 56",
+        "national": "0692 02 34 56",
+        "rfc3966": "tel:+262-692-02-34-56",
+        "country_of": "RE",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0262 16 12 34",
+        "country": "RE",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+262262161234",
+        "international": "+262 262 16 12 34",
+        "national": "0262 16 12 34",
+        "rfc3966": "tel:+262-262-16-12-34",
+        "country_of": "RE",
+        "carrier": null
+    },
+    {
+        "number": "069202345",
+        "country": "RE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06920234565",
+        "country": "RE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
