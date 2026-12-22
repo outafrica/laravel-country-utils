@@ -1052,6 +1052,18 @@ const MORE = [
     ['050 123 456', 'AE'],  // a digit short
     ['050 123 45678', 'AE'],  // a digit too many
     ['+974 3312 3456', 'AE'],  // a Qatari mobile is not Emirati
+    ['077 123 4567', 'YE'],  // Yemen Mobile
+    ['073 312 3456', 'YE'],  // MTN
+    ['071 123 4567', 'YE'],  // SabaFon
+    ['070 123 4567', 'YE'],  // Y
+    ['77 123 4567', 'YE'],  // without the 0
+    ['+967 78 123 4567', 'YE'],
+    ['967771234567', 'YE'],  // the calling code without +
+    ['079 123 4567', 'YE'],  // not a mobile range
+    ['01 234 567', 'YE'],  // a landline
+    ['077 123 456', 'YE'],  // a digit short
+    ['077 123 45678', 'YE'],  // a digit too many
+    ['+966 50 123 4567', 'YE'],  // a Saudi mobile is not Yemeni
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
