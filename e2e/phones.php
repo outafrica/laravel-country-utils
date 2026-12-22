@@ -1508,6 +1508,13 @@ const MORE = [
     ['022 345 678', 'AL'],  // a landline
     ['067202345', 'AL'],  // a digit short
     ['06720234565', 'AL'],  // a digit too many
+    ['70 00 23 45', 'TG'],  // Togo Telecom
+    ['78 00 23 45', 'TG'],  // Moov
+    ['+228 70 00 23 45', 'TG'],
+    ['22870002345', 'TG'],  // the calling code without +
+    ['22 21 23 45', 'TG'],  // a landline
+    ['7000234', 'TG'],  // a digit short
+    ['700023455', 'TG'],  // a digit too many
 ];
 
 /**

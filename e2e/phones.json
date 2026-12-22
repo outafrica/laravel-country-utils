@@ -31440,5 +31440,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "70 00 23 45",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22870002345",
+        "international": "+228 70 00 23 45",
+        "national": "70 00 23 45",
+        "rfc3966": "tel:+228-70-00-23-45",
+        "country_of": "TG",
+        "carrier": "Togo Telecom"
+    },
+    {
+        "number": "78 00 23 45",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22878002345",
+        "international": "+228 78 00 23 45",
+        "national": "78 00 23 45",
+        "rfc3966": "tel:+228-78-00-23-45",
+        "country_of": "TG",
+        "carrier": "Moov"
+    },
+    {
+        "number": "+228 70 00 23 45",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22870002345",
+        "international": "+228 70 00 23 45",
+        "national": "70 00 23 45",
+        "rfc3966": "tel:+228-70-00-23-45",
+        "country_of": "TG",
+        "carrier": "Togo Telecom"
+    },
+    {
+        "number": "22870002345",
+        "country": "TG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+22870002345",
+        "international": "+228 70 00 23 45",
+        "national": "70 00 23 45",
+        "rfc3966": "tel:+228-70-00-23-45",
+        "country_of": "TG",
+        "carrier": "Togo Telecom"
+    },
+    {
+        "number": "22 21 23 45",
+        "country": "TG",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+22822212345",
+        "international": "+228 22 21 23 45",
+        "national": "22 21 23 45",
+        "rfc3966": "tel:+228-22-21-23-45",
+        "country_of": "TG",
+        "carrier": null
+    },
+    {
+        "number": "7000234",
+        "country": "TG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "700023455",
+        "country": "TG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
