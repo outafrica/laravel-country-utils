@@ -1489,6 +1489,18 @@ const MORE = [
     ['022 212 345', 'MD'],  // a landline
     ['05620234', 'MD'],  // a digit short
     ['0562023455', 'MD'],  // a digit too many
+    ['8 (900) 045-67-89', 'RU'],  // Motiv
+    ['8 (900) 145-67-89', 'RU'],  // T2
+    ['8 (900) 745-67-89', 'RU'],  // Antares
+    ['8 (902) 345-67-89', 'RU'],  // MTS
+    ['8 (903) 045-67-89', 'RU'],  // Beeline
+    ['8 (904) 745-67-89', 'RU'],  // MegaFon
+    ['8 (900) 845-67-89', 'RU'],  // a mobile range Google names no carrier for
+    ['+7 900 045-67-89', 'RU'],
+    ['79000456789', 'RU'],  // the calling code without +
+    ['8 (301) 123-45-67', 'RU'],  // a landline
+    ['900045678', 'RU'],  // a digit short
+    ['90004567895', 'RU'],  // a digit too many
 ];
 
 /**
