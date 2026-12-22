@@ -1836,6 +1836,15 @@ const MORE = [
     ['712 345', 'AD'],  // a landline
     ['30034', 'AD'],  // a digit short
     ['3003455', 'AD'],  // a digit too many
+    ['098 034 567', 'HR'],  // Hrvatski Telekom
+    ['090 103 4567', 'HR'],  // Tele2
+    ['091 003 4567', 'HR'],  // A1 Telekom
+    ['097 503 4567', 'HR'],  // Lancelot Telecom
+    ['097 513 4567', 'HR'],  // Telefocus
+    ['+385 98 034 567', 'HR'],
+    ['38598034567', 'HR'],  // the calling code without +
+    ['01 2345 678', 'HR'],  // a landline
+    ['09803456', 'HR'],  // a digit short
 ];
 
 /**
