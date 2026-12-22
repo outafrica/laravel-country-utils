@@ -26606,6 +26606,138 @@
         "mobile_length": false
     },
     {
+        "number": "90 012 3456",
+        "country": "TJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+992900123456",
+        "international": "+992 90 012 3456",
+        "national": "90 012 3456",
+        "rfc3966": "tel:+992-90-012-3456",
+        "country_of": "TJ",
+        "carrier": "Megafon"
+    },
+    {
+        "number": "93 512 3456",
+        "country": "TJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+992935123456",
+        "international": "+992 93 512 3456",
+        "national": "93 512 3456",
+        "rfc3966": "tel:+992-93-512-3456",
+        "country_of": "TJ",
+        "carrier": "Tcell"
+    },
+    {
+        "number": "91 812 3456",
+        "country": "TJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+992918123456",
+        "international": "+992 91 812 3456",
+        "national": "91 812 3456",
+        "rfc3966": "tel:+992-91-812-3456",
+        "country_of": "TJ",
+        "carrier": "ZET-MOBILE"
+    },
+    {
+        "number": "50 212 3456",
+        "country": "TJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+992502123456",
+        "international": "+992 50 212 3456",
+        "national": "50 212 3456",
+        "rfc3966": "tel:+992-50-212-3456",
+        "country_of": "TJ",
+        "carrier": "Tcell"
+    },
+    {
+        "number": "+992 92 712 3456",
+        "country": "TJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+992927123456",
+        "international": "+992 92 712 3456",
+        "national": "92 712 3456",
+        "rfc3966": "tel:+992-92-712-3456",
+        "country_of": "TJ",
+        "carrier": "Tcell"
+    },
+    {
+        "number": "992881234567",
+        "country": "TJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+992881234567",
+        "international": "+992 88 123 4567",
+        "national": "88 123 4567",
+        "rfc3966": "tel:+992-88-123-4567",
+        "country_of": "TJ",
+        "carrier": "Megafon"
+    },
+    {
+        "number": "0900 12 3456",
+        "country": "TJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "95 123 4567",
+        "country": "TJ",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+992951234567",
+        "international": "+992 95 123 4567",
+        "national": "95 123 4567",
+        "rfc3966": "tel:+992-95-123-4567",
+        "country_of": "TJ",
+        "carrier": null
+    },
+    {
+        "number": "60 123 4567",
+        "country": "TJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "372 21 2345",
+        "country": "TJ",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+992372212345",
+        "international": "+992 372 21 2345",
+        "national": "372 21 2345",
+        "rfc3966": "tel:+992-372-21-2345",
+        "country_of": "TJ",
+        "carrier": null
+    },
+    {
+        "number": "90 012 345",
+        "country": "TJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "90 012 34567",
+        "country": "TJ",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
