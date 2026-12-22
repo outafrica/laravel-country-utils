@@ -885,6 +885,23 @@ const MORE = [
     ['011-1234 567', 'MY'],  // a digit short
     ['011-1234 56789', 'MY'],  // a digit too many
     ['+65 9123 4567', 'MY'],  // a Singaporean mobile is not Malaysian
+    ['09 250 123 456', 'MM'],  // MPT
+    ['09 501 2345', 'MM'],  // MPT, a shorter number
+    ['09 3012 3456', 'MM'],  // MPT, a number of middle length
+    ['09 7812 34567', 'MM'],  // Telenor
+    ['09 6512 34567', 'MM'],  // Mytel
+    ['09 612 3456', 'MM'],  // Mytel, a shorter number
+    ['09 9612 34567', 'MM'],  // Ooredoo
+    ['09 8012 345', 'MM'],  // a mobile range with no network named
+    ['9 7812 34567', 'MM'],  // without the 0
+    ['+95 9 7812 34567', 'MM'],
+    ['959781234567', 'MM'],  // the calling code without +
+    ['01 234 567', 'MM'],  // a landline in Yangon
+    ['09 7812 3456', 'MM'],  // a digit short
+    ['09 7812 345678', 'MM'],  // a digit too many
+    ['09 4212 3456', 'MM'],  // an MPT range, a digit short
+    ['09 1234 5678', 'MM'],  // a range no one has
+    ['+66 81 234 5678', 'MM'],  // a Thai mobile is not from Myanmar
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
