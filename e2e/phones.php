@@ -2167,6 +2167,13 @@ const MORE = [
     ['0594 10 12 34', 'GF'],  // a landline
     ['069400123', 'GF'],  // a digit short
     ['06940012345', 'GF'],  // a digit too many
+    ['(441) 270-1234', 'BM'],  // Cellular One
+    ['(441) 370-1234', 'BM'],  // Mobility
+    ['+1 441-270-1234', 'BM'],
+    ['14412701234', 'BM'],  // the calling code without +
+    ['(441) 412-3456', 'BM'],  // a landline
+    ['441270123', 'BM'],  // a digit short
+    ['44127012345', 'BM'],  // a digit too many
 ];
 
 /**

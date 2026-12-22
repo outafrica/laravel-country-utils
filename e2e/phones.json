@@ -39191,5 +39191,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(441) 270-1234",
+        "country": "BM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+14412701234",
+        "international": "+1 441-270-1234",
+        "national": "(441) 270-1234",
+        "rfc3966": "tel:+1-441-270-1234",
+        "country_of": "BM",
+        "carrier": "Cellular One"
+    },
+    {
+        "number": "(441) 370-1234",
+        "country": "BM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+14413701234",
+        "international": "+1 441-370-1234",
+        "national": "(441) 370-1234",
+        "rfc3966": "tel:+1-441-370-1234",
+        "country_of": "BM",
+        "carrier": "Mobility"
+    },
+    {
+        "number": "+1 441-270-1234",
+        "country": "BM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+14412701234",
+        "international": "+1 441-270-1234",
+        "national": "(441) 270-1234",
+        "rfc3966": "tel:+1-441-270-1234",
+        "country_of": "BM",
+        "carrier": "Cellular One"
+    },
+    {
+        "number": "14412701234",
+        "country": "BM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+14412701234",
+        "international": "+1 441-270-1234",
+        "national": "(441) 270-1234",
+        "rfc3966": "tel:+1-441-270-1234",
+        "country_of": "BM",
+        "carrier": "Cellular One"
+    },
+    {
+        "number": "(441) 412-3456",
+        "country": "BM",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+14414123456",
+        "international": "+1 441-412-3456",
+        "national": "(441) 412-3456",
+        "rfc3966": "tel:+1-441-412-3456",
+        "country_of": "BM",
+        "carrier": null
+    },
+    {
+        "number": "441270123",
+        "country": "BM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "44127012345",
+        "country": "BM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
