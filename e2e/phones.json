@@ -42577,5 +42577,97 @@
         "rfc3966": "tel:+358-18-1234567",
         "country_of": "AX",
         "carrier": null
+    },
+    {
+        "number": "061 003 456",
+        "country": "BA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38761003456",
+        "international": "+387 61 003 456",
+        "national": "061 003 456",
+        "rfc3966": "tel:+387-61-003-456",
+        "country_of": "BA",
+        "carrier": "BH Telecom"
+    },
+    {
+        "number": "063 003 456",
+        "country": "BA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38763003456",
+        "international": "+387 63 003 456",
+        "national": "063 003 456",
+        "rfc3966": "tel:+387-63-003-456",
+        "country_of": "BA",
+        "carrier": "HT ERONET"
+    },
+    {
+        "number": "065 003-456",
+        "country": "BA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38765003456",
+        "international": "+387 65 003-456",
+        "national": "065 003-456",
+        "rfc3966": "tel:+387-65-003-456",
+        "country_of": "BA",
+        "carrier": "m:tel"
+    },
+    {
+        "number": "+387 61 003 456",
+        "country": "BA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38761003456",
+        "international": "+387 61 003 456",
+        "national": "061 003 456",
+        "rfc3966": "tel:+387-61-003-456",
+        "country_of": "BA",
+        "carrier": "BH Telecom"
+    },
+    {
+        "number": "38761003456",
+        "country": "BA",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38761003456",
+        "international": "+387 61 003 456",
+        "national": "061 003 456",
+        "rfc3966": "tel:+387-61-003-456",
+        "country_of": "BA",
+        "carrier": "BH Telecom"
+    },
+    {
+        "number": "030 212-345",
+        "country": "BA",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+38730212345",
+        "international": "+387 30 212-345",
+        "national": "030 212-345",
+        "rfc3966": "tel:+387-30-212-345",
+        "country_of": "BA",
+        "carrier": null
+    },
+    {
+        "number": "06100345",
+        "country": "BA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0610034565",
+        "country": "BA",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
     }
 ]

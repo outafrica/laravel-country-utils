@@ -2457,6 +2457,14 @@ const MORE = [
     ['+358 40 045678', 'AX'],
     ['35840045678', 'AX'],  // the calling code without +
     ['018 1234567', 'AX'],  // a landline
+    ['061 003 456', 'BA'],  // BH Telecom
+    ['063 003 456', 'BA'],  // HT ERONET
+    ['065 003-456', 'BA'],  // m:tel
+    ['+387 61 003 456', 'BA'],
+    ['38761003456', 'BA'],  // the calling code without +
+    ['030 212-345', 'BA'],  // a landline
+    ['06100345', 'BA'],  // a digit short
+    ['0610034565', 'BA'],  // a digit too many
 ];
 
 /**
