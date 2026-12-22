@@ -1696,6 +1696,15 @@ const MORE = [
     ['2212 3456', 'CR'],  // a landline
     ['3005345', 'CR'],  // a digit short
     ['300534565', 'CR'],  // a digit too many
+    ['0412-0234567', 'VE'],  // Digitel GSM
+    ['0414-0234567', 'VE'],  // movistar
+    ['0416-0234567', 'VE'],  // Movilnet
+    ['0415-0234567', 'VE'],  // a mobile range Google names no carrier for
+    ['+58 412-0234567', 'VE'],
+    ['584120234567', 'VE'],  // the calling code without +
+    ['0212-1234567', 'VE'],  // a landline
+    ['0412023456', 'VE'],  // a digit short
+    ['041202345675', 'VE'],  // a digit too many
 ];
 
 /**

@@ -33638,5 +33638,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0412-0234567",
+        "country": "VE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+584120234567",
+        "international": "+58 412-0234567",
+        "national": "0412-0234567",
+        "rfc3966": "tel:+58-412-0234567",
+        "country_of": "VE",
+        "carrier": "Digitel GSM"
+    },
+    {
+        "number": "0414-0234567",
+        "country": "VE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+584140234567",
+        "international": "+58 414-0234567",
+        "national": "0414-0234567",
+        "rfc3966": "tel:+58-414-0234567",
+        "country_of": "VE",
+        "carrier": "movistar"
+    },
+    {
+        "number": "0416-0234567",
+        "country": "VE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+584160234567",
+        "international": "+58 416-0234567",
+        "national": "0416-0234567",
+        "rfc3966": "tel:+58-416-0234567",
+        "country_of": "VE",
+        "carrier": "Movilnet"
+    },
+    {
+        "number": "0415-0234567",
+        "country": "VE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+584150234567",
+        "international": "+58 415-0234567",
+        "national": "0415-0234567",
+        "rfc3966": "tel:+58-415-0234567",
+        "country_of": "VE",
+        "carrier": null
+    },
+    {
+        "number": "+58 412-0234567",
+        "country": "VE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+584120234567",
+        "international": "+58 412-0234567",
+        "national": "0412-0234567",
+        "rfc3966": "tel:+58-412-0234567",
+        "country_of": "VE",
+        "carrier": "Digitel GSM"
+    },
+    {
+        "number": "584120234567",
+        "country": "VE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+584120234567",
+        "international": "+58 412-0234567",
+        "national": "0412-0234567",
+        "rfc3966": "tel:+58-412-0234567",
+        "country_of": "VE",
+        "carrier": "Digitel GSM"
+    },
+    {
+        "number": "0212-1234567",
+        "country": "VE",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+582121234567",
+        "international": "+58 212-1234567",
+        "national": "0212-1234567",
+        "rfc3966": "tel:+58-212-1234567",
+        "country_of": "VE",
+        "carrier": null
+    },
+    {
+        "number": "0412023456",
+        "country": "VE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "041202345675",
+        "country": "VE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
