@@ -2038,6 +2038,14 @@ const MORE = [
     ['(345) 222-1234', 'KY'],  // a landline
     ['345323123', 'KY'],  // a digit short
     ['34532312345', 'KY'],  // a digit too many
+    ['9 510 1234', 'CW'],  // Chippie
+    ['9 570 1234', 'CW'],  // Antelecom
+    ['9 650 1234', 'CW'],  // Digicel
+    ['+599 9 510 1234', 'CW'],
+    ['59995101234', 'CW'],  // the calling code without +
+    ['9 435 1234', 'CW'],  // a landline
+    ['9510123', 'CW'],  // a digit short
+    ['951012345', 'CW'],  // a digit too many
 ];
 
 /**

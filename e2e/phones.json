@@ -37718,5 +37718,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "9 510 1234",
+        "country": "CW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59995101234",
+        "international": "+599 9 510 1234",
+        "national": "9 510 1234",
+        "rfc3966": "tel:+599-9-510-1234",
+        "country_of": "CW",
+        "carrier": "Chippie"
+    },
+    {
+        "number": "9 570 1234",
+        "country": "CW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59995701234",
+        "international": "+599 9 570 1234",
+        "national": "9 570 1234",
+        "rfc3966": "tel:+599-9-570-1234",
+        "country_of": "CW",
+        "carrier": "Antelecom"
+    },
+    {
+        "number": "9 650 1234",
+        "country": "CW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59996501234",
+        "international": "+599 9 650 1234",
+        "national": "9 650 1234",
+        "rfc3966": "tel:+599-9-650-1234",
+        "country_of": "CW",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "+599 9 510 1234",
+        "country": "CW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59995101234",
+        "international": "+599 9 510 1234",
+        "national": "9 510 1234",
+        "rfc3966": "tel:+599-9-510-1234",
+        "country_of": "CW",
+        "carrier": "Chippie"
+    },
+    {
+        "number": "59995101234",
+        "country": "CW",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59995101234",
+        "international": "+599 9 510 1234",
+        "national": "9 510 1234",
+        "rfc3966": "tel:+599-9-510-1234",
+        "country_of": "CW",
+        "carrier": "Chippie"
+    },
+    {
+        "number": "9 435 1234",
+        "country": "CW",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+59994351234",
+        "international": "+599 9 435 1234",
+        "national": "9 435 1234",
+        "rfc3966": "tel:+599-9-435-1234",
+        "country_of": "CW",
+        "carrier": null
+    },
+    {
+        "number": "9510123",
+        "country": "CW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "951012345",
+        "country": "CW",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
