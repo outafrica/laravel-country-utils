@@ -2126,6 +2126,12 @@ const MORE = [
     ['(784) 266-1234', 'VC'],  // a landline
     ['784430123', 'VC'],  // a digit short
     ['78443012345', 'VC'],  // a digit too many
+    ['(721) 520-5678', 'SX'],  // Google names no carrier
+    ['+1 721-520-5678', 'SX'],
+    ['17215205678', 'SX'],  // the calling code without +
+    ['(721) 542-5678', 'SX'],  // a landline
+    ['721520567', 'SX'],  // a digit short
+    ['72152056785', 'SX'],  // a digit too many
 ];
 
 /**

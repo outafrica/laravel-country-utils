@@ -38730,5 +38730,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(721) 520-5678",
+        "country": "SX",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17215205678",
+        "international": "+1 721-520-5678",
+        "national": "(721) 520-5678",
+        "rfc3966": "tel:+1-721-520-5678",
+        "country_of": "SX",
+        "carrier": null
+    },
+    {
+        "number": "+1 721-520-5678",
+        "country": "SX",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17215205678",
+        "international": "+1 721-520-5678",
+        "national": "(721) 520-5678",
+        "rfc3966": "tel:+1-721-520-5678",
+        "country_of": "SX",
+        "carrier": null
+    },
+    {
+        "number": "17215205678",
+        "country": "SX",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17215205678",
+        "international": "+1 721-520-5678",
+        "national": "(721) 520-5678",
+        "rfc3966": "tel:+1-721-520-5678",
+        "country_of": "SX",
+        "carrier": null
+    },
+    {
+        "number": "(721) 542-5678",
+        "country": "SX",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+17215425678",
+        "international": "+1 721-542-5678",
+        "national": "(721) 542-5678",
+        "rfc3966": "tel:+1-721-542-5678",
+        "country_of": "SX",
+        "carrier": null
+    },
+    {
+        "number": "721520567",
+        "country": "SX",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "72152056785",
+        "country": "SX",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
