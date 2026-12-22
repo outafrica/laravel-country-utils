@@ -2394,6 +2394,14 @@ const MORE = [
     ['01624 756789', 'IM'],  // a landline
     ['0762012345', 'IM'],  // a digit short
     ['076201234565', 'IM'],  // a digit too many
+    ['07509 712345', 'JE'],  // JT
+    ['07700 712345', 'JE'],  // Sure
+    ['07829 712345', 'JE'],  // Airtel
+    ['+44 7509 712345', 'JE'],
+    ['447509712345', 'JE'],  // the calling code without +
+    ['01534 456789', 'JE'],  // a landline
+    ['0750971234', 'JE'],  // a digit short
+    ['075097123455', 'JE'],  // a digit too many
 ];
 
 /**

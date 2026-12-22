@@ -41818,5 +41818,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "07509 712345",
+        "country": "JE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447509712345",
+        "international": "+44 7509 712345",
+        "national": "07509 712345",
+        "rfc3966": "tel:+44-7509-712345",
+        "country_of": "JE",
+        "carrier": "JT"
+    },
+    {
+        "number": "07700 712345",
+        "country": "JE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447700712345",
+        "international": "+44 7700 712345",
+        "national": "07700 712345",
+        "rfc3966": "tel:+44-7700-712345",
+        "country_of": "JE",
+        "carrier": "Sure"
+    },
+    {
+        "number": "07829 712345",
+        "country": "JE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447829712345",
+        "international": "+44 7829 712345",
+        "national": "07829 712345",
+        "rfc3966": "tel:+44-7829-712345",
+        "country_of": "JE",
+        "carrier": "Airtel"
+    },
+    {
+        "number": "+44 7509 712345",
+        "country": "JE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447509712345",
+        "international": "+44 7509 712345",
+        "national": "07509 712345",
+        "rfc3966": "tel:+44-7509-712345",
+        "country_of": "JE",
+        "carrier": "JT"
+    },
+    {
+        "number": "447509712345",
+        "country": "JE",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+447509712345",
+        "international": "+44 7509 712345",
+        "national": "07509 712345",
+        "rfc3966": "tel:+44-7509-712345",
+        "country_of": "JE",
+        "carrier": "JT"
+    },
+    {
+        "number": "01534 456789",
+        "country": "JE",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+441534456789",
+        "international": "+44 1534 456789",
+        "national": "01534 456789",
+        "rfc3966": "tel:+44-1534-456789",
+        "country_of": "JE",
+        "carrier": null
+    },
+    {
+        "number": "0750971234",
+        "country": "JE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "075097123455",
+        "country": "JE",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
