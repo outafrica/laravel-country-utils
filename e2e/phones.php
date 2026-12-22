@@ -994,6 +994,18 @@ const MORE = [
     ['0780 123 456', 'IQ'],  // a digit short
     ['0780 123 45678', 'IQ'],  // a digit too many
     ['+98 912 345 6789', 'IQ'],  // an Iranian mobile is not Iraqi
+    ['079 123 4567', 'JO'],  // Zain JO
+    ['072 123 4567', 'JO'],  // Zain JO
+    ['078 123 4567', 'JO'],  // Umniah
+    ['077 123 4567', 'JO'],  // Orange
+    ['075 123 4567', 'JO'],  // not given to a network
+    ['79 123 4567', 'JO'],  // without the 0
+    ['+962 79 123 4567', 'JO'],
+    ['962791234567', 'JO'],  // the calling code without +
+    ['06 412 3456', 'JO'],  // a landline in Amman
+    ['079 123 456', 'JO'],  // a digit short
+    ['079 123 45678', 'JO'],  // a digit too many
+    ['+966 50 123 4567', 'JO'],  // a Saudi mobile is not Jordanian
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
