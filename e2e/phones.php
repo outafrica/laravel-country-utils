@@ -1585,6 +1585,12 @@ const MORE = [
     ['02 2123 4567', 'TW'],  // a landline
     ['090004567', 'TW'],  // a digit short
     ['09000456785', 'TW'],  // a digit too many
+    ['(242) 359-1234', 'BS'],  // BaTelCo
+    ['+1 242-359-1234', 'BS'],
+    ['12423591234', 'BS'],  // the calling code without +
+    ['(242) 345-6789', 'BS'],  // a landline
+    ['242359123', 'BS'],  // a digit short
+    ['24235912345', 'BS'],  // a digit too many
 ];
 
 /**

@@ -32351,5 +32351,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(242) 359-1234",
+        "country": "BS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12423591234",
+        "international": "+1 242-359-1234",
+        "national": "(242) 359-1234",
+        "rfc3966": "tel:+1-242-359-1234",
+        "country_of": "BS",
+        "carrier": "BaTelCo"
+    },
+    {
+        "number": "+1 242-359-1234",
+        "country": "BS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12423591234",
+        "international": "+1 242-359-1234",
+        "national": "(242) 359-1234",
+        "rfc3966": "tel:+1-242-359-1234",
+        "country_of": "BS",
+        "carrier": "BaTelCo"
+    },
+    {
+        "number": "12423591234",
+        "country": "BS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12423591234",
+        "international": "+1 242-359-1234",
+        "national": "(242) 359-1234",
+        "rfc3966": "tel:+1-242-359-1234",
+        "country_of": "BS",
+        "carrier": "BaTelCo"
+    },
+    {
+        "number": "(242) 345-6789",
+        "country": "BS",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+12423456789",
+        "international": "+1 242-345-6789",
+        "national": "(242) 345-6789",
+        "rfc3966": "tel:+1-242-345-6789",
+        "country_of": "BS",
+        "carrier": null
+    },
+    {
+        "number": "242359123",
+        "country": "BS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "24235912345",
+        "country": "BS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
