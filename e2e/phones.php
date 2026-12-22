@@ -2512,6 +2512,16 @@ const MORE = [
     ['030 234 567', 'ME'],  // a landline
     ['06000345', 'ME'],  // a digit short
     ['0600034565', 'ME'],  // a digit too many
+    ['070 005 678', 'MK'],  // T-Mobile
+    ['073 105 678', 'MK'],  // A1
+    ['073 705 678', 'MK'],  // MTEL
+    ['074 215 678', 'MK'],  // Mobik
+    ['079 205 678', 'MK'],  // Lyca Mobile
+    ['+389 70 005 678', 'MK'],
+    ['38970005678', 'MK'],  // the calling code without +
+    ['02 201 2345', 'MK'],  // a landline
+    ['07000567', 'MK'],  // a digit short
+    ['0700056785', 'MK'],  // a digit too many
 ];
 
 /**

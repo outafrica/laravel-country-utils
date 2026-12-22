@@ -43220,5 +43220,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "070 005 678",
+        "country": "MK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38970005678",
+        "international": "+389 70 005 678",
+        "national": "070 005 678",
+        "rfc3966": "tel:+389-70-005-678",
+        "country_of": "MK",
+        "carrier": "T-Mobile"
+    },
+    {
+        "number": "073 105 678",
+        "country": "MK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38973105678",
+        "international": "+389 73 105 678",
+        "national": "073 105 678",
+        "rfc3966": "tel:+389-73-105-678",
+        "country_of": "MK",
+        "carrier": "A1"
+    },
+    {
+        "number": "073 705 678",
+        "country": "MK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38973705678",
+        "international": "+389 73 705 678",
+        "national": "073 705 678",
+        "rfc3966": "tel:+389-73-705-678",
+        "country_of": "MK",
+        "carrier": "MTEL"
+    },
+    {
+        "number": "074 215 678",
+        "country": "MK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38974215678",
+        "international": "+389 74 215 678",
+        "national": "074 215 678",
+        "rfc3966": "tel:+389-74-215-678",
+        "country_of": "MK",
+        "carrier": "Mobik"
+    },
+    {
+        "number": "079 205 678",
+        "country": "MK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38979205678",
+        "international": "+389 79 205 678",
+        "national": "079 205 678",
+        "rfc3966": "tel:+389-79-205-678",
+        "country_of": "MK",
+        "carrier": "Lyca Mobile"
+    },
+    {
+        "number": "+389 70 005 678",
+        "country": "MK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38970005678",
+        "international": "+389 70 005 678",
+        "national": "070 005 678",
+        "rfc3966": "tel:+389-70-005-678",
+        "country_of": "MK",
+        "carrier": "T-Mobile"
+    },
+    {
+        "number": "38970005678",
+        "country": "MK",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38970005678",
+        "international": "+389 70 005 678",
+        "national": "070 005 678",
+        "rfc3966": "tel:+389-70-005-678",
+        "country_of": "MK",
+        "carrier": "T-Mobile"
+    },
+    {
+        "number": "02 201 2345",
+        "country": "MK",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+38922012345",
+        "international": "+389 2 201 2345",
+        "national": "02 201 2345",
+        "rfc3966": "tel:+389-2-201-2345",
+        "country_of": "MK",
+        "carrier": null
+    },
+    {
+        "number": "07000567",
+        "country": "MK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0700056785",
+        "country": "MK",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
