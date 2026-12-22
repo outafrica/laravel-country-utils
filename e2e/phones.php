@@ -2228,6 +2228,15 @@ const MORE = [
     ['16702345678', 'MP'],  // the calling code without +
     ['670234567', 'MP'],  // a digit short
     ['67023456785', 'MP'],  // a digit too many
+    ['450 0234', 'PW'],  // PMCI
+    ['770 0234', 'PW'],  // PalauCel
+    ['880 0234', 'PW'],  // PalauTel
+    ['620 0234', 'PW'],  // a mobile range Google names no carrier for
+    ['+680 450 0234', 'PW'],
+    ['6804500234', 'PW'],  // the calling code without +
+    ['277 1234', 'PW'],  // a landline
+    ['450023', 'PW'],  // a digit short
+    ['45002345', 'PW'],  // a digit too many
 ];
 
 /**
