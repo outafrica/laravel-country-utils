@@ -1064,6 +1064,18 @@ const MORE = [
     ['077 123 456', 'YE'],  // a digit short
     ['077 123 45678', 'YE'],  // a digit too many
     ['+966 50 123 4567', 'YE'],  // a Saudi mobile is not Yemeni
+    ['8 701 123 4567', 'KZ'],  // Kcell/Activ
+    ['8 777 123 4567', 'KZ'],  // Beeline
+    ['8 707 123 4567', 'KZ'],  // T2
+    ['8 747 123 4567', 'KZ'],  // T2
+    ['701 123 4567', 'KZ'],  // without the 8
+    ['+7 705 123 4567', 'KZ'],
+    ['77751234567', 'KZ'],  // the calling code without +
+    ['8 790 123 4567', 'KZ'],  // not a mobile range
+    ['8 7172 12 34 56', 'KZ'],  // a landline in Astana
+    ['8 701 123 456', 'KZ'],  // a digit short
+    ['8 701 123 45678', 'KZ'],  // a digit too many
+    ['+7 916 123 4567', 'KZ'],  // a Russian mobile shares +7 but is not Kazakh
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
