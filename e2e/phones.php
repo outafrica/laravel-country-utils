@@ -2413,6 +2413,16 @@ const MORE = [
     ['63 123 456', 'LV'],  // a landline
     ['2000456', 'LV'],  // a digit short
     ['200045675', 'LV'],  // a digit too many
+    ['(0-600) 04567', 'LT'],  // Tele 2
+    ['(0-610) 04567', 'LT'],  // Telia
+    ['(0-630) 04567', 'LT'],  // BITĖ
+    ['(0-663) 24567', 'LT'],  // Lancelot Telecom
+    ['(0-663) 34567', 'LT'],  // a mobile range Google names no carrier for
+    ['+370 600 04567', 'LT'],
+    ['37060004567', 'LT'],  // the calling code without +
+    ['(0-312) 34567', 'LT'],  // a landline
+    ['06000456', 'LT'],  // a digit short
+    ['0600045675', 'LT'],  // a digit too many
 ];
 
 /**

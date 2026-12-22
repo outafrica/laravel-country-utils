@@ -42041,5 +42041,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(0-600) 04567",
+        "country": "LT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37060004567",
+        "international": "+370 600 04567",
+        "national": "(0-600) 04567",
+        "rfc3966": "tel:+370-600-04567",
+        "country_of": "LT",
+        "carrier": "Tele 2"
+    },
+    {
+        "number": "(0-610) 04567",
+        "country": "LT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37061004567",
+        "international": "+370 610 04567",
+        "national": "(0-610) 04567",
+        "rfc3966": "tel:+370-610-04567",
+        "country_of": "LT",
+        "carrier": "Telia"
+    },
+    {
+        "number": "(0-630) 04567",
+        "country": "LT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37063004567",
+        "international": "+370 630 04567",
+        "national": "(0-630) 04567",
+        "rfc3966": "tel:+370-630-04567",
+        "country_of": "LT",
+        "carrier": "BITĖ"
+    },
+    {
+        "number": "(0-663) 24567",
+        "country": "LT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37066324567",
+        "international": "+370 663 24567",
+        "national": "(0-663) 24567",
+        "rfc3966": "tel:+370-663-24567",
+        "country_of": "LT",
+        "carrier": "Lancelot Telecom"
+    },
+    {
+        "number": "(0-663) 34567",
+        "country": "LT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37066334567",
+        "international": "+370 663 34567",
+        "national": "(0-663) 34567",
+        "rfc3966": "tel:+370-663-34567",
+        "country_of": "LT",
+        "carrier": null
+    },
+    {
+        "number": "+370 600 04567",
+        "country": "LT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37060004567",
+        "international": "+370 600 04567",
+        "national": "(0-600) 04567",
+        "rfc3966": "tel:+370-600-04567",
+        "country_of": "LT",
+        "carrier": "Tele 2"
+    },
+    {
+        "number": "37060004567",
+        "country": "LT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37060004567",
+        "international": "+370 600 04567",
+        "national": "(0-600) 04567",
+        "rfc3966": "tel:+370-600-04567",
+        "country_of": "LT",
+        "carrier": "Tele 2"
+    },
+    {
+        "number": "(0-312) 34567",
+        "country": "LT",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+37031234567",
+        "international": "+370 312 34567",
+        "national": "(0-312) 34567",
+        "rfc3966": "tel:+370-312-34567",
+        "country_of": "LT",
+        "carrier": null
+    },
+    {
+        "number": "06000456",
+        "country": "LT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0600045675",
+        "country": "LT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
