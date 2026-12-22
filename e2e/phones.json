@@ -40808,5 +40808,77 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "1 40234",
+        "country": "NF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+672140234",
+        "international": "+672 1 40234",
+        "national": "1 40234",
+        "rfc3966": "tel:+672-1-40234",
+        "country_of": "NF",
+        "carrier": "REACH"
+    },
+    {
+        "number": "3 50234",
+        "country": "NF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+672350234",
+        "international": "+672 3 50234",
+        "national": "3 50234",
+        "rfc3966": "tel:+672-3-50234",
+        "country_of": "NF",
+        "carrier": "Norfolk Telecom"
+    },
+    {
+        "number": "+672 1 40234",
+        "country": "NF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+672140234",
+        "international": "+672 1 40234",
+        "national": "1 40234",
+        "rfc3966": "tel:+672-1-40234",
+        "country_of": "NF",
+        "carrier": "REACH"
+    },
+    {
+        "number": "672140234",
+        "country": "NF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+672140234",
+        "international": "+672 1 40234",
+        "national": "1 40234",
+        "rfc3966": "tel:+672-1-40234",
+        "country_of": "NF",
+        "carrier": "REACH"
+    },
+    {
+        "number": "10 6609",
+        "country": "NF",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+672106609",
+        "international": "+672 10 6609",
+        "national": "10 6609",
+        "rfc3966": "tel:+672-10-6609",
+        "country_of": "NF",
+        "carrier": null
+    },
+    {
+        "number": "1402345",
+        "country": "NF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

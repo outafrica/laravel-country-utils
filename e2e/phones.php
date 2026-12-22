@@ -2308,6 +2308,12 @@ const MORE = [
     ['6421034567', 'NZ'],  // the calling code without +
     ['03 234 5678', 'NZ'],  // a landline
     ['02103456', 'NZ'],  // a digit short
+    ['1 40234', 'NF'],  // REACH
+    ['3 50234', 'NF'],  // Norfolk Telecom
+    ['+672 1 40234', 'NF'],
+    ['672140234', 'NF'],  // the calling code without +
+    ['10 6609', 'NF'],  // a landline
+    ['1402345', 'NF'],  // a digit too many
 ];
 
 /**
