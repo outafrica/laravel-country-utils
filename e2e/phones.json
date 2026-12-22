@@ -44075,5 +44075,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "06 00 02 34 56",
+        "country": "EH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+212600023456",
+        "international": "+212 6 00 02 34 56",
+        "national": "06 00 02 34 56",
+        "rfc3966": "tel:+212-6-00-02-34-56",
+        "country_of": "MA",
+        "carrier": "Inwi"
+    },
+    {
+        "number": "06 10 02 34 56",
+        "country": "EH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+212610023456",
+        "international": "+212 6 10 02 34 56",
+        "national": "06 10 02 34 56",
+        "rfc3966": "tel:+212-6-10-02-34-56",
+        "country_of": "MA",
+        "carrier": "Maroc Telecom"
+    },
+    {
+        "number": "06 12 02 34 56",
+        "country": "EH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+212612023456",
+        "international": "+212 6 12 02 34 56",
+        "national": "06 12 02 34 56",
+        "rfc3966": "tel:+212-6-12-02-34-56",
+        "country_of": "MA",
+        "carrier": "Orange"
+    },
+    {
+        "number": "06 92 12 34 56",
+        "country": "EH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+212692123456",
+        "international": "+212 6 92 12 34 56",
+        "national": "06 92 12 34 56",
+        "rfc3966": "tel:+212-6-92-12-34-56",
+        "country_of": "MA",
+        "carrier": "Al Hourria Telecom"
+    },
+    {
+        "number": "06 92 02 34 56",
+        "country": "EH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+212692023456",
+        "international": "+212 6 92 02 34 56",
+        "national": "06 92 02 34 56",
+        "rfc3966": "tel:+212-6-92-02-34-56",
+        "country_of": "MA",
+        "carrier": null
+    },
+    {
+        "number": "+212 6 00 02 34 56",
+        "country": "EH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+212600023456",
+        "international": "+212 6 00 02 34 56",
+        "national": "06 00 02 34 56",
+        "rfc3966": "tel:+212-6-00-02-34-56",
+        "country_of": "MA",
+        "carrier": "Inwi"
+    },
+    {
+        "number": "212600023456",
+        "country": "EH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+212600023456",
+        "international": "+212 6 00 02 34 56",
+        "national": "06 00 02 34 56",
+        "rfc3966": "tel:+212-6-00-02-34-56",
+        "country_of": "MA",
+        "carrier": "Inwi"
+    },
+    {
+        "number": "05 28 81 23 45",
+        "country": "EH",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+212528812345",
+        "international": "+212 5 28 81 23 45",
+        "national": "05 28 81 23 45",
+        "rfc3966": "tel:+212-5-28-81-23-45",
+        "country_of": "MA",
+        "carrier": null
+    },
+    {
+        "number": "060002345",
+        "country": "EH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "06000234565",
+        "country": "EH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

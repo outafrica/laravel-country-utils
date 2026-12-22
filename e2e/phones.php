@@ -2587,6 +2587,16 @@ const MORE = [
     ['0262 16 12 34', 'RE'],  // a landline
     ['069202345', 'RE'],  // a digit short
     ['06920234565', 'RE'],  // a digit too many
+    ['06 00 02 34 56', 'EH'],  // Inwi
+    ['06 10 02 34 56', 'EH'],  // Maroc Telecom
+    ['06 12 02 34 56', 'EH'],  // Orange
+    ['06 92 12 34 56', 'EH'],  // Al Hourria Telecom
+    ['06 92 02 34 56', 'EH'],  // a mobile range Google names no carrier for
+    ['+212 6 00 02 34 56', 'EH'],
+    ['212600023456', 'EH'],  // the calling code without +
+    ['05 28 81 23 45', 'EH'],  // a landline
+    ['060002345', 'EH'],  // a digit short
+    ['06000234565', 'EH'],  // a digit too many
 ];
 
 /**
