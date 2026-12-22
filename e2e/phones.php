@@ -1463,6 +1463,13 @@ const MORE = [
     ['21 234', 'CK'],  // a landline
     ['5023', 'CK'],  // a digit short
     ['502345', 'CK'],  // a digit too many
+    ['71 00345', 'WS'],  // Vodafone
+    ['72 00345', 'WS'],  // Digicel
+    ['+685 71 00345', 'WS'],
+    ['6857100345', 'WS'],  // the calling code without +
+    ['22123', 'WS'],  // a landline
+    ['710034', 'WS'],  // a digit short
+    ['71003455', 'WS'],  // a digit too many
 ];
 
 /**

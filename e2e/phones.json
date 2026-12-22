@@ -30915,5 +30915,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "71 00345",
+        "country": "WS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6857100345",
+        "international": "+685 71 00345",
+        "national": "71 00345",
+        "rfc3966": "tel:+685-71-00345",
+        "country_of": "WS",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "72 00345",
+        "country": "WS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6857200345",
+        "international": "+685 72 00345",
+        "national": "72 00345",
+        "rfc3966": "tel:+685-72-00345",
+        "country_of": "WS",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "+685 71 00345",
+        "country": "WS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6857100345",
+        "international": "+685 71 00345",
+        "national": "71 00345",
+        "rfc3966": "tel:+685-71-00345",
+        "country_of": "WS",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "6857100345",
+        "country": "WS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6857100345",
+        "international": "+685 71 00345",
+        "national": "71 00345",
+        "rfc3966": "tel:+685-71-00345",
+        "country_of": "WS",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "22123",
+        "country": "WS",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+68522123",
+        "international": "+685 22123",
+        "national": "22123",
+        "rfc3966": "tel:+685-22123",
+        "country_of": "WS",
+        "carrier": null
+    },
+    {
+        "number": "710034",
+        "country": "WS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "71003455",
+        "country": "WS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
