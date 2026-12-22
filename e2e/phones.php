@@ -1289,6 +1289,16 @@ const MORE = [
     ['809 200 1234', 'DO'],  // toll-free
     ['809 220 123', 'DO'],  // a digit short
     ['809 220 12345', 'DO'],  // a digit too many
+    ['3412 3456', 'HT'],  // Digicel
+    ['3212 3456', 'HT'],  // Natcom
+    ['4512 3456', 'HT'],  // a mobile range Google names no carrier for
+    ['+509 3712 3456', 'HT'],
+    ['50955123456', 'HT'],  // the calling code without +
+    ['2212 3456', 'HT'],  // a landline
+    ['8012 3456', 'HT'],  // toll-free
+    ['9612 3456', 'HT'],  // VoIP
+    ['3412 345', 'HT'],  // a digit short
+    ['3412 34567', 'HT'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
