@@ -2402,6 +2402,17 @@ const MORE = [
     ['01534 456789', 'JE'],  // a landline
     ['0750971234', 'JE'],  // a digit short
     ['075097123455', 'JE'],  // a digit too many
+    ['20 004 567', 'LV'],  // Tele2
+    ['20 104 567', 'LV'],  // Bite Latvia
+    ['20 204 567', 'LV'],  // LMT
+    ['20 944 567', 'LV'],  // Triatel
+    ['22 854 567', 'LV'],  // UNISTARS
+    ['20 904 567', 'LV'],  // a mobile range Google names no carrier for
+    ['+371 20 004 567', 'LV'],
+    ['37120004567', 'LV'],  // the calling code without +
+    ['63 123 456', 'LV'],  // a landline
+    ['2000456', 'LV'],  // a digit short
+    ['200045675', 'LV'],  // a digit too many
 ];
 
 /**
