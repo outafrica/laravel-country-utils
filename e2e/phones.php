@@ -2375,6 +2375,18 @@ const MORE = [
     ['410 1234', 'IS'],  // a landline
     ['611023', 'IS'],  // a digit short
     ['61102345', 'IS'],  // a digit too many
+    ['083 002 3456', 'IE'],  // 3
+    ['085 002 3456', 'IE'],  // Meteor
+    ['086 002 3456', 'IE'],  // O2
+    ['087 002 3456', 'IE'],  // Vodafone
+    ['088 002 3456', 'IE'],  // eMobile
+    ['089 002 3456', 'IE'],  // Eircom
+    ['082 202 3456', 'IE'],  // a mobile range Google names no carrier for
+    ['+353 83 002 3456', 'IE'],
+    ['353830023456', 'IE'],  // the calling code without +
+    ['(022) 12345', 'IE'],  // a landline
+    ['083002345', 'IE'],  // a digit short
+    ['08300234565', 'IE'],  // a digit too many
 ];
 
 /**
