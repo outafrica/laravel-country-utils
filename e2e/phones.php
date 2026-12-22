@@ -1687,6 +1687,15 @@ const MORE = [
     ['2123 4567', 'HK'],  // a landline
     ['4060456', 'HK'],  // a digit short
     ['406045675', 'HK'],  // a digit too many
+    ['3005 3456', 'CR'],  // Kolbi ICE
+    ['6000 3456', 'CR'],  // Movistar
+    ['7000 3456', 'CR'],  // Claro
+    ['7302 3456', 'CR'],  // a mobile range Google names no carrier for
+    ['+506 3005 3456', 'CR'],
+    ['50630053456', 'CR'],  // the calling code without +
+    ['2212 3456', 'CR'],  // a landline
+    ['3005345', 'CR'],  // a digit short
+    ['300534565', 'CR'],  // a digit too many
 ];
 
 /**

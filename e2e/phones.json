@@ -33533,5 +33533,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "3005 3456",
+        "country": "CR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50630053456",
+        "international": "+506 3005 3456",
+        "national": "3005 3456",
+        "rfc3966": "tel:+506-3005-3456",
+        "country_of": "CR",
+        "carrier": "Kolbi ICE"
+    },
+    {
+        "number": "6000 3456",
+        "country": "CR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50660003456",
+        "international": "+506 6000 3456",
+        "national": "6000 3456",
+        "rfc3966": "tel:+506-6000-3456",
+        "country_of": "CR",
+        "carrier": "Movistar"
+    },
+    {
+        "number": "7000 3456",
+        "country": "CR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50670003456",
+        "international": "+506 7000 3456",
+        "national": "7000 3456",
+        "rfc3966": "tel:+506-7000-3456",
+        "country_of": "CR",
+        "carrier": "Claro"
+    },
+    {
+        "number": "7302 3456",
+        "country": "CR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50673023456",
+        "international": "+506 7302 3456",
+        "national": "7302 3456",
+        "rfc3966": "tel:+506-7302-3456",
+        "country_of": "CR",
+        "carrier": null
+    },
+    {
+        "number": "+506 3005 3456",
+        "country": "CR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50630053456",
+        "international": "+506 3005 3456",
+        "national": "3005 3456",
+        "rfc3966": "tel:+506-3005-3456",
+        "country_of": "CR",
+        "carrier": "Kolbi ICE"
+    },
+    {
+        "number": "50630053456",
+        "country": "CR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50630053456",
+        "international": "+506 3005 3456",
+        "national": "3005 3456",
+        "rfc3966": "tel:+506-3005-3456",
+        "country_of": "CR",
+        "carrier": "Kolbi ICE"
+    },
+    {
+        "number": "2212 3456",
+        "country": "CR",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+50622123456",
+        "international": "+506 2212 3456",
+        "national": "2212 3456",
+        "rfc3966": "tel:+506-2212-3456",
+        "country_of": "CR",
+        "carrier": null
+    },
+    {
+        "number": "3005345",
+        "country": "CR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "300534565",
+        "country": "CR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
