@@ -29904,5 +29904,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": true
+    },
+    {
+        "number": "57004567",
+        "country": "BO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59157004567",
+        "international": "+591 57004567",
+        "national": "57004567",
+        "rfc3966": "tel:+591-57004567",
+        "country_of": "BO",
+        "carrier": "Entel"
+    },
+    {
+        "number": "60004567",
+        "country": "BO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59160004567",
+        "international": "+591 60004567",
+        "national": "60004567",
+        "rfc3966": "tel:+591-60004567",
+        "country_of": "BO",
+        "carrier": "Nuevatel"
+    },
+    {
+        "number": "62004567",
+        "country": "BO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59162004567",
+        "international": "+591 62004567",
+        "national": "62004567",
+        "rfc3966": "tel:+591-62004567",
+        "country_of": "BO",
+        "carrier": "Tigo"
+    },
+    {
+        "number": "66004567",
+        "country": "BO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59166004567",
+        "international": "+591 66004567",
+        "national": "66004567",
+        "rfc3966": "tel:+591-66004567",
+        "country_of": "BO",
+        "carrier": null
+    },
+    {
+        "number": "+591 57004567",
+        "country": "BO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59157004567",
+        "international": "+591 57004567",
+        "national": "57004567",
+        "rfc3966": "tel:+591-57004567",
+        "country_of": "BO",
+        "carrier": "Entel"
+    },
+    {
+        "number": "59157004567",
+        "country": "BO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+59157004567",
+        "international": "+591 57004567",
+        "national": "57004567",
+        "rfc3966": "tel:+591-57004567",
+        "country_of": "BO",
+        "carrier": "Entel"
+    },
+    {
+        "number": "2 2123456",
+        "country": "BO",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+59122123456",
+        "international": "+591 2 2123456",
+        "national": "2 2123456",
+        "rfc3966": "tel:+591-2-2123456",
+        "country_of": "BO",
+        "carrier": null
+    },
+    {
+        "number": "5700456",
+        "country": "BO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "570045675",
+        "country": "BO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

@@ -1376,6 +1376,15 @@ const MORE = [
     ['011 2345-6789', 'AR'],  // a landline
     ['0675345678', 'AR'],  // a digit short
     ['067534567895', 'AR'],  // a digit too many
+    ['57004567', 'BO'],  // Entel
+    ['60004567', 'BO'],  // Nuevatel
+    ['62004567', 'BO'],  // Tigo
+    ['66004567', 'BO'],  // a mobile range Google names no carrier for
+    ['+591 57004567', 'BO'],
+    ['59157004567', 'BO'],  // the calling code without +
+    ['2 2123456', 'BO'],  // a landline
+    ['5700456', 'BO'],  // a digit short
+    ['570045675', 'BO'],  // a digit too many
 ];
 
 /**
