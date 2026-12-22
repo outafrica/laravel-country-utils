@@ -2103,6 +2103,12 @@ const MORE = [
     ['(869) 236-1234', 'KN'],  // a landline
     ['869665291', 'KN'],  // a digit short
     ['86966529175', 'KN'],  // a digit too many
+    ['(758) 284-5678', 'LC'],  // Cable & Wireless
+    ['+1 758-284-5678', 'LC'],
+    ['17582845678', 'LC'],  // the calling code without +
+    ['(758) 430-5678', 'LC'],  // a landline
+    ['758284567', 'LC'],  // a digit short
+    ['75828456785', 'LC'],  // a digit too many
 ];
 
 /**

@@ -38467,5 +38467,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(758) 284-5678",
+        "country": "LC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17582845678",
+        "international": "+1 758-284-5678",
+        "national": "(758) 284-5678",
+        "rfc3966": "tel:+1-758-284-5678",
+        "country_of": "LC",
+        "carrier": "Cable & Wireless"
+    },
+    {
+        "number": "+1 758-284-5678",
+        "country": "LC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17582845678",
+        "international": "+1 758-284-5678",
+        "national": "(758) 284-5678",
+        "rfc3966": "tel:+1-758-284-5678",
+        "country_of": "LC",
+        "carrier": "Cable & Wireless"
+    },
+    {
+        "number": "17582845678",
+        "country": "LC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17582845678",
+        "international": "+1 758-284-5678",
+        "national": "(758) 284-5678",
+        "rfc3966": "tel:+1-758-284-5678",
+        "country_of": "LC",
+        "carrier": "Cable & Wireless"
+    },
+    {
+        "number": "(758) 430-5678",
+        "country": "LC",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+17584305678",
+        "international": "+1 758-430-5678",
+        "national": "(758) 430-5678",
+        "rfc3966": "tel:+1-758-430-5678",
+        "country_of": "LC",
+        "carrier": null
+    },
+    {
+        "number": "758284567",
+        "country": "LC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "75828456785",
+        "country": "LC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
