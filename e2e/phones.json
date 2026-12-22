@@ -43128,5 +43128,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "060 003 456",
+        "country": "ME",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38260003456",
+        "international": "+382 60 003 456",
+        "national": "060 003 456",
+        "rfc3966": "tel:+382-60-003-456",
+        "country_of": "ME",
+        "carrier": "m:tel"
+    },
+    {
+        "number": "063 003 456",
+        "country": "ME",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38263003456",
+        "international": "+382 63 003 456",
+        "national": "063 003 456",
+        "rfc3966": "tel:+382-63-003-456",
+        "country_of": "ME",
+        "carrier": "Telenor"
+    },
+    {
+        "number": "066 003 456",
+        "country": "ME",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38266003456",
+        "international": "+382 66 003 456",
+        "national": "066 003 456",
+        "rfc3966": "tel:+382-66-003-456",
+        "country_of": "ME",
+        "carrier": "Telekom"
+    },
+    {
+        "number": "+382 60 003 456",
+        "country": "ME",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38260003456",
+        "international": "+382 60 003 456",
+        "national": "060 003 456",
+        "rfc3966": "tel:+382-60-003-456",
+        "country_of": "ME",
+        "carrier": "m:tel"
+    },
+    {
+        "number": "38260003456",
+        "country": "ME",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+38260003456",
+        "international": "+382 60 003 456",
+        "national": "060 003 456",
+        "rfc3966": "tel:+382-60-003-456",
+        "country_of": "ME",
+        "carrier": "m:tel"
+    },
+    {
+        "number": "030 234 567",
+        "country": "ME",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+38230234567",
+        "international": "+382 30 234 567",
+        "national": "030 234 567",
+        "rfc3966": "tel:+382-30-234-567",
+        "country_of": "ME",
+        "carrier": null
+    },
+    {
+        "number": "06000345",
+        "country": "ME",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0600034565",
+        "country": "ME",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

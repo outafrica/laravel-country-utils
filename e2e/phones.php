@@ -2504,6 +2504,14 @@ const MORE = [
     ['2100 1234', 'MT'],  // a landline
     ['7210123', 'MT'],  // a digit short
     ['721012345', 'MT'],  // a digit too many
+    ['060 003 456', 'ME'],  // m:tel
+    ['063 003 456', 'ME'],  // Telenor
+    ['066 003 456', 'ME'],  // Telekom
+    ['+382 60 003 456', 'ME'],
+    ['38260003456', 'ME'],  // the calling code without +
+    ['030 234 567', 'ME'],  // a landline
+    ['06000345', 'ME'],  // a digit short
+    ['0600034565', 'ME'],  // a digit too many
 ];
 
 /**
