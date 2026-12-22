@@ -960,6 +960,16 @@ const MORE = [
     ['091 234 567', 'VN'],  // a digit short
     ['0912 345 6789', 'VN'],  // a digit too many
     ['+66 81 234 5678', 'VN'],  // a Thai mobile is not Vietnamese
+    ['7721 2345', 'TL'],  // Timor Telecom
+    ['7312 3456', 'TL'],  // Telkomcel
+    ['7612 3456', 'TL'],  // Viettel (Telemor brand)
+    ['7912 3456', 'TL'],  // not a range in use
+    ['+670 7612 3456', 'TL'],
+    ['67076123456', 'TL'],  // the calling code without +
+    ['331 2345', 'TL'],  // a landline
+    ['7612 345', 'TL'],  // a digit short
+    ['7612 34567', 'TL'],  // a digit too many
+    ['+62 812 3456 7890', 'TL'],  // an Indonesian mobile is not from Timor-Leste
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
