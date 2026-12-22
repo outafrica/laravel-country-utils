@@ -1567,6 +1567,14 @@ const MORE = [
     ['5312 3456', 'MN'],  // a landline
     ['5000345', 'MN'],  // a digit short
     ['500034565', 'MN'],  // a digit too many
+    ['010-000-0000', 'KR'],  // LG U+
+    ['010-200-0000', 'KR'],  // SKTellink
+    ['010-300-0000', 'KR'],  // KT
+    ['010-100-0000', 'KR'],  // a mobile range Google names no carrier for
+    ['+82 10-000-0000', 'KR'],
+    ['82100000000', 'KR'],  // the calling code without +
+    ['02-212-3456', 'KR'],  // a landline
+    ['010000000', 'KR'],  // a digit short
 ];
 
 /**

@@ -32135,5 +32135,103 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "010-000-0000",
+        "country": "KR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+82100000000",
+        "international": "+82 10-000-0000",
+        "national": "010-000-0000",
+        "rfc3966": "tel:+82-10-000-0000",
+        "country_of": "KR",
+        "carrier": "LG U+"
+    },
+    {
+        "number": "010-200-0000",
+        "country": "KR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+82102000000",
+        "international": "+82 10-200-0000",
+        "national": "010-200-0000",
+        "rfc3966": "tel:+82-10-200-0000",
+        "country_of": "KR",
+        "carrier": "SKTellink"
+    },
+    {
+        "number": "010-300-0000",
+        "country": "KR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+82103000000",
+        "international": "+82 10-300-0000",
+        "national": "010-300-0000",
+        "rfc3966": "tel:+82-10-300-0000",
+        "country_of": "KR",
+        "carrier": "KT"
+    },
+    {
+        "number": "010-100-0000",
+        "country": "KR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+82101000000",
+        "international": "+82 10-100-0000",
+        "national": "010-100-0000",
+        "rfc3966": "tel:+82-10-100-0000",
+        "country_of": "KR",
+        "carrier": null
+    },
+    {
+        "number": "+82 10-000-0000",
+        "country": "KR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+82100000000",
+        "international": "+82 10-000-0000",
+        "national": "010-000-0000",
+        "rfc3966": "tel:+82-10-000-0000",
+        "country_of": "KR",
+        "carrier": "LG U+"
+    },
+    {
+        "number": "82100000000",
+        "country": "KR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+82100000000",
+        "international": "+82 10-000-0000",
+        "national": "010-000-0000",
+        "rfc3966": "tel:+82-10-000-0000",
+        "country_of": "KR",
+        "carrier": "LG U+"
+    },
+    {
+        "number": "02-212-3456",
+        "country": "KR",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+8222123456",
+        "international": "+82 2-212-3456",
+        "national": "02-212-3456",
+        "rfc3966": "tel:+82-2-212-3456",
+        "country_of": "KR",
+        "carrier": null
+    },
+    {
+        "number": "010000000",
+        "country": "KR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
