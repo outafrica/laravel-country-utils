@@ -1715,6 +1715,18 @@ const MORE = [
     ['12012550123', 'US'],  // the calling code without +
     ['201255012', 'US'],  // a digit short
     ['20125501235', 'US'],  // a digit too many
+    ['0400 045 678', 'AU'],  // Telstra
+    ['0401 045 678', 'AU'],  // Optus
+    ['0404 045 678', 'AU'],  // Vodafone
+    ['0420 045 678', 'AU'],  // Symbio Networks
+    ['0420 145 678', 'AU'],  // Pivotel Satellite
+    ['0440 045 678', 'AU'],  // Aazad distribution discretionary trust
+    ['0444 045 678', 'AU'],  // a mobile range Google names no carrier for
+    ['+61 400 045 678', 'AU'],
+    ['61400045678', 'AU'],  // the calling code without +
+    ['(02) 1234 5678', 'AU'],  // a landline
+    ['040004567', 'AU'],  // a digit short
+    ['04000456785', 'AU'],  // a digit too many
 ];
 
 /**
