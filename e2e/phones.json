@@ -30560,5 +30560,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "7000 3456",
+        "country": "PG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67570003456",
+        "international": "+675 7000 3456",
+        "national": "7000 3456",
+        "rfc3966": "tel:+675-7000-3456",
+        "country_of": "PG",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "7500 3456",
+        "country": "PG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67575003456",
+        "international": "+675 7500 3456",
+        "national": "7500 3456",
+        "rfc3966": "tel:+675-7500-3456",
+        "country_of": "PG",
+        "carrier": "bmobile"
+    },
+    {
+        "number": "8100 3456",
+        "country": "PG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67581003456",
+        "international": "+675 8100 3456",
+        "national": "8100 3456",
+        "rfc3966": "tel:+675-8100-3456",
+        "country_of": "PG",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "+675 7000 3456",
+        "country": "PG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67570003456",
+        "international": "+675 7000 3456",
+        "national": "7000 3456",
+        "rfc3966": "tel:+675-7000-3456",
+        "country_of": "PG",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "67570003456",
+        "country": "PG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+67570003456",
+        "international": "+675 7000 3456",
+        "national": "7000 3456",
+        "rfc3966": "tel:+675-7000-3456",
+        "country_of": "PG",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "312 3456",
+        "country": "PG",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+6753123456",
+        "international": "+675 312 3456",
+        "national": "312 3456",
+        "rfc3966": "tel:+675-312-3456",
+        "country_of": "PG",
+        "carrier": null
+    },
+    {
+        "number": "7000345",
+        "country": "PG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "700034565",
+        "country": "PG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

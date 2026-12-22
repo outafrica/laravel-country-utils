@@ -1432,6 +1432,14 @@ const MORE = [
     ['321 2345', 'FJ'],  // a landline
     ['200034', 'FJ'],  // a digit short
     ['20003455', 'FJ'],  // a digit too many
+    ['7000 3456', 'PG'],  // Digicel
+    ['7500 3456', 'PG'],  // bmobile
+    ['8100 3456', 'PG'],  // Vodafone
+    ['+675 7000 3456', 'PG'],
+    ['67570003456', 'PG'],  // the calling code without +
+    ['312 3456', 'PG'],  // a landline
+    ['7000345', 'PG'],  // a digit short
+    ['700034565', 'PG'],  // a digit too many
 ];
 
 /**
