@@ -1881,6 +1881,16 @@ const MORE = [
     ['21 234 5678', 'PT'],  // a landline
     ['16934567', 'PT'],  // a digit short
     ['1693456785', 'PT'],  // a digit too many
+    ['060 034567', 'RS'],  // A1
+    ['062 034567', 'RS'],  // Telenor
+    ['064 034567', 'RS'],  // Telekom Srbija a.d.
+    ['067 1034567', 'RS'],  // Ringtel
+    ['067 8034567', 'RS'],  // Vectone Mobile
+    ['067 0034567', 'RS'],  // a mobile range Google names no carrier for
+    ['+381 60 034567', 'RS'],
+    ['38160034567', 'RS'],  // the calling code without +
+    ['010 234567', 'RS'],  // a landline
+    ['06003456', 'RS'],  // a digit short
 ];
 
 /**
