@@ -1311,6 +1311,15 @@ const MORE = [
     ['876 601 1234', 'JM'],  // a landline
     ['876 240 123', 'JM'],  // a digit short
     ['876 240 12345', 'JM'],  // a digit too many
+    ['600 1234', 'BZ'],  // Belize Telemedia Ltd (Digi)
+    ['650 1234', 'BZ'],  // Speednet (Smart)
+    ['657 1234', 'BZ'],  // a mobile range Google names no carrier for
+    ['+501 610 1234', 'BZ'],
+    ['5016601234', 'BZ'],  // the calling code without +
+    ['222 1234', 'BZ'],  // a landline
+    ['822 1234', 'BZ'],  // a landline
+    ['600 123', 'BZ'],  // a digit short
+    ['600 12345', 'BZ'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
