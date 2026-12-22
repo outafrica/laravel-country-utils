@@ -37639,5 +37639,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(345) 323-1234",
+        "country": "KY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+13453231234",
+        "international": "+1 345-323-1234",
+        "national": "(345) 323-1234",
+        "rfc3966": "tel:+1-345-323-1234",
+        "country_of": "KY",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(345) 923-1234",
+        "country": "KY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+13459231234",
+        "international": "+1 345-923-1234",
+        "national": "(345) 923-1234",
+        "rfc3966": "tel:+1-345-923-1234",
+        "country_of": "KY",
+        "carrier": null
+    },
+    {
+        "number": "+1 345-323-1234",
+        "country": "KY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+13453231234",
+        "international": "+1 345-323-1234",
+        "national": "(345) 323-1234",
+        "rfc3966": "tel:+1-345-323-1234",
+        "country_of": "KY",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "13453231234",
+        "country": "KY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+13453231234",
+        "international": "+1 345-323-1234",
+        "national": "(345) 323-1234",
+        "rfc3966": "tel:+1-345-323-1234",
+        "country_of": "KY",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(345) 222-1234",
+        "country": "KY",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+13452221234",
+        "international": "+1 345-222-1234",
+        "national": "(345) 222-1234",
+        "rfc3966": "tel:+1-345-222-1234",
+        "country_of": "KY",
+        "carrier": null
+    },
+    {
+        "number": "345323123",
+        "country": "KY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "34532312345",
+        "country": "KY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

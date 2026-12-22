@@ -2031,6 +2031,13 @@ const MORE = [
     ['715 1234', 'BQ'],  // a landline
     ['318123', 'BQ'],  // a digit short
     ['31812345', 'BQ'],  // a digit too many
+    ['(345) 323-1234', 'KY'],  // Digicel
+    ['(345) 923-1234', 'KY'],  // a mobile range Google names no carrier for
+    ['+1 345-323-1234', 'KY'],
+    ['13453231234', 'KY'],  // the calling code without +
+    ['(345) 222-1234', 'KY'],  // a landline
+    ['345323123', 'KY'],  // a digit short
+    ['34532312345', 'KY'],  // a digit too many
 ];
 
 /**
