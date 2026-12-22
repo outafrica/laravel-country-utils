@@ -2285,6 +2285,18 @@ const MORE = [
     ['(08) 9164 1234', 'CX'],  // a landline
     ['040004567', 'CX'],  // a digit short
     ['04000456785', 'CX'],  // a digit too many
+    ['0400 045 678', 'CC'],  // Telstra
+    ['0401 045 678', 'CC'],  // Optus
+    ['0404 045 678', 'CC'],  // Vodafone
+    ['0420 045 678', 'CC'],  // Symbio Networks
+    ['0420 145 678', 'CC'],  // Pivotel Satellite
+    ['0440 045 678', 'CC'],  // Aazad distribution discretionary trust
+    ['0444 045 678', 'CC'],  // a mobile range Google names no carrier for
+    ['+61 400 045 678', 'CC'],
+    ['61400045678', 'CC'],  // the calling code without +
+    ['(08) 9162 1234', 'CC'],  // a landline
+    ['040004567', 'CC'],  // a digit short
+    ['04000456785', 'CC'],  // a digit too many
 ];
 
 /**
