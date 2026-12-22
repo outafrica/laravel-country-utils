@@ -1935,6 +1935,18 @@ const MORE = [
     ['012 34 56 78', 'BE'],  // a landline
     ['045100123', 'BE'],  // a digit short
     ['04510012345', 'BE'],  // a digit too many
+    ['06 00 04 56 78', 'FR'],  // Free Mobile
+    ['06 00 14 56 78', 'FR'],  // Orange France
+    ['06 00 24 56 78', 'FR'],  // SFR
+    ['06 00 34 56 78', 'FR'],  // Bouygues
+    ['06 00 44 56 78', 'FR'],  // OUTREMER TELECOM
+    ['06 00 54 56 78', 'FR'],  // Only (Telco OI)
+    ['06 41 74 56 78', 'FR'],  // a mobile range Google names no carrier for
+    ['+33 6 00 04 56 78', 'FR'],
+    ['33600045678', 'FR'],  // the calling code without +
+    ['01 23 45 67 89', 'FR'],  // a landline
+    ['060004567', 'FR'],  // a digit short
+    ['06000456785', 'FR'],  // a digit too many
 ];
 
 /**
