@@ -40047,5 +40047,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "87 00 34 56",
+        "country": "PF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68987003456",
+        "international": "+689 87 00 34 56",
+        "national": "87 00 34 56",
+        "rfc3966": "tel:+689-87-00-34-56",
+        "country_of": "PF",
+        "carrier": "Vini"
+    },
+    {
+        "number": "88 00 34 56",
+        "country": "PF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68988003456",
+        "international": "+689 88 00 34 56",
+        "national": "88 00 34 56",
+        "rfc3966": "tel:+689-88-00-34-56",
+        "country_of": "PF",
+        "carrier": "Viti"
+    },
+    {
+        "number": "89 00 34 56",
+        "country": "PF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68989003456",
+        "international": "+689 89 00 34 56",
+        "national": "89 00 34 56",
+        "rfc3966": "tel:+689-89-00-34-56",
+        "country_of": "PF",
+        "carrier": "Vodafone"
+    },
+    {
+        "number": "+689 87 00 34 56",
+        "country": "PF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68987003456",
+        "international": "+689 87 00 34 56",
+        "national": "87 00 34 56",
+        "rfc3966": "tel:+689-87-00-34-56",
+        "country_of": "PF",
+        "carrier": "Vini"
+    },
+    {
+        "number": "68987003456",
+        "country": "PF",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+68987003456",
+        "international": "+689 87 00 34 56",
+        "national": "87 00 34 56",
+        "rfc3966": "tel:+689-87-00-34-56",
+        "country_of": "PF",
+        "carrier": "Vini"
+    },
+    {
+        "number": "40 41 23 45",
+        "country": "PF",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+68940412345",
+        "international": "+689 40 41 23 45",
+        "national": "40 41 23 45",
+        "rfc3966": "tel:+689-40-41-23-45",
+        "country_of": "PF",
+        "carrier": null
+    },
+    {
+        "number": "8700345",
+        "country": "PF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "870034565",
+        "country": "PF",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

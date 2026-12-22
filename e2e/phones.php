@@ -2243,6 +2243,14 @@ const MORE = [
     ['(684) 622-1234', 'AS'],  // a landline
     ['684733123', 'AS'],  // a digit short
     ['68473312345', 'AS'],  // a digit too many
+    ['87 00 34 56', 'PF'],  // Vini
+    ['88 00 34 56', 'PF'],  // Viti
+    ['89 00 34 56', 'PF'],  // Vodafone
+    ['+689 87 00 34 56', 'PF'],
+    ['68987003456', 'PF'],  // the calling code without +
+    ['40 41 23 45', 'PF'],  // a landline
+    ['8700345', 'PF'],  // a digit short
+    ['870034565', 'PF'],  // a digit too many
 ];
 
 /**
