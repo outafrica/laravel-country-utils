@@ -1535,6 +1535,17 @@ const MORE = [
     ['010 1234 5678', 'CN'],  // a landline
     ['1300345678', 'CN'],  // a digit short
     ['130034567895', 'CN'],  // a digit too many
+    ['070-1034-5678', 'JP'],  // NTT Docomo
+    ['070-1134-5678', 'JP'],  // Softbank
+    ['070-2034-5678', 'JP'],  // KDDI
+    ['070-3834-5678', 'JP'],  // Okinawa Cellular
+    ['070-8334-5678', 'JP'],  // Rakuten Communications
+    ['060-1034-5678', 'JP'],  // a mobile range Google names no carrier for
+    ['+81 70-1034-5678', 'JP'],
+    ['817010345678', 'JP'],  // the calling code without +
+    ['03-1234-5678', 'JP'],  // a landline
+    ['0701034567', 'JP'],  // a digit short
+    ['070103456785', 'JP'],  // a digit too many
 ];
 
 /**
