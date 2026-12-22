@@ -38888,5 +38888,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(284) 300-1234",
+        "country": "VG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12843001234",
+        "international": "+1 284-300-1234",
+        "national": "(284) 300-1234",
+        "rfc3966": "tel:+1-284-300-1234",
+        "country_of": "VG",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "+1 284-300-1234",
+        "country": "VG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12843001234",
+        "international": "+1 284-300-1234",
+        "national": "(284) 300-1234",
+        "rfc3966": "tel:+1-284-300-1234",
+        "country_of": "VG",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "12843001234",
+        "country": "VG",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+12843001234",
+        "international": "+1 284-300-1234",
+        "national": "(284) 300-1234",
+        "rfc3966": "tel:+1-284-300-1234",
+        "country_of": "VG",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "(284) 229-1234",
+        "country": "VG",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+12842291234",
+        "international": "+1 284-229-1234",
+        "national": "(284) 229-1234",
+        "rfc3966": "tel:+1-284-229-1234",
+        "country_of": "VG",
+        "carrier": null
+    },
+    {
+        "number": "284300123",
+        "country": "VG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "28430012345",
+        "country": "VG",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

@@ -2140,6 +2140,12 @@ const MORE = [
     ['(649) 712-1234', 'TC'],  // a landline
     ['649231123', 'TC'],  // a digit short
     ['64923112345', 'TC'],  // a digit too many
+    ['(284) 300-1234', 'VG'],  // Digicel
+    ['+1 284-300-1234', 'VG'],
+    ['12843001234', 'VG'],  // the calling code without +
+    ['(284) 229-1234', 'VG'],  // a landline
+    ['284300123', 'VG'],  // a digit short
+    ['28430012345', 'VG'],  // a digit too many
 ];
 
 /**
