@@ -2552,6 +2552,13 @@ const MORE = [
     ['62889', 'AC'],  // a landline
     ['2012', 'AC'],  // a digit short
     ['201235', 'AC'],  // a digit too many
+    ['51234', 'SH'],  // Sure South Atlantic Ltd
+    ['50234', 'SH'],  // a mobile range Google names no carrier for
+    ['+290 51234', 'SH'],
+    ['29051234', 'SH'],  // the calling code without +
+    ['22158', 'SH'],  // a landline
+    ['5123', 'SH'],  // a digit short
+    ['512345', 'SH'],  // a digit too many
 ];
 
 /**

@@ -43680,5 +43680,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "51234",
+        "country": "SH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+29051234",
+        "international": "+290 51234",
+        "national": "51234",
+        "rfc3966": "tel:+290-51234",
+        "country_of": "SH",
+        "carrier": "Sure South Atlantic Ltd"
+    },
+    {
+        "number": "50234",
+        "country": "SH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+29050234",
+        "international": "+290 50234",
+        "national": "50234",
+        "rfc3966": "tel:+290-50234",
+        "country_of": "SH",
+        "carrier": null
+    },
+    {
+        "number": "+290 51234",
+        "country": "SH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+29051234",
+        "international": "+290 51234",
+        "national": "51234",
+        "rfc3966": "tel:+290-51234",
+        "country_of": "SH",
+        "carrier": "Sure South Atlantic Ltd"
+    },
+    {
+        "number": "29051234",
+        "country": "SH",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+29051234",
+        "international": "+290 51234",
+        "national": "51234",
+        "rfc3966": "tel:+290-51234",
+        "country_of": "SH",
+        "carrier": "Sure South Atlantic Ltd"
+    },
+    {
+        "number": "22158",
+        "country": "SH",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+29022158",
+        "international": "+290 22158",
+        "national": "22158",
+        "rfc3966": "tel:+290-22158",
+        "country_of": "SH",
+        "carrier": null
+    },
+    {
+        "number": "5123",
+        "country": "SH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "512345",
+        "country": "SH",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
