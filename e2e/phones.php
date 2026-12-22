@@ -1233,6 +1233,18 @@ const MORE = [
     ['2212 3456', 'CY'],  // a landline
     ['9912 345', 'CY'],  // a digit short
     ['9912 34567', 'CY'],  // a digit too many
+    ['555 12 34 56', 'GE'],  // Silknet
+    ['568 12 34 56', 'GE'],  // Cellfie
+    ['599 12 34 56', 'GE'],  // MagtiCom
+    ['559 12 34 56', 'GE'],  // Globalcell
+    ['578 12 34 56', 'GE'],  // a mobile range Google names no carrier for
+    ['+995 599 12 34 56', 'GE'],
+    ['995591123456', 'GE'],  // the calling code without +
+    ['0 599 12 34 56', 'GE'],  // with the trunk 0
+    ['560 12 34 56', 'GE'],  // 560 isn't a mobile range
+    ['32 212 34 56', 'GE'],  // a landline in Tbilisi
+    ['599 12 34 5', 'GE'],  // a digit short
+    ['599 12 34 567', 'GE'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
