@@ -1891,6 +1891,17 @@ const MORE = [
     ['38160034567', 'RS'],  // the calling code without +
     ['010 234567', 'RS'],  // a landline
     ['06003456', 'RS'],  // a digit short
+    ['030 004 567', 'SI'],  // A1
+    ['031 004 567', 'SI'],  // Telekom Slovenije
+    ['064 004 567', 'SI'],  // T-2
+    ['065 104 567', 'SI'],  // SŽ - Infrastruktura
+    ['065 564 567', 'SI'],  // Sloexport
+    ['065 604 567', 'SI'],  // SoftNet
+    ['+386 30 004 567', 'SI'],
+    ['38630004567', 'SI'],  // the calling code without +
+    ['(01) 234 56 78', 'SI'],  // a landline
+    ['03000456', 'SI'],  // a digit short
+    ['0300045675', 'SI'],  // a digit too many
 ];
 
 /**
