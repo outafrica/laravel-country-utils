@@ -1902,6 +1902,18 @@ const MORE = [
     ['(01) 234 56 78', 'SI'],  // a landline
     ['03000456', 'SI'],  // a digit short
     ['0300045675', 'SI'],  // a digit too many
+    ['600 04 56 78', 'ES'],  // Vodafone
+    ['601 64 56 78', 'ES'],  // Orange
+    ['602 04 56 78', 'ES'],  // Lycamobile
+    ['602 24 56 78', 'ES'],  // Oceans
+    ['602 44 56 78', 'ES'],  // Yoigo
+    ['602 74 56 78', 'ES'],  // Lebara
+    ['621 74 56 78', 'ES'],  // a mobile range Google names no carrier for
+    ['+34 600 04 56 78', 'ES'],
+    ['34600045678', 'ES'],  // the calling code without +
+    ['810 12 34 56', 'ES'],  // a landline
+    ['60004567', 'ES'],  // a digit short
+    ['6000456785', 'ES'],  // a digit too many
 ];
 
 /**
