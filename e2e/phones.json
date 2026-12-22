@@ -29733,5 +29733,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "5500 4567",
+        "country": "NI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50555004567",
+        "international": "+505 5500 4567",
+        "national": "5500 4567",
+        "rfc3966": "tel:+505-5500-4567",
+        "country_of": "NI",
+        "carrier": "Claro"
+    },
+    {
+        "number": "6200 4567",
+        "country": "NI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50562004567",
+        "international": "+505 6200 4567",
+        "national": "6200 4567",
+        "rfc3966": "tel:+505-6200-4567",
+        "country_of": "NI",
+        "carrier": "CooTel"
+    },
+    {
+        "number": "7500 4567",
+        "country": "NI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50575004567",
+        "international": "+505 7500 4567",
+        "national": "7500 4567",
+        "rfc3966": "tel:+505-7500-4567",
+        "country_of": "NI",
+        "carrier": "Movistar"
+    },
+    {
+        "number": "8000 4567",
+        "country": "NI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50580004567",
+        "international": "+505 8000 4567",
+        "national": "8000 4567",
+        "rfc3966": "tel:+505-8000-4567",
+        "country_of": "NI",
+        "carrier": null
+    },
+    {
+        "number": "+505 5500 4567",
+        "country": "NI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50555004567",
+        "international": "+505 5500 4567",
+        "national": "5500 4567",
+        "rfc3966": "tel:+505-5500-4567",
+        "country_of": "NI",
+        "carrier": "Claro"
+    },
+    {
+        "number": "50555004567",
+        "country": "NI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+50555004567",
+        "international": "+505 5500 4567",
+        "national": "5500 4567",
+        "rfc3966": "tel:+505-5500-4567",
+        "country_of": "NI",
+        "carrier": "Claro"
+    },
+    {
+        "number": "2123 4567",
+        "country": "NI",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+50521234567",
+        "international": "+505 2123 4567",
+        "national": "2123 4567",
+        "rfc3966": "tel:+505-2123-4567",
+        "country_of": "NI",
+        "carrier": null
+    },
+    {
+        "number": "5500456",
+        "country": "NI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "550045675",
+        "country": "NI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

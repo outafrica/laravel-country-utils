@@ -1361,6 +1361,15 @@ const MORE = [
     ['200 123 4567', 'MX'],  // a landline
     ['220023456', 'MX'],  // a digit short
     ['22002345675', 'MX'],  // a digit too many
+    ['5500 4567', 'NI'],  // Claro
+    ['6200 4567', 'NI'],  // CooTel
+    ['7500 4567', 'NI'],  // Movistar
+    ['8000 4567', 'NI'],  // a mobile range Google names no carrier for
+    ['+505 5500 4567', 'NI'],
+    ['50555004567', 'NI'],  // the calling code without +
+    ['2123 4567', 'NI'],  // a landline
+    ['5500456', 'NI'],  // a digit short
+    ['550045675', 'NI'],  // a digit too many
 ];
 
 /**
