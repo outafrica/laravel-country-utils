@@ -1355,6 +1355,1248 @@ const MORE = [
     ['9012 345', 'HN'],  // a digit short
     ['9012 34567', 'HN'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
+    ['220 023 4567', 'MX'],  // Google names no carrier; a mobile or landline range
+    ['+52 220 023 4567', 'MX'],
+    ['522200234567', 'MX'],  // the calling code without +
+    ['200 123 4567', 'MX'],  // a landline
+    ['220023456', 'MX'],  // a digit short
+    ['22002345675', 'MX'],  // a digit too many
+    ['5500 4567', 'NI'],  // Claro
+    ['6200 4567', 'NI'],  // CooTel
+    ['7500 4567', 'NI'],  // Movistar
+    ['8000 4567', 'NI'],  // a mobile range Google names no carrier for
+    ['+505 5500 4567', 'NI'],
+    ['50555004567', 'NI'],  // the calling code without +
+    ['2123 4567', 'NI'],  // a landline
+    ['5500456', 'NI'],  // a digit short
+    ['550045675', 'NI'],  // a digit too many
+    ['0675-345-6789', 'AR'],  // Google names no carrier
+    ['+54 675-345-6789', 'AR'],
+    ['546753456789', 'AR'],  // the calling code without +
+    ['011 2345-6789', 'AR'],  // a landline
+    ['0675345678', 'AR'],  // a digit short
+    ['067534567895', 'AR'],  // a digit too many
+    ['57004567', 'BO'],  // Entel
+    ['60004567', 'BO'],  // Nuevatel
+    ['62004567', 'BO'],  // Tigo
+    ['66004567', 'BO'],  // a mobile range Google names no carrier for
+    ['+591 57004567', 'BO'],
+    ['59157004567', 'BO'],  // the calling code without +
+    ['2 2123456', 'BO'],  // a landline
+    ['5700456', 'BO'],  // a digit short
+    ['570045675', 'BO'],  // a digit too many
+    ['(11) 97123-4567', 'BR'],  // Vivo
+    ['(11) 98123-4567', 'BR'],  // TIM
+    ['(11) 99123-4567', 'BR'],  // Claro
+    ['(11) 7123-4567', 'BR'],  // a mobile range Google names no carrier for
+    ['+55 11 97123-4567', 'BR'],
+    ['5511971234567', 'BR'],  // the calling code without +
+    ['(11) 2345-6789', 'BR'],  // a landline
+    ['1197123456', 'BR'],  // a digit short
+    ['119712345675', 'BR'],  // a digit too many
+    ['300 0234567', 'CO'],  // Tigo
+    ['302 5234567', 'CO'],  // Partners Telecom Colombia
+    ['303 0234567', 'CO'],  // Uff!
+    ['305 4234567', 'CO'],  // Movil Exito
+    ['310 2234567', 'CO'],  // Claro
+    ['315 0234567', 'CO'],  // Movistar
+    ['300 1234567', 'CO'],  // a mobile range Google names no carrier for
+    ['+57 300 0234567', 'CO'],
+    ['573000234567', 'CO'],  // the calling code without +
+    ['(601) 2345678', 'CO'],  // a landline
+    ['300023456', 'CO'],  // a digit short
+    ['30002345675', 'CO'],  // a digit too many
+    ['600 0234', 'GY'],  // Digicel Guyana
+    ['609 0234', 'GY'],  // GTT
+    ['631 0234', 'GY'],  // Green Gibraltar
+    ['635 0234', 'GY'],  // E-Networks
+    ['605 0234', 'GY'],  // a mobile range Google names no carrier for
+    ['+592 600 0234', 'GY'],
+    ['5926000234', 'GY'],  // the calling code without +
+    ['220 1234', 'GY'],  // a landline
+    ['600023', 'GY'],  // a digit short
+    ['60002345', 'GY'],  // a digit too many
+    ['0951 056789', 'PY'],  // VOX
+    ['0971 056789', 'PY'],  // Personal
+    ['0981 056789', 'PY'],  // Tigo
+    ['0991 056789', 'PY'],  // Claro
+    ['+595 951 056789', 'PY'],
+    ['595951056789', 'PY'],  // the calling code without +
+    ['(021) 234 5678', 'PY'],  // a landline
+    ['095105678', 'PY'],  // a digit short
+    ['09510567895', 'PY'],  // a digit too many
+    ['200 0345', 'FJ'],  // Vodafone
+    ['500 0345', 'FJ'],  // Digicel
+    ['+679 200 0345', 'FJ'],
+    ['6792000345', 'FJ'],  // the calling code without +
+    ['321 2345', 'FJ'],  // a landline
+    ['200034', 'FJ'],  // a digit short
+    ['20003455', 'FJ'],  // a digit too many
+    ['7000 3456', 'PG'],  // Digicel
+    ['7500 3456', 'PG'],  // bmobile
+    ['8100 3456', 'PG'],  // Vodafone
+    ['+675 7000 3456', 'PG'],
+    ['67570003456', 'PG'],  // the calling code without +
+    ['312 3456', 'PG'],  // a landline
+    ['7000345', 'PG'],  // a digit short
+    ['700034565', 'PG'],  // a digit too many
+    ['68 00234', 'SB'],  // Satsol
+    ['71 00234', 'SB'],  // Solomon Telekom
+    ['84 00234', 'SB'],  // BMobile
+    ['99 00234', 'SB'],  // Smile
+    ['+677 68 00234', 'SB'],
+    ['6776800234', 'SB'],  // the calling code without +
+    ['40123', 'SB'],  // a landline
+    ['680023', 'SB'],  // a digit short
+    ['68002345', 'SB'],  // a digit too many
+    ['500 0345', 'VU'],  // Digicel
+    ['700 0345', 'VU'],  // Telecom Vanuatu Ltd
+    ['800 0345', 'VU'],  // Wan Tok
+    ['+678 500 0345', 'VU'],
+    ['6785000345', 'VU'],  // the calling code without +
+    ['22123', 'VU'],  // a landline
+    ['500034', 'VU'],  // a digit short
+    ['50003455', 'VU'],  // a digit too many
+    ['50 234', 'CK'],  // Bluesky
+    ['+682 50 234', 'CK'],
+    ['68250234', 'CK'],  // the calling code without +
+    ['21 234', 'CK'],  // a landline
+    ['5023', 'CK'],  // a digit short
+    ['502345', 'CK'],  // a digit too many
+    ['71 00345', 'WS'],  // Vodafone
+    ['72 00345', 'WS'],  // Digicel
+    ['+685 71 00345', 'WS'],
+    ['6857100345', 'WS'],  // the calling code without +
+    ['22123', 'WS'],  // a landline
+    ['710034', 'WS'],  // a digit short
+    ['71003455', 'WS'],  // a digit too many
+    ['540 0123', 'TO'],  // Toko Wireless
+    ['681 0123', 'TO'],  // Digicel
+    ['720 0123', 'TO'],  // U-Call Tonga
+    ['600 0123', 'TO'],  // a mobile range Google names no carrier for
+    ['+676 540 0123', 'TO'],
+    ['6765400123', 'TO'],  // the calling code without +
+    ['20-123', 'TO'],  // a landline
+    ['540012', 'TO'],  // a digit short
+    ['54001235', 'TO'],  // a digit too many
+    ['0562 02 345', 'MD'],  // IDC
+    ['0600 02 345', 'MD'],  // Orange
+    ['0670 02 345', 'MD'],  // Moldtelecom
+    ['0760 02 345', 'MD'],  // Moldcell
+    ['0613 02 345', 'MD'],  // a mobile range Google names no carrier for
+    ['+373 562 02 345', 'MD'],
+    ['37356202345', 'MD'],  // the calling code without +
+    ['022 212 345', 'MD'],  // a landline
+    ['05620234', 'MD'],  // a digit short
+    ['0562023455', 'MD'],  // a digit too many
+    ['8 (900) 045-67-89', 'RU'],  // Motiv
+    ['8 (900) 145-67-89', 'RU'],  // T2
+    ['8 (900) 745-67-89', 'RU'],  // Antares
+    ['8 (902) 345-67-89', 'RU'],  // MTS
+    ['8 (903) 045-67-89', 'RU'],  // Beeline
+    ['8 (904) 745-67-89', 'RU'],  // MegaFon
+    ['8 (900) 845-67-89', 'RU'],  // a mobile range Google names no carrier for
+    ['+7 900 045-67-89', 'RU'],
+    ['79000456789', 'RU'],  // the calling code without +
+    ['8 (301) 123-45-67', 'RU'],  // a landline
+    ['900045678', 'RU'],  // a digit short
+    ['90004567895', 'RU'],  // a digit too many
+    ['067 202 3456', 'AL'],  // One
+    ['069 002 3456', 'AL'],  // Vodafone
+    ['+355 67 202 3456', 'AL'],
+    ['355672023456', 'AL'],  // the calling code without +
+    ['022 345 678', 'AL'],  // a landline
+    ['067202345', 'AL'],  // a digit short
+    ['06720234565', 'AL'],  // a digit too many
+    ['70 00 23 45', 'TG'],  // Togo Telecom
+    ['78 00 23 45', 'TG'],  // Moov
+    ['+228 70 00 23 45', 'TG'],
+    ['22870002345', 'TG'],  // the calling code without +
+    ['22 21 23 45', 'TG'],  // a landline
+    ['7000234', 'TG'],  // a digit short
+    ['700023455', 'TG'],  // a digit too many
+    ['0111 03 45 67', 'MW'],  // Malawi Telecom-munications Ltd (MTL)
+    ['0210 03 45 67', 'MW'],  // Zero2
+    ['0310 03 45 67', 'MW'],  // TNM
+    ['0770 03 45 67', 'MW'],  // Globally Advanced Integrated Networks Ltd
+    ['0980 03 45 67', 'MW'],  // Airtel
+    ['+265 111 03 45 67', 'MW'],
+    ['265111034567', 'MW'],  // the calling code without +
+    ['01 234 567', 'MW'],  // a landline
+    ['011103456', 'MW'],  // a digit short
+    ['01110345675', 'MW'],  // a digit too many
+    ['130 0345 6789', 'CN'],  // China Unicom
+    ['133 0345 6789', 'CN'],  // China Telecom
+    ['134 0345 6789', 'CN'],  // China Mobile
+    ['161 0345 6789', 'CN'],  // China Broadnet
+    ['134 9345 6789', 'CN'],  // a mobile range Google names no carrier for
+    ['+86 130 0345 6789', 'CN'],
+    ['8613003456789', 'CN'],  // the calling code without +
+    ['010 1234 5678', 'CN'],  // a landline
+    ['1300345678', 'CN'],  // a digit short
+    ['130034567895', 'CN'],  // a digit too many
+    ['070-1034-5678', 'JP'],  // NTT Docomo
+    ['070-1134-5678', 'JP'],  // Softbank
+    ['070-2034-5678', 'JP'],  // KDDI
+    ['070-3834-5678', 'JP'],  // Okinawa Cellular
+    ['070-8334-5678', 'JP'],  // Rakuten Communications
+    ['060-1034-5678', 'JP'],  // a mobile range Google names no carrier for
+    ['+81 70-1034-5678', 'JP'],
+    ['817010345678', 'JP'],  // the calling code without +
+    ['03-1234-5678', 'JP'],  // a landline
+    ['0701034567', 'JP'],  // a digit short
+    ['070103456785', 'JP'],  // a digit too many
+    ['6200 3456', 'MO'],  // CTM
+    ['6210 3456', 'MO'],  // China Telecom
+    ['6220 3456', 'MO'],  // 3
+    ['6690 3456', 'MO'],  // Guangxing Communication Co
+    ['6510 3456', 'MO'],  // a mobile range Google names no carrier for
+    ['+853 6200 3456', 'MO'],
+    ['85362003456', 'MO'],  // the calling code without +
+    ['2821 2345', 'MO'],  // a landline
+    ['6200345', 'MO'],  // a digit short
+    ['620034565', 'MO'],  // a digit too many
+    ['5000 3456', 'MN'],  // Unitel
+    ['5050 3456', 'MN'],  // Mobicom
+    ['6000 3456', 'MN'],  // ONDO
+    ['6900 3456', 'MN'],  // Skytel
+    ['7200 3456', 'MN'],  // Lime
+    ['7800 3456', 'MN'],  // G-Mobile
+    ['+976 5000 3456', 'MN'],
+    ['97650003456', 'MN'],  // the calling code without +
+    ['5312 3456', 'MN'],  // a landline
+    ['5000345', 'MN'],  // a digit short
+    ['500034565', 'MN'],  // a digit too many
+    ['010-000-0000', 'KR'],  // LG U+
+    ['010-200-0000', 'KR'],  // SKTellink
+    ['010-300-0000', 'KR'],  // KT
+    ['010-100-0000', 'KR'],  // a mobile range Google names no carrier for
+    ['+82 10-000-0000', 'KR'],
+    ['82100000000', 'KR'],  // the calling code without +
+    ['02-212-3456', 'KR'],  // a landline
+    ['010000000', 'KR'],  // a digit short
+    ['0900 045 678', 'TW'],  // FarEasTone
+    ['0900 645 678', 'TW'],  // Chunghwa Telecom
+    ['0901 045 678', 'TW'],  // Taiwan Mobile
+    ['0902 045 678', 'TW'],  // T Star
+    ['0901 545 678', 'TW'],  // a mobile range Google names no carrier for
+    ['+886 900 045 678', 'TW'],
+    ['886900045678', 'TW'],  // the calling code without +
+    ['02 2123 4567', 'TW'],  // a landline
+    ['090004567', 'TW'],  // a digit short
+    ['09000456785', 'TW'],  // a digit too many
+    ['(242) 359-1234', 'BS'],  // BaTelCo
+    ['+1 242-359-1234', 'BS'],
+    ['12423591234', 'BS'],  // the calling code without +
+    ['(242) 345-6789', 'BS'],  // a landline
+    ['242359123', 'BS'],  // a digit short
+    ['24235912345', 'BS'],  // a digit too many
+    ['05 0004567', 'CU'],  // etecsa
+    ['+53 5 0004567', 'CU'],
+    ['5350004567', 'CU'],  // the calling code without +
+    ['(07) 1234567', 'CU'],  // a landline
+    ['05000456', 'CU'],  // a digit short
+    ['0500045675', 'CU'],  // a digit too many
+    ['(868) 291-1234', 'TT'],  // Digicel
+    ['(868) 491-1234', 'TT'],  // bmobile
+    ['+1 868-291-1234', 'TT'],
+    ['18682911234', 'TT'],  // the calling code without +
+    ['(868) 221-1234', 'TT'],  // a landline
+    ['868291123', 'TT'],  // a digit short
+    ['86829112345', 'TT'],  // a digit too many
+    ['6000-4567', 'PA'],  // Digicel
+    ['6160-4567', 'PA'],  // Telefónica Móviles
+    ['6170-4567', 'PA'],  // Claro
+    ['6330-4567', 'PA'],  // Cable & Wireless
+    ['+507 6000-4567', 'PA'],
+    ['50760004567', 'PA'],  // the calling code without +
+    ['200-1234', 'PA'],  // a landline
+    ['6000456', 'PA'],  // a digit short
+    ['600045675', 'PA'],  // a digit too many
+    ['(2) 2203 4567', 'CL'],  // Compania De Telecomunicaciones De Chile S.A.
+    ['(2) 2243 4567', 'CL'],  // Gtd Manquehue S.A.
+    ['(2) 2253 4567', 'CL'],  // Complejo Manufacturero De Equipos Telefonicos S.A.C.I.
+    ['(2) 2303 4567', 'CL'],  // Entel
+    ['(2) 2313 4567', 'CL'],  // Vtr Banda Ancha (Chile) S.A.
+    ['(2) 2383 4567', 'CL'],  // Gtd Telesat S.A.
+    ['(2) 2003 4567', 'CL'],  // a mobile range Google names no carrier for
+    ['+56 2 2203 4567', 'CL'],
+    ['56222034567', 'CL'],  // the calling code without +
+    ['600 123 456', 'CL'],  // a landline
+    ['22203456', 'CL'],  // a digit short
+    ['2220345675', 'CL'],  // a digit too many
+    ['093 003 4567', 'EC'],  // Tigo
+    ['093 903 4567', 'EC'],  // Claro
+    ['096 003 4567', 'EC'],  // CNT
+    ['095 803 4567', 'EC'],  // a mobile range Google names no carrier for
+    ['+593 93 003 4567', 'EC'],
+    ['593930034567', 'EC'],  // the calling code without +
+    ['(02) 212-3456', 'EC'],  // a landline
+    ['093003456', 'EC'],  // a digit short
+    ['09300345675', 'EC'],  // a digit too many
+    ['900 045 678', 'PE'],  // Claro
+    ['902 045 678', 'PE'],  // Entel
+    ['909 045 678', 'PE'],  // Americatel
+    ['919 945 678', 'PE'],  // Intermax
+    ['920 045 678', 'PE'],  // Movistar
+    ['911 045 678', 'PE'],  // a mobile range Google names no carrier for
+    ['+51 900 045 678', 'PE'],
+    ['51900045678', 'PE'],  // the calling code without +
+    ['(01) 1234567', 'PE'],  // a landline
+    ['90004567', 'PE'],  // a digit short
+    ['9000456785', 'PE'],  // a digit too many
+    ['600-0345', 'SR'],  // Telesur
+    ['710-0345', 'SR'],  // Digicel
+    ['+597 600-0345', 'SR'],
+    ['5976000345', 'SR'],  // the calling code without +
+    ['211-234', 'SR'],  // a landline
+    ['600034', 'SR'],  // a digit short
+    ['60003455', 'SR'],  // a digit too many
+    ['091 001 234', 'UY'],  // Antel
+    ['093 001 234', 'UY'],  // Movistar
+    ['096 001 234', 'UY'],  // Claro
+    ['+598 91 001 234', 'UY'],
+    ['59891001234', 'UY'],  // the calling code without +
+    ['2123 1234', 'UY'],  // a landline
+    ['09100123', 'UY'],  // a digit short
+    ['0910012345', 'UY'],  // a digit too many
+    ['62001234', 'KI'],  // Ocean Link
+    ['70001234', 'KI'],  // ATHKL
+    ['+686 62001234', 'KI'],
+    ['68662001234', 'KI'],  // the calling code without +
+    ['31234', 'KI'],  // a landline
+    ['6200123', 'KI'],  // a digit short
+    ['620012345', 'KI'],  // a digit too many
+    ['360 02 34', 'CV'],  // CVMOVEL
+    ['510 02 34', 'CV'],  // T+
+    ['900 02 34', 'CV'],  // a mobile range Google names no carrier for
+    ['+238 360 02 34', 'CV'],
+    ['2383600234', 'CV'],  // the calling code without +
+    ['221 12 34', 'CV'],  // a landline
+    ['360023', 'CV'],  // a digit short
+    ['36002345', 'CV'],  // a digit too many
+    ['4060 4567', 'HK'],  // China Unicom
+    ['4093 4567', 'HK'],  // China Mobile
+    ['4243 4567', 'HK'],  // China Telecom Global Limited
+    ['4410 4567', 'HK'],  // HKT
+    ['4420 4567', 'HK'],  // Hutchison Telecom
+    ['4607 4567', 'HK'],  // Multibyte
+    ['5549 4567', 'HK'],  // a mobile range Google names no carrier for
+    ['+852 4060 4567', 'HK'],
+    ['85240604567', 'HK'],  // the calling code without +
+    ['2123 4567', 'HK'],  // a landline
+    ['4060456', 'HK'],  // a digit short
+    ['406045675', 'HK'],  // a digit too many
+    ['3005 3456', 'CR'],  // Kolbi ICE
+    ['6000 3456', 'CR'],  // Movistar
+    ['7000 3456', 'CR'],  // Claro
+    ['7302 3456', 'CR'],  // a mobile range Google names no carrier for
+    ['+506 3005 3456', 'CR'],
+    ['50630053456', 'CR'],  // the calling code without +
+    ['2212 3456', 'CR'],  // a landline
+    ['3005345', 'CR'],  // a digit short
+    ['300534565', 'CR'],  // a digit too many
+    ['0412-0234567', 'VE'],  // Digitel GSM
+    ['0414-0234567', 'VE'],  // movistar
+    ['0416-0234567', 'VE'],  // Movilnet
+    ['0415-0234567', 'VE'],  // a mobile range Google names no carrier for
+    ['+58 412-0234567', 'VE'],
+    ['584120234567', 'VE'],  // the calling code without +
+    ['0212-1234567', 'VE'],  // a landline
+    ['0412023456', 'VE'],  // a digit short
+    ['041202345675', 'VE'],  // a digit too many
+    ['(204) 234-5678', 'CA'],  // Google names no carrier; a mobile or landline range
+    ['+1 204-234-5678', 'CA'],
+    ['12042345678', 'CA'],  // the calling code without +
+    ['204234567', 'CA'],  // a digit short
+    ['20423456785', 'CA'],  // a digit too many
+    ['(201) 255-0123', 'US'],  // Google names no carrier; a mobile or landline range
+    ['+1 201-255-0123', 'US'],
+    ['12012550123', 'US'],  // the calling code without +
+    ['201255012', 'US'],  // a digit short
+    ['20125501235', 'US'],  // a digit too many
+    ['0400 045 678', 'AU'],  // Telstra
+    ['0401 045 678', 'AU'],  // Optus
+    ['0404 045 678', 'AU'],  // Vodafone
+    ['0420 045 678', 'AU'],  // Symbio Networks
+    ['0420 145 678', 'AU'],  // Pivotel Satellite
+    ['0440 045 678', 'AU'],  // Aazad distribution discretionary trust
+    ['0444 045 678', 'AU'],  // a mobile range Google names no carrier for
+    ['+61 400 045 678', 'AU'],
+    ['61400045678', 'AU'],  // the calling code without +
+    ['(02) 1234 5678', 'AU'],  // a landline
+    ['040004567', 'AU'],  // a digit short
+    ['04000456785', 'AU'],  // a digit too many
+    ['601 023 456', 'CZ'],  // O2
+    ['603 023 456', 'CZ'],  // T-Mobile
+    ['608 023 456', 'CZ'],  // Vodafone
+    ['704 023 456', 'CZ'],  // SAZKA sazkova kancelar, a.s
+    ['705 023 456', 'CZ'],  // CEZ Group
+    ['706 023 456', 'CZ'],  // DataCell
+    ['703 723 456', 'CZ'],  // a mobile range Google names no carrier for
+    ['+420 601 023 456', 'CZ'],
+    ['420601023456', 'CZ'],  // the calling code without +
+    ['212 345 678', 'CZ'],  // a landline
+    ['60102345', 'CZ'],  // a digit short
+    ['6010234565', 'CZ'],  // a digit too many
+    ['06 20 003 4567', 'HU'],  // Yettel Hungary
+    ['06 30 003 4567', 'HU'],  // Magyar Telekom
+    ['06 31 213 4567', 'HU'],  // One
+    ['06 50 803 4567', 'HU'],  // MVM Net
+    ['06 31 003 4567', 'HU'],  // a mobile range Google names no carrier for
+    ['+36 20 003 4567', 'HU'],
+    ['36200034567', 'HU'],  // the calling code without +
+    ['(06 1) 234 5678', 'HU'],  // a landline
+    ['20003456', 'HU'],  // a digit short
+    ['2000345675', 'HU'],  // a digit too many
+    ['211 045 678', 'PL'],  // Plus
+    ['211 145 678', 'PL'],  // Polska Spoka Gazownictwa Sp
+    ['212 045 678', 'PL'],  // Orange
+    ['450 045 678', 'PL'],  // Play
+    ['532 045 678', 'PL'],  // T-Mobile
+    ['573 545 678', 'PL'],  // UPC Polska
+    ['451 045 678', 'PL'],  // a mobile range Google names no carrier for
+    ['+48 211 045 678', 'PL'],
+    ['48211045678', 'PL'],  // the calling code without +
+    ['12 345 67 89', 'PL'],  // a landline
+    ['21104567', 'PL'],  // a digit short
+    ['2110456785', 'PL'],  // a digit too many
+    ['0700 034 567', 'RO'],  // Enigma-System
+    ['0701 334 567', 'RO'],  // Lycamobile
+    ['0705 034 567', 'RO'],  // Iristel
+    ['0711 034 567', 'RO'],  // Orange
+    ['0720 034 567', 'RO'],  // Vodafone
+    ['0770 034 567', 'RO'],  // Digi Mobil
+    ['0700 134 567', 'RO'],  // a mobile range Google names no carrier for
+    ['+40 700 034 567', 'RO'],
+    ['40700034567', 'RO'],  // the calling code without +
+    ['021 123 4567', 'RO'],  // a landline
+    ['070003456', 'RO'],  // a digit short
+    ['07000345675', 'RO'],  // a digit too many
+    ['0901 023 456', 'SK'],  // T-Mobile (Slovak Telekom)
+    ['0905 023 456', 'SK'],  // Orange
+    ['0940 023 456', 'SK'],  // Telefonica O2
+    ['0943 023 456', 'SK'],  // BSG Estonia
+    ['0943 123 456', 'SK'],  // Alternet, s.r.o.
+    ['0950 023 456', 'SK'],  // 4ka of SWAN
+    ['0943 223 456', 'SK'],  // a mobile range Google names no carrier for
+    ['+421 901 023 456', 'SK'],
+    ['421901023456', 'SK'],  // the calling code without +
+    ['02 212 345 67', 'SK'],  // a landline
+    ['090102345', 'SK'],  // a digit short
+    ['09010234565', 'SK'],  // a digit too many
+    ['20 10 23 45', 'DK'],  // tdc
+    ['20 60 23 45', 'DK'],  // telenor
+    ['23 10 23 45', 'DK'],  // Nuuday
+    ['23 95 23 45', 'DK'],  // telia
+    ['25 90 23 45', 'DK'],  // mi carrier services
+    ['25 91 23 45', 'DK'],  // link mobile
+    ['34 30 23 45', 'DK'],  // a mobile range Google names no carrier for
+    ['+45 20 10 23 45', 'DK'],
+    ['4520102345', 'DK'],  // the calling code without +
+    ['2010234', 'DK'],  // a digit short
+    ['201023455', 'DK'],  // a digit too many
+    ['040 045678', 'FI'],  // Telia
+    ['041 045678', 'FI'],  // DNA
+    ['043 245678', 'FI'],  // Nord Connect SIA
+    ['045 145678', 'FI'],  // Elisa
+    ['045 445678', 'FI'],  // Nokia
+    ['045 545678', 'FI'],  // Suomen Virveverkko
+    ['043 045678', 'FI'],  // a mobile range Google names no carrier for
+    ['+358 40 045678', 'FI'],
+    ['35840045678', 'FI'],  // the calling code without +
+    ['013 1234567', 'FI'],  // a landline
+    ['40 00 23 45', 'NO'],  // telia
+    ['40 04 23 45', 'NO'],  // telenor norge
+    ['40 25 23 45', 'NO'],  // sierra wireless
+    ['40 65 23 45', 'NO'],  // telia telecom solution
+    ['40 66 23 45', 'NO'],  // Billity
+    ['40 67 23 45', 'NO'],  // nextgentel
+    ['46 99 23 45', 'NO'],  // a mobile range Google names no carrier for
+    ['+47 40 00 23 45', 'NO'],
+    ['4740002345', 'NO'],  // the calling code without +
+    ['21 23 45 67', 'NO'],  // a landline
+    ['4000234', 'NO'],  // a digit short
+    ['400023455', 'NO'],  // a digit too many
+    ['070-003 45 67', 'SE'],  // Tele2 Sverige
+    ['070-103 45 67', 'SE'],  // SPINBOX AB
+    ['070-113 45 67', 'SE'],  // Telenor Sverige
+    ['070-133 45 67', 'SE'],  // EU Tel AB
+    ['070-193 45 67', 'SE'],  // Com Hem
+    ['070-203 45 67', 'SE'],  // TeliaSonera
+    ['070-173 45 67', 'SE'],  // a mobile range Google names no carrier for
+    ['+46 70 003 45 67', 'SE'],
+    ['46700034567', 'SE'],  // the calling code without +
+    ['08-12 34 56', 'SE'],  // a landline
+    ['070003456', 'SE'],  // a digit short
+    ['07000345675', 'SE'],  // a digit too many
+    ['300 345', 'AD'],  // Andorra Telecom
+    ['+376 300 345', 'AD'],
+    ['376300345', 'AD'],  // the calling code without +
+    ['712 345', 'AD'],  // a landline
+    ['30034', 'AD'],  // a digit short
+    ['3003455', 'AD'],  // a digit too many
+    ['098 034 567', 'HR'],  // Hrvatski Telekom
+    ['090 103 4567', 'HR'],  // Tele2
+    ['091 003 4567', 'HR'],  // A1 Telekom
+    ['097 503 4567', 'HR'],  // Lancelot Telecom
+    ['097 513 4567', 'HR'],  // Telefocus
+    ['+385 98 034 567', 'HR'],
+    ['38598034567', 'HR'],  // the calling code without +
+    ['01 2345 678', 'HR'],  // a landline
+    ['09803456', 'HR'],  // a digit short
+    ['690 034 5678', 'GR'],  // BWS
+    ['690 634 5678', 'GR'],  // Nova
+    ['691 234 5678', 'GR'],  // M-STAT
+    ['694 034 5678', 'GR'],  // Vodafone
+    ['695 434 5678', 'GR'],  // OTE
+    ['697 034 5678', 'GR'],  // Cosmote
+    ['685 034 5678', 'GR'],  // a mobile range Google names no carrier for
+    ['+30 690 034 5678', 'GR'],
+    ['306900345678', 'GR'],  // the calling code without +
+    ['21 2345 6789', 'GR'],  // a landline
+    ['690034567', 'GR'],  // a digit short
+    ['69003456785', 'GR'],  // a digit too many
+    ['319 045 6789', 'IT'],  // Intermatica
+    ['320 045 6789', 'IT'],  // WIND
+    ['330 045 6789', 'IT'],  // TIM
+    ['340 045 6789', 'IT'],  // Vodafone
+    ['373 045 6789', 'IT'],  // 3 Italia
+    ['378 045 6789', 'IT'],  // spusu
+    ['310 045 6789', 'IT'],  // a mobile range Google names no carrier for
+    ['+39 319 045 6789', 'IT'],
+    ['393190456789', 'IT'],  // the calling code without +
+    ['02 1234 5678', 'IT'],  // a landline
+    ['319045678', 'IT'],  // a digit short
+    ['31904567895', 'IT'],  // a digit too many
+    ['169 345 678', 'PT'],  // NOS
+    ['639 245 678', 'PT'],  // MEO
+    ['910 045 678', 'PT'],  // Vodafone
+    ['920 045 678', 'PT'],  // Lycamobile
+    ['923 345 678', 'PT'],  // Digi Communications
+    ['923 445 678', 'PT'],  // G9 Telecom
+    ['920 645 678', 'PT'],  // a mobile range Google names no carrier for
+    ['+351 169 345 678', 'PT'],
+    ['351169345678', 'PT'],  // the calling code without +
+    ['21 234 5678', 'PT'],  // a landline
+    ['16934567', 'PT'],  // a digit short
+    ['1693456785', 'PT'],  // a digit too many
+    ['060 034567', 'RS'],  // A1
+    ['062 034567', 'RS'],  // Telenor
+    ['064 034567', 'RS'],  // Telekom Srbija a.d.
+    ['067 1034567', 'RS'],  // Ringtel
+    ['067 8034567', 'RS'],  // Vectone Mobile
+    ['067 0034567', 'RS'],  // a mobile range Google names no carrier for
+    ['+381 60 034567', 'RS'],
+    ['38160034567', 'RS'],  // the calling code without +
+    ['010 234567', 'RS'],  // a landline
+    ['06003456', 'RS'],  // a digit short
+    ['030 004 567', 'SI'],  // A1
+    ['031 004 567', 'SI'],  // Telekom Slovenije
+    ['064 004 567', 'SI'],  // T-2
+    ['065 104 567', 'SI'],  // SŽ - Infrastruktura
+    ['065 564 567', 'SI'],  // Sloexport
+    ['065 604 567', 'SI'],  // SoftNet
+    ['+386 30 004 567', 'SI'],
+    ['38630004567', 'SI'],  // the calling code without +
+    ['(01) 234 56 78', 'SI'],  // a landline
+    ['03000456', 'SI'],  // a digit short
+    ['0300045675', 'SI'],  // a digit too many
+    ['600 04 56 78', 'ES'],  // Vodafone
+    ['601 64 56 78', 'ES'],  // Orange
+    ['602 04 56 78', 'ES'],  // Lycamobile
+    ['602 24 56 78', 'ES'],  // Oceans
+    ['602 44 56 78', 'ES'],  // Yoigo
+    ['602 74 56 78', 'ES'],  // Lebara
+    ['621 74 56 78', 'ES'],  // a mobile range Google names no carrier for
+    ['+34 600 04 56 78', 'ES'],
+    ['34600045678', 'ES'],  // the calling code without +
+    ['810 12 34 56', 'ES'],  // a landline
+    ['60004567', 'ES'],  // a digit short
+    ['6000456785', 'ES'],  // a digit too many
+    ['0650 23456', 'AT'],  // T-Mobile AT
+    ['0653 23456', 'AT'],  // A1 TA
+    ['0660 23456', 'AT'],  // Three
+    ['0670 23456', 'AT'],  // spusu
+    ['0697 23456', 'AT'],  // AirGSM
+    ['0651 23456', 'AT'],  // a mobile range Google names no carrier for
+    ['+43 650 23456', 'AT'],
+    ['4365023456', 'AT'],  // the calling code without +
+    ['01 234567890', 'AT'],  // a landline
+    ['0451 00 12 34', 'BE'],  // DIGI Communications
+    ['0455 00 12 34', 'BE'],  // VOO
+    ['0456 00 12 34', 'BE'],  // Proximus
+    ['0458 00 12 34', 'BE'],  // Citymesh
+    ['0461 80 12 34', 'BE'],  // N.M.B.S.
+    ['0463 00 12 34', 'BE'],  // Lancelot Telecom
+    ['0450 00 12 34', 'BE'],  // a mobile range Google names no carrier for
+    ['+32 451 00 12 34', 'BE'],
+    ['32451001234', 'BE'],  // the calling code without +
+    ['012 34 56 78', 'BE'],  // a landline
+    ['045100123', 'BE'],  // a digit short
+    ['04510012345', 'BE'],  // a digit too many
+    ['06 00 04 56 78', 'FR'],  // Free Mobile
+    ['06 00 14 56 78', 'FR'],  // Orange France
+    ['06 00 24 56 78', 'FR'],  // SFR
+    ['06 00 34 56 78', 'FR'],  // Bouygues
+    ['06 00 44 56 78', 'FR'],  // OUTREMER TELECOM
+    ['06 00 54 56 78', 'FR'],  // Only (Telco OI)
+    ['06 41 74 56 78', 'FR'],  // a mobile range Google names no carrier for
+    ['+33 6 00 04 56 78', 'FR'],
+    ['33600045678', 'FR'],  // the calling code without +
+    ['01 23 45 67 89', 'FR'],  // a landline
+    ['060004567', 'FR'],  // a digit short
+    ['06000456785', 'FR'],  // a digit too many
+    ['0160 3456789', 'DE'],  // T-Mobile
+    ['0162 3456789', 'DE'],  // Vodafone
+    ['0163 3456789', 'DE'],  // Eplus
+    ['0176 3456789', 'DE'],  // O2
+    ['01521 3456789', 'DE'],  // Vodafone/Lycamobile
+    ['01529 3456789', 'DE'],  // Vodafone/Truphone
+    ['015003 456789', 'DE'],  // a mobile range Google names no carrier for
+    ['+49 160 3456789', 'DE'],
+    ['491603456789', 'DE'],  // the calling code without +
+    ['030 123456', 'DE'],  // a landline
+    ['0160345678', 'DE'],  // a digit short
+    ['621 023 456', 'LU'],  // POST
+    ['655 023 456', 'LU'],  // MTX
+    ['661 023 456', 'LU'],  // Orange
+    ['671 023 456', 'LU'],  // JOIN
+    ['691 023 456', 'LU'],  // Tango
+    ['656 023 456', 'LU'],  // a mobile range Google names no carrier for
+    ['+352 621 023 456', 'LU'],
+    ['352621023456', 'LU'],  // the calling code without +
+    ['27 12 34 56', 'LU'],  // a landline
+    ['62102345', 'LU'],  // a digit short
+    ['6210234565', 'LU'],  // a digit too many
+    ['06 10045678', 'NL'],  // KPN
+    ['06 11045678', 'NL'],  // Vodafone Libertel B.V.
+    ['06 14045678', 'NL'],  // Odido
+    ['06 35145678', 'NL'],  // Glotell B.V (V-Tell NL)
+    ['06 35245678', 'NL'],  // Lancelot
+    ['06 35745678', 'NL'],  // ASPIDER Solutions Nederland B.V.
+    ['06 32045678', 'NL'],  // a mobile range Google names no carrier for
+    ['+31 6 10045678', 'NL'],
+    ['31610045678', 'NL'],  // the calling code without +
+    ['010 123 4567', 'NL'],  // a landline
+    ['061004567', 'NL'],  // a digit short
+    ['06100456785', 'NL'],  // a digit too many
+    ['068 003 45 67', 'CH'],  // Swisscom
+    ['076 003 45 67', 'CH'],  // Sunrise
+    ['077 803 45 67', 'CH'],  // BeeOne Communications
+    ['077 883 45 67', 'CH'],  // Vectone Mobile Limited (Mundio)
+    ['077 903 45 67', 'CH'],  // Lycamobile
+    ['078 003 45 67', 'CH'],  // Salt
+    ['075 013 45 67', 'CH'],  // a mobile range Google names no carrier for
+    ['+41 68 003 45 67', 'CH'],
+    ['41680034567', 'CH'],  // the calling code without +
+    ['021 234 56 78', 'CH'],  // a landline
+    ['068003456', 'CH'],  // a digit short
+    ['06800345675', 'CH'],  // a digit too many
+    ['0191 023 4567', 'KP'],  // Koryolink
+    ['0193 023 4567', 'KP'],  // KPTC
+    ['+850 191 023 4567', 'KP'],
+    ['8501910234567', 'KP'],  // the calling code without +
+    ['02 123 4567', 'KP'],  // a landline
+    ['0191023456', 'KP'],  // a digit short
+    ['019102345675', 'KP'],  // a digit too many
+    ['(264) 235-1234', 'AI'],  // Google names no carrier
+    ['+1 264-235-1234', 'AI'],
+    ['12642351234', 'AI'],  // the calling code without +
+    ['(264) 461-2345', 'AI'],  // a landline
+    ['264235123', 'AI'],  // a digit short
+    ['26423512345', 'AI'],  // a digit too many
+    ['(268) 464-1234', 'AG'],  // Google names no carrier
+    ['+1 268-464-1234', 'AG'],
+    ['12684641234', 'AG'],  // the calling code without +
+    ['(268) 460-1234', 'AG'],  // a landline
+    ['268464123', 'AG'],  // a digit short
+    ['26846412345', 'AG'],  // a digit too many
+    ['290 0234', 'AW'],  // Digicel
+    ['560 0234', 'AW'],  // SETAR
+    ['622 0234', 'AW'],  // MIO Wireless
+    ['691 0234', 'AW'],  // a mobile range Google names no carrier for
+    ['+297 290 0234', 'AW'],
+    ['2972900234', 'AW'],  // the calling code without +
+    ['521 2345', 'AW'],  // a landline
+    ['290023', 'AW'],  // a digit short
+    ['29002345', 'AW'],  // a digit too many
+    ['318 1234', 'BQ'],  // Telcell
+    ['319 1234', 'BQ'],  // Chippie
+    ['416 9234', 'BQ'],  // Satel
+    ['700 0234', 'BQ'],  // Digicel
+    ['770 0234', 'BQ'],  // Kla
+    ['+599 318 1234', 'BQ'],
+    ['5993181234', 'BQ'],  // the calling code without +
+    ['715 1234', 'BQ'],  // a landline
+    ['318123', 'BQ'],  // a digit short
+    ['31812345', 'BQ'],  // a digit too many
+    ['(345) 323-1234', 'KY'],  // Digicel
+    ['(345) 923-1234', 'KY'],  // a mobile range Google names no carrier for
+    ['+1 345-323-1234', 'KY'],
+    ['13453231234', 'KY'],  // the calling code without +
+    ['(345) 222-1234', 'KY'],  // a landline
+    ['345323123', 'KY'],  // a digit short
+    ['34532312345', 'KY'],  // a digit too many
+    ['9 510 1234', 'CW'],  // Chippie
+    ['9 570 1234', 'CW'],  // Antelecom
+    ['9 650 1234', 'CW'],  // Digicel
+    ['+599 9 510 1234', 'CW'],
+    ['59995101234', 'CW'],  // the calling code without +
+    ['9 435 1234', 'CW'],  // a landline
+    ['9510123', 'CW'],  // a digit short
+    ['951012345', 'CW'],  // a digit too many
+    ['(473) 403-1234', 'GD'],  // Google names no carrier
+    ['+1 473-403-1234', 'GD'],
+    ['14734031234', 'GD'],  // the calling code without +
+    ['(473) 269-1234', 'GD'],  // a landline
+    ['473403123', 'GD'],  // a digit short
+    ['47340312345', 'GD'],  // a digit too many
+    ['0690 00 12 34', 'GP'],  // SFR/Rife
+    ['0690 10 12 34', 'GP'],  // UTS
+    ['0690 20 12 34', 'GP'],  // Digicel
+    ['0690 30 12 34', 'GP'],  // Orange
+    ['0709 00 12 34', 'GP'],  // Free Caraïbe
+    ['+590 690 00 12 34', 'GP'],
+    ['590690001234', 'GP'],  // the calling code without +
+    ['0590 20 12 34', 'GP'],  // a landline
+    ['069000123', 'GP'],  // a digit short
+    ['06900012345', 'GP'],  // a digit too many
+    ['0696 00 12 34', 'MQ'],  // SFR Caraibe
+    ['0696 10 12 34', 'MQ'],  // Digicel
+    ['0696 20 12 34', 'MQ'],  // Orange
+    ['0709 10 12 34', 'MQ'],  // Free Caraïbe
+    ['0697 00 12 34', 'MQ'],  // a mobile range Google names no carrier for
+    ['+596 696 00 12 34', 'MQ'],
+    ['596696001234', 'MQ'],  // the calling code without +
+    ['0596 30 12 34', 'MQ'],  // a landline
+    ['069600123', 'MQ'],  // a digit short
+    ['06960012345', 'MQ'],  // a digit too many
+    ['(664) 392-3456', 'MS'],  // Digicel
+    ['(664) 492-3456', 'MS'],  // a mobile range Google names no carrier for
+    ['+1 664-392-3456', 'MS'],
+    ['16643923456', 'MS'],  // the calling code without +
+    ['(664) 491-2345', 'MS'],  // a landline
+    ['664392345', 'MS'],  // a digit short
+    ['66439234565', 'MS'],  // a digit too many
+    ['(787) 434-5678', 'PR'],  // CENTENNIAL
+    ['(939) 334-5678', 'PR'],  // Claro
+    ['(787) 234-5678', 'PR'],  // a mobile range Google names no carrier for
+    ['+1 787-434-5678', 'PR'],
+    ['17874345678', 'PR'],  // the calling code without +
+    ['787434567', 'PR'],  // a digit short
+    ['78743456785', 'PR'],  // a digit too many
+    ['0690 00 12 34', 'BL'],  // SFR/Rife
+    ['0690 10 12 34', 'BL'],  // UTS
+    ['0690 20 12 34', 'BL'],  // Digicel
+    ['0690 30 12 34', 'BL'],  // Orange
+    ['0709 00 12 34', 'BL'],  // Free Caraïbe
+    ['+590 690 00 12 34', 'BL'],
+    ['590690001234', 'BL'],  // the calling code without +
+    ['0590 27 12 34', 'BL'],  // a landline
+    ['069000123', 'BL'],  // a digit short
+    ['06900012345', 'BL'],  // a digit too many
+    ['(869) 665-2917', 'KN'],  // Cable & Wireless
+    ['(869) 765-2917', 'KN'],  // Digicel
+    ['+1 869-665-2917', 'KN'],
+    ['18696652917', 'KN'],  // the calling code without +
+    ['(869) 236-1234', 'KN'],  // a landline
+    ['869665291', 'KN'],  // a digit short
+    ['86966529175', 'KN'],  // a digit too many
+    ['(758) 284-5678', 'LC'],  // Cable & Wireless
+    ['+1 758-284-5678', 'LC'],
+    ['17582845678', 'LC'],  // the calling code without +
+    ['(758) 430-5678', 'LC'],  // a landline
+    ['758284567', 'LC'],  // a digit short
+    ['75828456785', 'LC'],  // a digit too many
+    ['0690 00 12 34', 'MF'],  // SFR/Rife
+    ['0690 10 12 34', 'MF'],  // UTS
+    ['0690 20 12 34', 'MF'],  // Digicel
+    ['0690 30 12 34', 'MF'],  // Orange
+    ['0709 00 12 34', 'MF'],  // Free Caraïbe
+    ['+590 690 00 12 34', 'MF'],
+    ['590690001234', 'MF'],  // the calling code without +
+    ['0590 27 12 34', 'MF'],  // a landline
+    ['069000123', 'MF'],  // a digit short
+    ['06900012345', 'MF'],  // a digit too many
+    ['(784) 430-1234', 'VC'],  // AT&T
+    ['(784) 530-1234', 'VC'],  // Digicel
+    ['+1 784-430-1234', 'VC'],
+    ['17844301234', 'VC'],  // the calling code without +
+    ['(784) 266-1234', 'VC'],  // a landline
+    ['784430123', 'VC'],  // a digit short
+    ['78443012345', 'VC'],  // a digit too many
+    ['(721) 520-5678', 'SX'],  // Google names no carrier
+    ['+1 721-520-5678', 'SX'],
+    ['17215205678', 'SX'],  // the calling code without +
+    ['(721) 542-5678', 'SX'],  // a landline
+    ['721520567', 'SX'],  // a digit short
+    ['72152056785', 'SX'],  // a digit too many
+    ['(649) 231-1234', 'TC'],  // C&W
+    ['(649) 331-1234', 'TC'],  // Digicel
+    ['(649) 431-1234', 'TC'],  // Islandcom
+    ['+1 649-231-1234', 'TC'],
+    ['16492311234', 'TC'],  // the calling code without +
+    ['(649) 712-1234', 'TC'],  // a landline
+    ['649231123', 'TC'],  // a digit short
+    ['64923112345', 'TC'],  // a digit too many
+    ['(284) 300-1234', 'VG'],  // Digicel
+    ['+1 284-300-1234', 'VG'],
+    ['12843001234', 'VG'],  // the calling code without +
+    ['(284) 229-1234', 'VG'],  // a landline
+    ['284300123', 'VG'],  // a digit short
+    ['28430012345', 'VG'],  // a digit too many
+    ['(340) 642-1234', 'VI'],  // Google names no carrier; a mobile or landline range
+    ['+1 340-642-1234', 'VI'],
+    ['13406421234', 'VI'],  // the calling code without +
+    ['340642123', 'VI'],  // a digit short
+    ['34064212345', 'VI'],  // a digit too many
+    ['50234', 'FK'],  // Sure South Atlantic Limited
+    ['+500 50234', 'FK'],
+    ['50050234', 'FK'],  // the calling code without +
+    ['31234', 'FK'],  // a landline
+    ['5023', 'FK'],  // a digit short
+    ['502345', 'FK'],  // a digit too many
+    ['0694 00 12 34', 'GF'],  // SFR
+    ['0694 20 12 34', 'GF'],  // Orange
+    ['0694 90 12 34', 'GF'],  // Digicel
+    ['0709 30 12 34', 'GF'],  // Free Caraibe
+    ['0694 10 12 34', 'GF'],  // a mobile range Google names no carrier for
+    ['+594 694 00 12 34', 'GF'],
+    ['594694001234', 'GF'],  // the calling code without +
+    ['0594 10 12 34', 'GF'],  // a landline
+    ['069400123', 'GF'],  // a digit short
+    ['06940012345', 'GF'],  // a digit too many
+    ['(441) 270-1234', 'BM'],  // Cellular One
+    ['(441) 370-1234', 'BM'],  // Mobility
+    ['+1 441-270-1234', 'BM'],
+    ['14412701234', 'BM'],  // the calling code without +
+    ['(441) 412-3456', 'BM'],  // a landline
+    ['441270123', 'BM'],  // a digit short
+    ['44127012345', 'BM'],  // a digit too many
+    ['20 02 34', 'GL'],  // TELE Greenland A/S
+    ['+299 20 02 34', 'GL'],
+    ['299200234', 'GL'],  // the calling code without +
+    ['32 10 00', 'GL'],  // a landline
+    ['20023', 'GL'],  // a digit short
+    ['2002345', 'GL'],  // a digit too many
+    ['040 02 34', 'PM'],  // Globaltel
+    ['042 02 34', 'PM'],  // Orange
+    ['043 02 34', 'PM'],  // Diabolocom
+    ['050 02 34', 'PM'],  // Keyyo
+    ['055 02 34', 'PM'],  // SPM Telecom
+    ['056 02 34', 'PM'],  // Kav El International
+    ['020 02 34', 'PM'],  // a mobile range Google names no carrier for
+    ['+508 40 02 34', 'PM'],
+    ['508400234', 'PM'],  // the calling code without +
+    ['040023', 'PM'],  // a digit short
+    ['04002345', 'PM'],  // a digit too many
+    ['50.02.34', 'NC'],  // OPT-NC
+    ['+687 50.02.34', 'NC'],
+    ['687500234', 'NC'],  // the calling code without +
+    ['20.12.34', 'NC'],  // a landline
+    ['50023', 'NC'],  // a digit short
+    ['5002345', 'NC'],  // a digit too many
+    ['(671) 200-1234', 'GU'],  // Google names no carrier; a mobile or landline range
+    ['+1 671-200-1234', 'GU'],
+    ['16712001234', 'GU'],  // the calling code without +
+    ['671200123', 'GU'],  // a digit short
+    ['67120012345', 'GU'],  // a digit too many
+    ['235-0234', 'MH'],  // National Telecommunications Authority
+    ['+692 235-0234', 'MH'],
+    ['6922350234', 'MH'],  // the calling code without +
+    ['247-1234', 'MH'],  // a landline
+    ['235023', 'MH'],  // a digit short
+    ['23502345', 'MH'],  // a digit too many
+    ['320 1234', 'FM'],  // FSMTC
+    ['960 0234', 'FM'],  // BOOM!
+    ['360 2234', 'FM'],  // a mobile range Google names no carrier for
+    ['+691 320 1234', 'FM'],
+    ['6913201234', 'FM'],  // the calling code without +
+    ['320123', 'FM'],  // a digit short
+    ['32012345', 'FM'],  // a digit too many
+    ['222 0234', 'NR'],  // NEOTEL
+    ['553 0234', 'NR'],  // Digicel
+    ['555 0234', 'NR'],  // a mobile range Google names no carrier for
+    ['+674 222 0234', 'NR'],
+    ['6742220234', 'NR'],  // the calling code without +
+    ['444 1234', 'NR'],  // a landline
+    ['222023', 'NR'],  // a digit short
+    ['22202345', 'NR'],  // a digit too many
+    ['(670) 234-5678', 'MP'],  // Google names no carrier; a mobile or landline range
+    ['+1 670-234-5678', 'MP'],
+    ['16702345678', 'MP'],  // the calling code without +
+    ['670234567', 'MP'],  // a digit short
+    ['67023456785', 'MP'],  // a digit too many
+    ['450 0234', 'PW'],  // PMCI
+    ['770 0234', 'PW'],  // PalauCel
+    ['880 0234', 'PW'],  // PalauTel
+    ['620 0234', 'PW'],  // a mobile range Google names no carrier for
+    ['+680 450 0234', 'PW'],
+    ['6804500234', 'PW'],  // the calling code without +
+    ['277 1234', 'PW'],  // a landline
+    ['450023', 'PW'],  // a digit short
+    ['45002345', 'PW'],  // a digit too many
+    ['(684) 733-1234', 'AS'],  // ASTCA
+    ['+1 684-733-1234', 'AS'],
+    ['16847331234', 'AS'],  // the calling code without +
+    ['(684) 622-1234', 'AS'],  // a landline
+    ['684733123', 'AS'],  // a digit short
+    ['68473312345', 'AS'],  // a digit too many
+    ['87 00 34 56', 'PF'],  // Vini
+    ['88 00 34 56', 'PF'],  // Viti
+    ['89 00 34 56', 'PF'],  // Vodafone
+    ['+689 87 00 34 56', 'PF'],
+    ['68987003456', 'PF'],  // the calling code without +
+    ['40 41 23 45', 'PF'],  // a landline
+    ['8700345', 'PF'],  // a digit short
+    ['870034565', 'PF'],  // a digit too many
+    ['888 1012', 'NU'],  // Telecom Niue
+    ['+683 888 1012', 'NU'],
+    ['6838881012', 'NU'],  // the calling code without +
+    ['7012', 'NU'],  // a landline
+    ['888101', 'NU'],  // a digit short
+    ['88810125', 'NU'],  // a digit too many
+    ['7290', 'TK'],  // Teletok telecommunications
+    ['+690 7290', 'TK'],
+    ['6907290', 'TK'],  // the calling code without +
+    ['3101', 'TK'],  // a landline
+    ['729', 'TK'],  // a digit short
+    ['90 0234', 'TV'],  // Tuvalu Telecom
+    ['+688 90 0234', 'TV'],
+    ['688900234', 'TV'],  // the calling code without +
+    ['20 123', 'TV'],  // a landline
+    ['90023', 'TV'],  // a digit short
+    ['9002345', 'TV'],  // a digit too many
+    ['72 02 34', 'WF'],  // Service des Postes et Télécommunications
+    ['+681 72 02 34', 'WF'],
+    ['681720234', 'WF'],  // the calling code without +
+    ['72023', 'WF'],  // a digit short
+    ['7202345', 'WF'],  // a digit too many
+    ['0400 045 678', 'CX'],  // Telstra
+    ['0401 045 678', 'CX'],  // Optus
+    ['0404 045 678', 'CX'],  // Vodafone
+    ['0420 045 678', 'CX'],  // Symbio Networks
+    ['0420 145 678', 'CX'],  // Pivotel Satellite
+    ['0440 045 678', 'CX'],  // Aazad distribution discretionary trust
+    ['0444 045 678', 'CX'],  // a mobile range Google names no carrier for
+    ['+61 400 045 678', 'CX'],
+    ['61400045678', 'CX'],  // the calling code without +
+    ['(08) 9164 1234', 'CX'],  // a landline
+    ['040004567', 'CX'],  // a digit short
+    ['04000456785', 'CX'],  // a digit too many
+    ['0400 045 678', 'CC'],  // Telstra
+    ['0401 045 678', 'CC'],  // Optus
+    ['0404 045 678', 'CC'],  // Vodafone
+    ['0420 045 678', 'CC'],  // Symbio Networks
+    ['0420 145 678', 'CC'],  // Pivotel Satellite
+    ['0440 045 678', 'CC'],  // Aazad distribution discretionary trust
+    ['0444 045 678', 'CC'],  // a mobile range Google names no carrier for
+    ['+61 400 045 678', 'CC'],
+    ['61400045678', 'CC'],  // the calling code without +
+    ['(08) 9162 1234', 'CC'],  // a landline
+    ['040004567', 'CC'],  // a digit short
+    ['04000456785', 'CC'],  // a digit too many
+    ['021 034 567', 'NZ'],  // Vodafone
+    ['026 034 567', 'NZ'],  // 2degrees
+    ['026 134 567', 'NZ'],  // Spark
+    ['020 103 4567', 'NZ'],  // Callplus
+    ['020 303 4567', 'NZ'],  // Voyager Internet Limted
+    ['020 403 4567', 'NZ'],  // Sure (Guernsey) New Zealand Limited
+    ['026 534 567', 'NZ'],  // a mobile range Google names no carrier for
+    ['+64 21 034 567', 'NZ'],
+    ['6421034567', 'NZ'],  // the calling code without +
+    ['03 234 5678', 'NZ'],  // a landline
+    ['02103456', 'NZ'],  // a digit short
+    ['1 40234', 'NF'],  // REACH
+    ['3 50234', 'NF'],  // Norfolk Telecom
+    ['+672 1 40234', 'NF'],
+    ['672140234', 'NF'],  // the calling code without +
+    ['10 6609', 'NF'],  // a landline
+    ['1402345', 'NF'],  // a digit too many
+    ['8 025 501-19-11', 'BY'],  // life:)
+    ['8 029 101-19-11', 'BY'],  // Velcom
+    ['8 029 201-19-11', 'BY'],  // MTS
+    ['8 029 401-19-11', 'BY'],  // Belcel
+    ['+375 25 501-19-11', 'BY'],
+    ['375255011911', 'BY'],  // the calling code without +
+    ['8 0152 45-09-11', 'BY'],  // a landline
+    ['25501191', 'BY'],  // a digit short
+    ['2550119115', 'BY'],  // a digit too many
+    ['043 002 345', 'BG'],  // Google names no carrier
+    ['+359 43 002 345', 'BG'],
+    ['35943002345', 'BG'],  // the calling code without +
+    ['02 123 456', 'BG'],  // a landline
+    ['04300234', 'BG'],  // a digit short
+    ['0430023455', 'BG'],  // a digit too many
+    ['039 003 4567', 'UA'],  // Kyivstar
+    ['050 003 4567', 'UA'],  // Vodafone
+    ['063 003 4567', 'UA'],  // lifecell
+    ['079 003 4567', 'UA'],  // J&Y
+    ['091 003 4567', 'UA'],  // TriMob
+    ['092 003 4567', 'UA'],  // PEOPLEnet
+    ['071 003 4567', 'UA'],  // a mobile range Google names no carrier for
+    ['+380 39 003 4567', 'UA'],
+    ['380390034567', 'UA'],  // the calling code without +
+    ['03112 34567', 'UA'],  // a landline
+    ['039003456', 'UA'],  // a digit short
+    ['03900345675', 'UA'],  // a digit too many
+    ['5000 4567', 'EE'],  // Telia Eesti AS
+    ['5450 4567', 'EE'],  // Elisa
+    ['5500 4567', 'EE'],  // Tele 2
+    ['8900 4567', 'EE'],  // a mobile range Google names no carrier for
+    ['+372 5000 4567', 'EE'],
+    ['37250004567', 'EE'],  // the calling code without +
+    ['321 2345', 'EE'],  // a landline
+    ['500045675', 'EE'],  // a digit too many
+    ['21 02 34', 'FO'],  // Faroese Telecom
+    ['50 02 34', 'FO'],  // Vodafone
+    ['+298 21 02 34', 'FO'],
+    ['298210234', 'FO'],  // the calling code without +
+    ['20 12 34', 'FO'],  // a landline
+    ['21023', 'FO'],  // a digit short
+    ['2102345', 'FO'],  // a digit too many
+    ['07781 123456', 'GG'],  // Sure
+    ['07839 123456', 'GG'],  // Airtel
+    ['07911 123456', 'GG'],  // JT
+    ['+44 7781 123456', 'GG'],
+    ['447781123456', 'GG'],  // the calling code without +
+    ['01481 256789', 'GG'],  // a landline
+    ['0778112345', 'GG'],  // a digit short
+    ['077811234565', 'GG'],  // a digit too many
+    ['611 0234', 'IS'],  // Vodafone
+    ['630 0234', 'IS'],  // IMC
+    ['632 0234', 'IS'],  // Tismi
+    ['636 0234', 'IS'],  // Öryggisfjarskipti
+    ['644 0234', 'IS'],  // Nova
+    ['647 0234', 'IS'],  // Síminn
+    ['+354 611 0234', 'IS'],
+    ['3546110234', 'IS'],  // the calling code without +
+    ['410 1234', 'IS'],  // a landline
+    ['611023', 'IS'],  // a digit short
+    ['61102345', 'IS'],  // a digit too many
+    ['083 002 3456', 'IE'],  // 3
+    ['085 002 3456', 'IE'],  // Meteor
+    ['086 002 3456', 'IE'],  // O2
+    ['087 002 3456', 'IE'],  // Vodafone
+    ['088 002 3456', 'IE'],  // eMobile
+    ['089 002 3456', 'IE'],  // Eircom
+    ['082 202 3456', 'IE'],  // a mobile range Google names no carrier for
+    ['+353 83 002 3456', 'IE'],
+    ['353830023456', 'IE'],  // the calling code without +
+    ['(022) 12345', 'IE'],  // a landline
+    ['083002345', 'IE'],  // a digit short
+    ['08300234565', 'IE'],  // a digit too many
+    ['07620 123456', 'IM'],  // Manx Telecom
+    ['07524 123456', 'IM'],  // a mobile range Google names no carrier for
+    ['+44 7620 123456', 'IM'],
+    ['447620123456', 'IM'],  // the calling code without +
+    ['01624 756789', 'IM'],  // a landline
+    ['0762012345', 'IM'],  // a digit short
+    ['076201234565', 'IM'],  // a digit too many
+    ['07509 712345', 'JE'],  // JT
+    ['07700 712345', 'JE'],  // Sure
+    ['07829 712345', 'JE'],  // Airtel
+    ['+44 7509 712345', 'JE'],
+    ['447509712345', 'JE'],  // the calling code without +
+    ['01534 456789', 'JE'],  // a landline
+    ['0750971234', 'JE'],  // a digit short
+    ['075097123455', 'JE'],  // a digit too many
+    ['20 004 567', 'LV'],  // Tele2
+    ['20 104 567', 'LV'],  // Bite Latvia
+    ['20 204 567', 'LV'],  // LMT
+    ['20 944 567', 'LV'],  // Triatel
+    ['22 854 567', 'LV'],  // UNISTARS
+    ['20 904 567', 'LV'],  // a mobile range Google names no carrier for
+    ['+371 20 004 567', 'LV'],
+    ['37120004567', 'LV'],  // the calling code without +
+    ['63 123 456', 'LV'],  // a landline
+    ['2000456', 'LV'],  // a digit short
+    ['200045675', 'LV'],  // a digit too many
+    ['(0-600) 04567', 'LT'],  // Tele 2
+    ['(0-610) 04567', 'LT'],  // Telia
+    ['(0-630) 04567', 'LT'],  // BITĖ
+    ['(0-663) 24567', 'LT'],  // Lancelot Telecom
+    ['(0-663) 34567', 'LT'],  // a mobile range Google names no carrier for
+    ['+370 600 04567', 'LT'],
+    ['37060004567', 'LT'],  // the calling code without +
+    ['(0-312) 34567', 'LT'],  // a landline
+    ['06000456', 'LT'],  // a digit short
+    ['0600045675', 'LT'],  // a digit too many
+    ['40 00 45 67', 'SJ'],  // telia
+    ['40 04 45 67', 'SJ'],  // telenor norge
+    ['40 25 45 67', 'SJ'],  // sierra wireless
+    ['40 65 45 67', 'SJ'],  // telia telecom solution
+    ['40 66 45 67', 'SJ'],  // Billity
+    ['40 67 45 67', 'SJ'],  // nextgentel
+    ['46 99 45 67', 'SJ'],  // a mobile range Google names no carrier for
+    ['+47 40 00 45 67', 'SJ'],
+    ['4740004567', 'SJ'],  // the calling code without +
+    ['79 12 34 56', 'SJ'],  // a landline
+    ['4000456', 'SJ'],  // a digit short
+    ['400045675', 'SJ'],  // a digit too many
+    ['07106 123456', 'GB'],  // O2
+    ['07300 123456', 'GB'],  // EE
+    ['07305 123456', 'GB'],  // Virgin Mobile
+    ['07340 123456', 'GB'],  // Vodafone
+    ['07343 123456', 'GB'],  // Lebara
+    ['07356 123456', 'GB'],  // Gamma Telecom
+    ['07100 123456', 'GB'],  // a mobile range Google names no carrier for
+    ['+44 7106 123456', 'GB'],
+    ['447106123456', 'GB'],  // the calling code without +
+    ['0121 234 5678', 'GB'],  // a landline
+    ['0710612345', 'GB'],  // a digit short
+    ['071061234565', 'GB'],  // a digit too many
+    ['040 045678', 'AX'],  // Telia
+    ['041 045678', 'AX'],  // DNA
+    ['043 245678', 'AX'],  // Nord Connect SIA
+    ['045 145678', 'AX'],  // Elisa
+    ['045 445678', 'AX'],  // Nokia
+    ['045 545678', 'AX'],  // Suomen Virveverkko
+    ['043 045678', 'AX'],  // a mobile range Google names no carrier for
+    ['+358 40 045678', 'AX'],
+    ['35840045678', 'AX'],  // the calling code without +
+    ['018 1234567', 'AX'],  // a landline
+    ['061 003 456', 'BA'],  // BH Telecom
+    ['063 003 456', 'BA'],  // HT ERONET
+    ['065 003-456', 'BA'],  // m:tel
+    ['+387 61 003 456', 'BA'],
+    ['38761003456', 'BA'],  // the calling code without +
+    ['030 212-345', 'BA'],  // a landline
+    ['06100345', 'BA'],  // a digit short
+    ['0610034565', 'BA'],  // a digit too many
+    ['51003456', 'GI'],  // Gibfibre
+    ['54003456', 'GI'],  // GibTel
+    ['60103456', 'GI'],  // Melmasti
+    ['+350 51003456', 'GI'],
+    ['35051003456', 'GI'],  // the calling code without +
+    ['200 12345', 'GI'],  // a landline
+    ['5100345', 'GI'],  // a digit short
+    ['510034565', 'GI'],  // a digit too many
+    ['319 045 6789', 'VA'],  // Intermatica
+    ['320 045 6789', 'VA'],  // WIND
+    ['330 045 6789', 'VA'],  // TIM
+    ['340 045 6789', 'VA'],  // Vodafone
+    ['373 045 6789', 'VA'],  // 3 Italia
+    ['378 045 6789', 'VA'],  // spusu
+    ['310 045 6789', 'VA'],  // a mobile range Google names no carrier for
+    ['+39 319 045 6789', 'VA'],
+    ['393190456789', 'VA'],  // the calling code without +
+    ['06 6981 2345', 'VA'],  // a landline
+    ['319045678', 'VA'],  // a digit short
+    ['31904567895', 'VA'],  // a digit too many
+    ['043 001 234', 'XK'],  // IPKO
+    ['044 001 234', 'XK'],  // vala
+    ['045 501 234', 'XK'],  // Z Mobile
+    ['047 001 234', 'XK'],  // mts d.o.o.
+    ['045 001 234', 'XK'],  // a mobile range Google names no carrier for
+    ['+383 43 001 234', 'XK'],
+    ['38343001234', 'XK'],  // the calling code without +
+    ['028 012 345', 'XK'],  // a landline
+    ['04300123', 'XK'],  // a digit short
+    ['0430012345', 'XK'],  // a digit too many
+    ['7210 1234', 'MT'],  // GO Mobile
+    ['7700 1234', 'MT'],  // Melita Mobile
+    ['9200 1234', 'MT'],  // epic
+    ['9697 1234', 'MT'],  // a mobile range Google names no carrier for
+    ['+356 7210 1234', 'MT'],
+    ['35672101234', 'MT'],  // the calling code without +
+    ['2100 1234', 'MT'],  // a landline
+    ['7210123', 'MT'],  // a digit short
+    ['721012345', 'MT'],  // a digit too many
+    ['060 003 456', 'ME'],  // m:tel
+    ['063 003 456', 'ME'],  // Telenor
+    ['066 003 456', 'ME'],  // Telekom
+    ['+382 60 003 456', 'ME'],
+    ['38260003456', 'ME'],  // the calling code without +
+    ['030 234 567', 'ME'],  // a landline
+    ['06000345', 'ME'],  // a digit short
+    ['0600034565', 'ME'],  // a digit too many
+    ['070 005 678', 'MK'],  // T-Mobile
+    ['073 105 678', 'MK'],  // A1
+    ['073 705 678', 'MK'],  // MTEL
+    ['074 215 678', 'MK'],  // Mobik
+    ['079 205 678', 'MK'],  // Lyca Mobile
+    ['+389 70 005 678', 'MK'],
+    ['38970005678', 'MK'],  // the calling code without +
+    ['02 201 2345', 'MK'],  // a landline
+    ['07000567', 'MK'],  // a digit short
+    ['0700056785', 'MK'],  // a digit too many
+    ['61 00 12 12', 'SM'],  // TELENET
+    ['66 00 12 12', 'SM'],  // Telecom Italia San Marino
+    ['+378 61 00 12 12', 'SM'],
+    ['37861001212', 'SM'],  // the calling code without +
+    ['0549 886377', 'SM'],  // a landline
+    ['6100121', 'SM'],  // a digit short
+    ['610012125', 'SM'],  // a digit too many
+    ['645 034 567', 'LI'],  // Telecom Liechtenstein
+    ['651 034 567', 'LI'],  // Cubic
+    ['661 034 567', 'LI'],  // Dimoco
+    ['661 134 567', 'LI'],  // FL1
+    ['666 034 567', 'LI'],  // Datamobile AG
+    ['668 034 567', 'LI'],  // Velos IoT
+    ['+423 645 034 567', 'LI'],
+    ['423645034567', 'LI'],  // the calling code without +
+    ['234 56 78', 'LI'],  // a landline
+    ['64503456', 'LI'],  // a digit short
+    ['6450345675', 'LI'],  // a digit too many
+    ['30 04 56 78', 'MC'],  // Monaco Telecom
+    ['+377 30 04 56 78', 'MC'],
+    ['37730045678', 'MC'],  // the calling code without +
+    ['99 12 34 56', 'MC'],  // a landline
+    ['3004567', 'MC'],  // a digit short
+    ['300456785', 'MC'],  // a digit too many
+    ['20123', 'AC'],  // Sure South Atlantic
+    ['+247 20123', 'AC'],
+    ['24720123', 'AC'],  // the calling code without +
+    ['62889', 'AC'],  // a landline
+    ['2012', 'AC'],  // a digit short
+    ['201235', 'AC'],  // a digit too many
+    ['51234', 'SH'],  // Sure South Atlantic Ltd
+    ['50234', 'SH'],  // a mobile range Google names no carrier for
+    ['+290 51234', 'SH'],
+    ['29051234', 'SH'],  // the calling code without +
+    ['22158', 'SH'],  // a landline
+    ['5123', 'SH'],  // a digit short
+    ['512345', 'SH'],  // a digit too many
+    ['8999', 'TA'],  // Google names no carrier
+    ['+290 8999', 'TA'],
+    ['2908999', 'TA'],  // the calling code without +
+    ['899', 'TA'],  // a digit short
+    ['89995', 'TA'],  // a digit too many
+    ['380 0234', 'IO'],  // Sure Ltd
+    ['+246 380 0234', 'IO'],
+    ['2463800234', 'IO'],  // the calling code without +
+    ['370 9100', 'IO'],  // a landline
+    ['380023', 'IO'],  // a digit short
+    ['38002345', 'IO'],  // a digit too many
+    ['0639 01 23 45', 'YT'],  // Orange
+    ['0639 11 23 45', 'YT'],  // SFR
+    ['0639 71 23 45', 'YT'],  // Telco OI
+    ['+262 639 01 23 45', 'YT'],
+    ['262639012345', 'YT'],  // the calling code without +
+    ['0269 60 12 34', 'YT'],  // a landline
+    ['063901234', 'YT'],  // a digit short
+    ['06390123455', 'YT'],  // a digit too many
+    ['0692 02 34 56', 'RE'],  // Orange
+    ['0692 12 34 56', 'RE'],  // SFR
+    ['0692 92 34 56', 'RE'],  // Telco OI
+    ['0693 12 34 56', 'RE'],  // ZEOP Mobile
+    ['+262 692 02 34 56', 'RE'],
+    ['262692023456', 'RE'],  // the calling code without +
+    ['0262 16 12 34', 'RE'],  // a landline
+    ['069202345', 'RE'],  // a digit short
+    ['06920234565', 'RE'],  // a digit too many
+    ['06 00 02 34 56', 'EH'],  // Inwi
+    ['06 10 02 34 56', 'EH'],  // Maroc Telecom
+    ['06 12 02 34 56', 'EH'],  // Orange
+    ['06 92 12 34 56', 'EH'],  // Al Hourria Telecom
+    ['06 92 02 34 56', 'EH'],  // a mobile range Google names no carrier for
+    ['+212 6 00 02 34 56', 'EH'],
+    ['212600023456', 'EH'],  // the calling code without +
+    ['05 28 81 23 45', 'EH'],  // a landline
+    ['060002345', 'EH'],  // a digit short
+    ['06000234565', 'EH'],  // a digit too many
 ];
 
 /**
