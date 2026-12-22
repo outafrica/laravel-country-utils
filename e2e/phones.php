@@ -2495,6 +2495,15 @@ const MORE = [
     ['028 012 345', 'XK'],  // a landline
     ['04300123', 'XK'],  // a digit short
     ['0430012345', 'XK'],  // a digit too many
+    ['7210 1234', 'MT'],  // GO Mobile
+    ['7700 1234', 'MT'],  // Melita Mobile
+    ['9200 1234', 'MT'],  // epic
+    ['9697 1234', 'MT'],  // a mobile range Google names no carrier for
+    ['+356 7210 1234', 'MT'],
+    ['35672101234', 'MT'],  // the calling code without +
+    ['2100 1234', 'MT'],  // a landline
+    ['7210123', 'MT'],  // a digit short
+    ['721012345', 'MT'],  // a digit too many
 ];
 
 /**

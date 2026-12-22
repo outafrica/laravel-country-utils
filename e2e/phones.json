@@ -43023,5 +43023,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "7210 1234",
+        "country": "MT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35672101234",
+        "international": "+356 7210 1234",
+        "national": "7210 1234",
+        "rfc3966": "tel:+356-7210-1234",
+        "country_of": "MT",
+        "carrier": "GO Mobile"
+    },
+    {
+        "number": "7700 1234",
+        "country": "MT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35677001234",
+        "international": "+356 7700 1234",
+        "national": "7700 1234",
+        "rfc3966": "tel:+356-7700-1234",
+        "country_of": "MT",
+        "carrier": "Melita Mobile"
+    },
+    {
+        "number": "9200 1234",
+        "country": "MT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35692001234",
+        "international": "+356 9200 1234",
+        "national": "9200 1234",
+        "rfc3966": "tel:+356-9200-1234",
+        "country_of": "MT",
+        "carrier": "epic"
+    },
+    {
+        "number": "9697 1234",
+        "country": "MT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35696971234",
+        "international": "+356 9697 1234",
+        "national": "9697 1234",
+        "rfc3966": "tel:+356-9697-1234",
+        "country_of": "MT",
+        "carrier": null
+    },
+    {
+        "number": "+356 7210 1234",
+        "country": "MT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35672101234",
+        "international": "+356 7210 1234",
+        "national": "7210 1234",
+        "rfc3966": "tel:+356-7210-1234",
+        "country_of": "MT",
+        "carrier": "GO Mobile"
+    },
+    {
+        "number": "35672101234",
+        "country": "MT",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35672101234",
+        "international": "+356 7210 1234",
+        "national": "7210 1234",
+        "rfc3966": "tel:+356-7210-1234",
+        "country_of": "MT",
+        "carrier": "GO Mobile"
+    },
+    {
+        "number": "2100 1234",
+        "country": "MT",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+35621001234",
+        "international": "+356 2100 1234",
+        "national": "2100 1234",
+        "rfc3966": "tel:+356-2100-1234",
+        "country_of": "MT",
+        "carrier": null
+    },
+    {
+        "number": "7210123",
+        "country": "MT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "721012345",
+        "country": "MT",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
