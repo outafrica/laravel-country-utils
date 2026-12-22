@@ -1981,6 +1981,18 @@ const MORE = [
     ['010 123 4567', 'NL'],  // a landline
     ['061004567', 'NL'],  // a digit short
     ['06100456785', 'NL'],  // a digit too many
+    ['068 003 45 67', 'CH'],  // Swisscom
+    ['076 003 45 67', 'CH'],  // Sunrise
+    ['077 803 45 67', 'CH'],  // BeeOne Communications
+    ['077 883 45 67', 'CH'],  // Vectone Mobile Limited (Mundio)
+    ['077 903 45 67', 'CH'],  // Lycamobile
+    ['078 003 45 67', 'CH'],  // Salt
+    ['075 013 45 67', 'CH'],  // a mobile range Google names no carrier for
+    ['+41 68 003 45 67', 'CH'],
+    ['41680034567', 'CH'],  // the calling code without +
+    ['021 234 56 78', 'CH'],  // a landline
+    ['068003456', 'CH'],  // a digit short
+    ['06800345675', 'CH'],  // a digit too many
 ];
 
 /**
