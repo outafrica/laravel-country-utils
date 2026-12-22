@@ -2465,6 +2465,14 @@ const MORE = [
     ['030 212-345', 'BA'],  // a landline
     ['06100345', 'BA'],  // a digit short
     ['0610034565', 'BA'],  // a digit too many
+    ['51003456', 'GI'],  // Gibfibre
+    ['54003456', 'GI'],  // GibTel
+    ['60103456', 'GI'],  // Melmasti
+    ['+350 51003456', 'GI'],
+    ['35051003456', 'GI'],  // the calling code without +
+    ['200 12345', 'GI'],  // a landline
+    ['5100345', 'GI'],  // a digit short
+    ['510034565', 'GI'],  // a digit too many
 ];
 
 /**

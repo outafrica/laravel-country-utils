@@ -42669,5 +42669,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": true
+    },
+    {
+        "number": "51003456",
+        "country": "GI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35051003456",
+        "international": "+350 51003456",
+        "national": "51003456",
+        "rfc3966": "tel:+350-51003456",
+        "country_of": "GI",
+        "carrier": "Gibfibre"
+    },
+    {
+        "number": "54003456",
+        "country": "GI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35054003456",
+        "international": "+350 54003456",
+        "national": "54003456",
+        "rfc3966": "tel:+350-54003456",
+        "country_of": "GI",
+        "carrier": "GibTel"
+    },
+    {
+        "number": "60103456",
+        "country": "GI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35060103456",
+        "international": "+350 60103456",
+        "national": "60103456",
+        "rfc3966": "tel:+350-60103456",
+        "country_of": "GI",
+        "carrier": "Melmasti"
+    },
+    {
+        "number": "+350 51003456",
+        "country": "GI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35051003456",
+        "international": "+350 51003456",
+        "national": "51003456",
+        "rfc3966": "tel:+350-51003456",
+        "country_of": "GI",
+        "carrier": "Gibfibre"
+    },
+    {
+        "number": "35051003456",
+        "country": "GI",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+35051003456",
+        "international": "+350 51003456",
+        "national": "51003456",
+        "rfc3966": "tel:+350-51003456",
+        "country_of": "GI",
+        "carrier": "Gibfibre"
+    },
+    {
+        "number": "200 12345",
+        "country": "GI",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+35020012345",
+        "international": "+350 200 12345",
+        "national": "200 12345",
+        "rfc3966": "tel:+350-200-12345",
+        "country_of": "GI",
+        "carrier": null
+    },
+    {
+        "number": "5100345",
+        "country": "GI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "510034565",
+        "country": "GI",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
