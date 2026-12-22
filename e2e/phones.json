@@ -31886,5 +31886,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "6200 3456",
+        "country": "MO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+85362003456",
+        "international": "+853 6200 3456",
+        "national": "6200 3456",
+        "rfc3966": "tel:+853-6200-3456",
+        "country_of": "MO",
+        "carrier": "CTM"
+    },
+    {
+        "number": "6210 3456",
+        "country": "MO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+85362103456",
+        "international": "+853 6210 3456",
+        "national": "6210 3456",
+        "rfc3966": "tel:+853-6210-3456",
+        "country_of": "MO",
+        "carrier": "China Telecom"
+    },
+    {
+        "number": "6220 3456",
+        "country": "MO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+85362203456",
+        "international": "+853 6220 3456",
+        "national": "6220 3456",
+        "rfc3966": "tel:+853-6220-3456",
+        "country_of": "MO",
+        "carrier": "3"
+    },
+    {
+        "number": "6690 3456",
+        "country": "MO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+85366903456",
+        "international": "+853 6690 3456",
+        "national": "6690 3456",
+        "rfc3966": "tel:+853-6690-3456",
+        "country_of": "MO",
+        "carrier": "Guangxing Communication Co"
+    },
+    {
+        "number": "6510 3456",
+        "country": "MO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+85365103456",
+        "international": "+853 6510 3456",
+        "national": "6510 3456",
+        "rfc3966": "tel:+853-6510-3456",
+        "country_of": "MO",
+        "carrier": null
+    },
+    {
+        "number": "+853 6200 3456",
+        "country": "MO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+85362003456",
+        "international": "+853 6200 3456",
+        "national": "6200 3456",
+        "rfc3966": "tel:+853-6200-3456",
+        "country_of": "MO",
+        "carrier": "CTM"
+    },
+    {
+        "number": "85362003456",
+        "country": "MO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+85362003456",
+        "international": "+853 6200 3456",
+        "national": "6200 3456",
+        "rfc3966": "tel:+853-6200-3456",
+        "country_of": "MO",
+        "carrier": "CTM"
+    },
+    {
+        "number": "2821 2345",
+        "country": "MO",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+85328212345",
+        "international": "+853 2821 2345",
+        "national": "2821 2345",
+        "rfc3966": "tel:+853-2821-2345",
+        "country_of": "MO",
+        "carrier": null
+    },
+    {
+        "number": "6200345",
+        "country": "MO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "620034565",
+        "country": "MO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

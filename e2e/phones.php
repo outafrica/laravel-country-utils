@@ -1546,6 +1546,16 @@ const MORE = [
     ['03-1234-5678', 'JP'],  // a landline
     ['0701034567', 'JP'],  // a digit short
     ['070103456785', 'JP'],  // a digit too many
+    ['6200 3456', 'MO'],  // CTM
+    ['6210 3456', 'MO'],  // China Telecom
+    ['6220 3456', 'MO'],  // 3
+    ['6690 3456', 'MO'],  // Guangxing Communication Co
+    ['6510 3456', 'MO'],  // a mobile range Google names no carrier for
+    ['+853 6200 3456', 'MO'],
+    ['85362003456', 'MO'],  // the calling code without +
+    ['2821 2345', 'MO'],  // a landline
+    ['6200345', 'MO'],  // a digit short
+    ['620034565', 'MO'],  // a digit too many
 ];
 
 /**
