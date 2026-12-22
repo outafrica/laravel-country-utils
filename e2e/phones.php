@@ -1040,6 +1040,18 @@ const MORE = [
     ['0532 123 45 6', 'TR'],  // a digit short
     ['0532 123 45 678', 'TR'],  // a digit too many
     ['+30 691 234 5678', 'TR'],  // a Greek mobile is not Turkish
+    ['050 123 4567', 'AE'],  // Etisalat
+    ['052 123 4567', 'AE'],  // du
+    ['053 123 4567', 'AE'],  // Virgin Mobile
+    ['055 123 4567', 'AE'],  // du
+    ['50 123 4567', 'AE'],  // without the 0
+    ['+971 56 123 4567', 'AE'],
+    ['971581234567', 'AE'],  // the calling code without +
+    ['057 123 4567', 'AE'],  // not a mobile range
+    ['04 234 5678', 'AE'],  // a landline
+    ['050 123 456', 'AE'],  // a digit short
+    ['050 123 45678', 'AE'],  // a digit too many
+    ['+974 3312 3456', 'AE'],  // a Qatari mobile is not Emirati
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
