@@ -30757,5 +30757,97 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "500 0345",
+        "country": "VU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6785000345",
+        "international": "+678 500 0345",
+        "national": "500 0345",
+        "rfc3966": "tel:+678-500-0345",
+        "country_of": "VU",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "700 0345",
+        "country": "VU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6787000345",
+        "international": "+678 700 0345",
+        "national": "700 0345",
+        "rfc3966": "tel:+678-700-0345",
+        "country_of": "VU",
+        "carrier": "Telecom Vanuatu Ltd"
+    },
+    {
+        "number": "800 0345",
+        "country": "VU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6788000345",
+        "international": "+678 800 0345",
+        "national": "800 0345",
+        "rfc3966": "tel:+678-800-0345",
+        "country_of": "VU",
+        "carrier": "Wan Tok"
+    },
+    {
+        "number": "+678 500 0345",
+        "country": "VU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6785000345",
+        "international": "+678 500 0345",
+        "national": "500 0345",
+        "rfc3966": "tel:+678-500-0345",
+        "country_of": "VU",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "6785000345",
+        "country": "VU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6785000345",
+        "international": "+678 500 0345",
+        "national": "500 0345",
+        "rfc3966": "tel:+678-500-0345",
+        "country_of": "VU",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "22123",
+        "country": "VU",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+67822123",
+        "international": "+678 22123",
+        "national": "22123",
+        "rfc3966": "tel:+678-22123",
+        "country_of": "VU",
+        "carrier": null
+    },
+    {
+        "number": "500034",
+        "country": "VU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "50003455",
+        "country": "VU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

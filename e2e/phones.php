@@ -1449,6 +1449,14 @@ const MORE = [
     ['40123', 'SB'],  // a landline
     ['680023', 'SB'],  // a digit short
     ['68002345', 'SB'],  // a digit too many
+    ['500 0345', 'VU'],  // Digicel
+    ['700 0345', 'VU'],  // Telecom Vanuatu Ltd
+    ['800 0345', 'VU'],  // Wan Tok
+    ['+678 500 0345', 'VU'],
+    ['6785000345', 'VU'],  // the calling code without +
+    ['22123', 'VU'],  // a landline
+    ['500034', 'VU'],  // a digit short
+    ['50003455', 'VU'],  // a digit too many
 ];
 
 /**
