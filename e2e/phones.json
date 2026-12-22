@@ -40139,5 +40139,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "888 1012",
+        "country": "NU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6838881012",
+        "international": "+683 888 1012",
+        "national": "888 1012",
+        "rfc3966": "tel:+683-888-1012",
+        "country_of": "NU",
+        "carrier": "Telecom Niue"
+    },
+    {
+        "number": "+683 888 1012",
+        "country": "NU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6838881012",
+        "international": "+683 888 1012",
+        "national": "888 1012",
+        "rfc3966": "tel:+683-888-1012",
+        "country_of": "NU",
+        "carrier": "Telecom Niue"
+    },
+    {
+        "number": "6838881012",
+        "country": "NU",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6838881012",
+        "international": "+683 888 1012",
+        "national": "888 1012",
+        "rfc3966": "tel:+683-888-1012",
+        "country_of": "NU",
+        "carrier": "Telecom Niue"
+    },
+    {
+        "number": "7012",
+        "country": "NU",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+6837012",
+        "international": "+683 7012",
+        "national": "7012",
+        "rfc3966": "tel:+683-7012",
+        "country_of": "NU",
+        "carrier": null
+    },
+    {
+        "number": "888101",
+        "country": "NU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "88810125",
+        "country": "NU",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

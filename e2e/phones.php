@@ -2251,6 +2251,12 @@ const MORE = [
     ['40 41 23 45', 'PF'],  // a landline
     ['8700345', 'PF'],  // a digit short
     ['870034565', 'PF'],  // a digit too many
+    ['888 1012', 'NU'],  // Telecom Niue
+    ['+683 888 1012', 'NU'],
+    ['6838881012', 'NU'],  // the calling code without +
+    ['7012', 'NU'],  // a landline
+    ['888101', 'NU'],  // a digit short
+    ['88810125', 'NU'],  // a digit too many
 ];
 
 /**
