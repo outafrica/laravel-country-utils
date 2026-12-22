@@ -1675,6 +1675,18 @@ const MORE = [
     ['221 12 34', 'CV'],  // a landline
     ['360023', 'CV'],  // a digit short
     ['36002345', 'CV'],  // a digit too many
+    ['4060 4567', 'HK'],  // China Unicom
+    ['4093 4567', 'HK'],  // China Mobile
+    ['4243 4567', 'HK'],  // China Telecom Global Limited
+    ['4410 4567', 'HK'],  // HKT
+    ['4420 4567', 'HK'],  // Hutchison Telecom
+    ['4607 4567', 'HK'],  // Multibyte
+    ['5549 4567', 'HK'],  // a mobile range Google names no carrier for
+    ['+852 4060 4567', 'HK'],
+    ['85240604567', 'HK'],  // the calling code without +
+    ['2123 4567', 'HK'],  // a landline
+    ['4060456', 'HK'],  // a digit short
+    ['406045675', 'HK'],  // a digit too many
 ];
 
 /**
