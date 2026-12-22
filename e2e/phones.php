@@ -1123,6 +1123,18 @@ const MORE = [
     ['012 345 67 89', 'AZ'],  // a landline in Baku
     ['050 123 45 6', 'AZ'],  // a digit short
     ['050 123 45 678', 'AZ'],  // a digit too many
+    ['03 123 456', 'LB'],  // Alfa
+    ['71 123 456', 'LB'],  // Touch
+    ['70 123 456', 'LB'],  // Alfa
+    ['81 123 456', 'LB'],  // Alfa
+    ['79 212 345', 'LB'],  // a mobile range with no carrier
+    ['+961 3 123 456', 'LB'],
+    ['96171123456', 'LB'],  // the calling code without +
+    ['3 123 456', 'LB'],  // without the trunk 0
+    ['78 123 456', 'LB'],  // not a mobile range
+    ['01 123 456', 'LB'],  // a landline in Beirut
+    ['03 123 45', 'LB'],  // a digit short
+    ['71 123 4567', 'LB'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
