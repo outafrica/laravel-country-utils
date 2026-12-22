@@ -1088,6 +1088,18 @@ const MORE = [
     ['0312 512 345', 'KG'],  // a landline in Bishkek
     ['0700 123 45', 'KG'],  // a digit short
     ['0700 123 4567', 'KG'],  // a digit too many
+    ['90 012 3456', 'TJ'],  // Megafon
+    ['93 512 3456', 'TJ'],  // Tcell
+    ['91 812 3456', 'TJ'],  // ZET-MOBILE
+    ['50 212 3456', 'TJ'],  // Tcell
+    ['+992 92 712 3456', 'TJ'],
+    ['992881234567', 'TJ'],  // the calling code without +
+    ['0900 12 3456', 'TJ'],  // a leading 0: Tajik numbers have no trunk prefix
+    ['95 123 4567', 'TJ'],  // a mobile range with no carrier
+    ['60 123 4567', 'TJ'],  // not a mobile range
+    ['372 21 2345', 'TJ'],  // a landline in Dushanbe
+    ['90 012 345', 'TJ'],  // a digit short
+    ['90 012 34567', 'TJ'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
