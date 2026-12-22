@@ -1727,6 +1727,18 @@ const MORE = [
     ['(02) 1234 5678', 'AU'],  // a landline
     ['040004567', 'AU'],  // a digit short
     ['04000456785', 'AU'],  // a digit too many
+    ['601 023 456', 'CZ'],  // O2
+    ['603 023 456', 'CZ'],  // T-Mobile
+    ['608 023 456', 'CZ'],  // Vodafone
+    ['704 023 456', 'CZ'],  // SAZKA sazkova kancelar, a.s
+    ['705 023 456', 'CZ'],  // CEZ Group
+    ['706 023 456', 'CZ'],  // DataCell
+    ['703 723 456', 'CZ'],  // a mobile range Google names no carrier for
+    ['+420 601 023 456', 'CZ'],
+    ['420601023456', 'CZ'],  // the calling code without +
+    ['212 345 678', 'CZ'],  // a landline
+    ['60102345', 'CZ'],  // a digit short
+    ['6010234565', 'CZ'],  // a digit too many
 ];
 
 /**
