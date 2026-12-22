@@ -2546,6 +2546,12 @@ const MORE = [
     ['99 12 34 56', 'MC'],  // a landline
     ['3004567', 'MC'],  // a digit short
     ['300456785', 'MC'],  // a digit too many
+    ['20123', 'AC'],  // Sure South Atlantic
+    ['+247 20123', 'AC'],
+    ['24720123', 'AC'],  // the calling code without +
+    ['62889', 'AC'],  // a landline
+    ['2012', 'AC'],  // a digit short
+    ['201235', 'AC'],  // a digit too many
 ];
 
 /**

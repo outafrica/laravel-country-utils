@@ -43614,5 +43614,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": true
+    },
+    {
+        "number": "20123",
+        "country": "AC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+24720123",
+        "international": "+247 20123",
+        "national": "20123",
+        "rfc3966": "tel:+247-20123",
+        "country_of": "AC",
+        "carrier": "Sure South Atlantic"
+    },
+    {
+        "number": "+247 20123",
+        "country": "AC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+24720123",
+        "international": "+247 20123",
+        "national": "20123",
+        "rfc3966": "tel:+247-20123",
+        "country_of": "AC",
+        "carrier": "Sure South Atlantic"
+    },
+    {
+        "number": "24720123",
+        "country": "AC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+24720123",
+        "international": "+247 20123",
+        "national": "20123",
+        "rfc3966": "tel:+247-20123",
+        "country_of": "AC",
+        "carrier": "Sure South Atlantic"
+    },
+    {
+        "number": "62889",
+        "country": "AC",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+24762889",
+        "international": "+247 62889",
+        "national": "62889",
+        "rfc3966": "tel:+247-62889",
+        "country_of": "AC",
+        "carrier": null
+    },
+    {
+        "number": "2012",
+        "country": "AC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "201235",
+        "country": "AC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
