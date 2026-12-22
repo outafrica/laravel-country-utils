@@ -1245,6 +1245,17 @@ const MORE = [
     ['32 212 34 56', 'GE'],  // a landline in Tbilisi
     ['599 12 34 5', 'GE'],  // a digit short
     ['599 12 34 567', 'GE'],  // a digit too many
+    ['8 65 12 34 56', 'TM'],  // TM-Cell
+    ['8 71 12 34 56', 'TM'],  // TM-Cell
+    ['8 66 12 34 56', 'TM'],  // MTS (BARASH Communication)
+    ['8 60 12 34 56', 'TM'],  // a mobile range Google names no carrier for
+    ['+993 65 12 34 56', 'TM'],
+    ['99363123456', 'TM'],  // the calling code without +
+    ['65 12 34 56', 'TM'],  // without the trunk 8
+    ['8 73 12 34 56', 'TM'],  // 73 isn't a mobile range
+    ['8 12 34 56 78', 'TM'],  // a landline in Ashgabat
+    ['8 65 12 34 5', 'TM'],  // a digit short
+    ['8 65 12 34 567', 'TM'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
