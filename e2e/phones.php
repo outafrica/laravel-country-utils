@@ -2423,6 +2423,18 @@ const MORE = [
     ['(0-312) 34567', 'LT'],  // a landline
     ['06000456', 'LT'],  // a digit short
     ['0600045675', 'LT'],  // a digit too many
+    ['40 00 45 67', 'SJ'],  // telia
+    ['40 04 45 67', 'SJ'],  // telenor norge
+    ['40 25 45 67', 'SJ'],  // sierra wireless
+    ['40 65 45 67', 'SJ'],  // telia telecom solution
+    ['40 66 45 67', 'SJ'],  // Billity
+    ['40 67 45 67', 'SJ'],  // nextgentel
+    ['46 99 45 67', 'SJ'],  // a mobile range Google names no carrier for
+    ['+47 40 00 45 67', 'SJ'],
+    ['4740004567', 'SJ'],  // the calling code without +
+    ['79 12 34 56', 'SJ'],  // a landline
+    ['4000456', 'SJ'],  // a digit short
+    ['400045675', 'SJ'],  // a digit too many
 ];
 
 /**
