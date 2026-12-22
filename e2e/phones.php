@@ -1406,6 +1406,16 @@ const MORE = [
     ['(601) 2345678', 'CO'],  // a landline
     ['300023456', 'CO'],  // a digit short
     ['30002345675', 'CO'],  // a digit too many
+    ['600 0234', 'GY'],  // Digicel Guyana
+    ['609 0234', 'GY'],  // GTT
+    ['631 0234', 'GY'],  // Green Gibraltar
+    ['635 0234', 'GY'],  // E-Networks
+    ['605 0234', 'GY'],  // a mobile range Google names no carrier for
+    ['+592 600 0234', 'GY'],
+    ['5926000234', 'GY'],  // the calling code without +
+    ['220 1234', 'GY'],  // a landline
+    ['600023', 'GY'],  // a digit short
+    ['60002345', 'GY'],  // a digit too many
 ];
 
 /**

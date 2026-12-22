@@ -30258,5 +30258,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "600 0234",
+        "country": "GY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5926000234",
+        "international": "+592 600 0234",
+        "national": "600 0234",
+        "rfc3966": "tel:+592-600-0234",
+        "country_of": "GY",
+        "carrier": "Digicel Guyana"
+    },
+    {
+        "number": "609 0234",
+        "country": "GY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5926090234",
+        "international": "+592 609 0234",
+        "national": "609 0234",
+        "rfc3966": "tel:+592-609-0234",
+        "country_of": "GY",
+        "carrier": "GTT"
+    },
+    {
+        "number": "631 0234",
+        "country": "GY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5926310234",
+        "international": "+592 631 0234",
+        "national": "631 0234",
+        "rfc3966": "tel:+592-631-0234",
+        "country_of": "GY",
+        "carrier": "Green Gibraltar"
+    },
+    {
+        "number": "635 0234",
+        "country": "GY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5926350234",
+        "international": "+592 635 0234",
+        "national": "635 0234",
+        "rfc3966": "tel:+592-635-0234",
+        "country_of": "GY",
+        "carrier": "E-Networks"
+    },
+    {
+        "number": "605 0234",
+        "country": "GY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5926050234",
+        "international": "+592 605 0234",
+        "national": "605 0234",
+        "rfc3966": "tel:+592-605-0234",
+        "country_of": "GY",
+        "carrier": null
+    },
+    {
+        "number": "+592 600 0234",
+        "country": "GY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5926000234",
+        "international": "+592 600 0234",
+        "national": "600 0234",
+        "rfc3966": "tel:+592-600-0234",
+        "country_of": "GY",
+        "carrier": "Digicel Guyana"
+    },
+    {
+        "number": "5926000234",
+        "country": "GY",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+5926000234",
+        "international": "+592 600 0234",
+        "national": "600 0234",
+        "rfc3966": "tel:+592-600-0234",
+        "country_of": "GY",
+        "carrier": "Digicel Guyana"
+    },
+    {
+        "number": "220 1234",
+        "country": "GY",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+5922201234",
+        "international": "+592 220 1234",
+        "national": "220 1234",
+        "rfc3966": "tel:+592-220-1234",
+        "country_of": "GY",
+        "carrier": null
+    },
+    {
+        "number": "600023",
+        "country": "GY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "60002345",
+        "country": "GY",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
