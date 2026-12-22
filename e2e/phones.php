@@ -2208,6 +2208,13 @@ const MORE = [
     ['247-1234', 'MH'],  // a landline
     ['235023', 'MH'],  // a digit short
     ['23502345', 'MH'],  // a digit too many
+    ['320 1234', 'FM'],  // FSMTC
+    ['960 0234', 'FM'],  // BOOM!
+    ['360 2234', 'FM'],  // a mobile range Google names no carrier for
+    ['+691 320 1234', 'FM'],
+    ['6913201234', 'FM'],  // the calling code without +
+    ['320123', 'FM'],  // a digit short
+    ['32012345', 'FM'],  // a digit too many
 ];
 
 /**

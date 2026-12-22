@@ -39652,5 +39652,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "320 1234",
+        "country": "FM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6913201234",
+        "international": "+691 320 1234",
+        "national": "320 1234",
+        "rfc3966": "tel:+691-320-1234",
+        "country_of": "FM",
+        "carrier": "FSMTC"
+    },
+    {
+        "number": "960 0234",
+        "country": "FM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6919600234",
+        "international": "+691 960 0234",
+        "national": "960 0234",
+        "rfc3966": "tel:+691-960-0234",
+        "country_of": "FM",
+        "carrier": "BOOM!"
+    },
+    {
+        "number": "360 2234",
+        "country": "FM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6913602234",
+        "international": "+691 360 2234",
+        "national": "360 2234",
+        "rfc3966": "tel:+691-360-2234",
+        "country_of": "FM",
+        "carrier": null
+    },
+    {
+        "number": "+691 320 1234",
+        "country": "FM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6913201234",
+        "international": "+691 320 1234",
+        "national": "320 1234",
+        "rfc3966": "tel:+691-320-1234",
+        "country_of": "FM",
+        "carrier": "FSMTC"
+    },
+    {
+        "number": "6913201234",
+        "country": "FM",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6913201234",
+        "international": "+691 320 1234",
+        "national": "320 1234",
+        "rfc3966": "tel:+691-320-1234",
+        "country_of": "FM",
+        "carrier": "FSMTC"
+    },
+    {
+        "number": "320123",
+        "country": "FM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "32012345",
+        "country": "FM",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
