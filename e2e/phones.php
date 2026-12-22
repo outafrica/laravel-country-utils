@@ -1749,6 +1749,18 @@ const MORE = [
     ['(06 1) 234 5678', 'HU'],  // a landline
     ['20003456', 'HU'],  // a digit short
     ['2000345675', 'HU'],  // a digit too many
+    ['211 045 678', 'PL'],  // Plus
+    ['211 145 678', 'PL'],  // Polska Spoka Gazownictwa Sp
+    ['212 045 678', 'PL'],  // Orange
+    ['450 045 678', 'PL'],  // Play
+    ['532 045 678', 'PL'],  // T-Mobile
+    ['573 545 678', 'PL'],  // UPC Polska
+    ['451 045 678', 'PL'],  // a mobile range Google names no carrier for
+    ['+48 211 045 678', 'PL'],
+    ['48211045678', 'PL'],  // the calling code without +
+    ['12 345 67 89', 'PL'],  // a landline
+    ['21104567', 'PL'],  // a digit short
+    ['2110456785', 'PL'],  // a digit too many
 ];
 
 /**
