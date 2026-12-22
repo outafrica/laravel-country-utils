@@ -38191,5 +38191,84 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "(787) 434-5678",
+        "country": "PR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17874345678",
+        "international": "+1 787-434-5678",
+        "national": "(787) 434-5678",
+        "rfc3966": "tel:+1-787-434-5678",
+        "country_of": "PR",
+        "carrier": "CENTENNIAL"
+    },
+    {
+        "number": "(939) 334-5678",
+        "country": "PR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+19393345678",
+        "international": "+1 939-334-5678",
+        "national": "(939) 334-5678",
+        "rfc3966": "tel:+1-939-334-5678",
+        "country_of": "PR",
+        "carrier": "Claro"
+    },
+    {
+        "number": "(787) 234-5678",
+        "country": "PR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17872345678",
+        "international": "+1 787-234-5678",
+        "national": "(787) 234-5678",
+        "rfc3966": "tel:+1-787-234-5678",
+        "country_of": "PR",
+        "carrier": null
+    },
+    {
+        "number": "+1 787-434-5678",
+        "country": "PR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17874345678",
+        "international": "+1 787-434-5678",
+        "national": "(787) 434-5678",
+        "rfc3966": "tel:+1-787-434-5678",
+        "country_of": "PR",
+        "carrier": "CENTENNIAL"
+    },
+    {
+        "number": "17874345678",
+        "country": "PR",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+17874345678",
+        "international": "+1 787-434-5678",
+        "national": "(787) 434-5678",
+        "rfc3966": "tel:+1-787-434-5678",
+        "country_of": "PR",
+        "carrier": "CENTENNIAL"
+    },
+    {
+        "number": "787434567",
+        "country": "PR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "78743456785",
+        "country": "PR",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

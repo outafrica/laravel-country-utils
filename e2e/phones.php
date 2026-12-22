@@ -2079,6 +2079,13 @@ const MORE = [
     ['(664) 491-2345', 'MS'],  // a landline
     ['664392345', 'MS'],  // a digit short
     ['66439234565', 'MS'],  // a digit too many
+    ['(787) 434-5678', 'PR'],  // CENTENNIAL
+    ['(939) 334-5678', 'PR'],  // Claro
+    ['(787) 234-5678', 'PR'],  // a mobile range Google names no carrier for
+    ['+1 787-434-5678', 'PR'],
+    ['17874345678', 'PR'],  // the calling code without +
+    ['787434567', 'PR'],  // a digit short
+    ['78743456785', 'PR'],  // a digit too many
 ];
 
 /**
