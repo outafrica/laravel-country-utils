@@ -25666,6 +25666,112 @@
         "carrier": "STC"
     },
     {
+        "number": "059 123 4567",
+        "country": "PS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+970591234567",
+        "international": "+970 591 234 567",
+        "national": "0591 234 567",
+        "rfc3966": "tel:+970-591-234-567",
+        "country_of": "PS",
+        "carrier": "Palestine Cellular Communications"
+    },
+    {
+        "number": "056 987 6543",
+        "country": "PS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+970569876543",
+        "international": "+970 569 876 543",
+        "national": "0569 876 543",
+        "rfc3966": "tel:+970-569-876-543",
+        "country_of": "PS",
+        "carrier": "Ooredoo Group"
+    },
+    {
+        "number": "052 123 4567",
+        "country": "PS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
+    },
+    {
+        "number": "59 123 4567",
+        "country": "PS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+970591234567",
+        "international": "+970 591 234 567",
+        "national": "0591 234 567",
+        "rfc3966": "tel:+970-591-234-567",
+        "country_of": "PS",
+        "carrier": "Palestine Cellular Communications"
+    },
+    {
+        "number": "+970 59 123 4567",
+        "country": "PS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+970591234567",
+        "international": "+970 591 234 567",
+        "national": "0591 234 567",
+        "rfc3966": "tel:+970-591-234-567",
+        "country_of": "PS",
+        "carrier": "Palestine Cellular Communications"
+    },
+    {
+        "number": "970591234567",
+        "country": "PS",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+970591234567",
+        "international": "+970 591 234 567",
+        "national": "0591 234 567",
+        "rfc3966": "tel:+970-591-234-567",
+        "country_of": "PS",
+        "carrier": "Palestine Cellular Communications"
+    },
+    {
+        "number": "02 241 2345",
+        "country": "PS",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+97022412345",
+        "international": "+970 2 241 2345",
+        "national": "02 241 2345",
+        "rfc3966": "tel:+970-2-241-2345",
+        "country_of": "PS",
+        "carrier": null
+    },
+    {
+        "number": "059 123 456",
+        "country": "PS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "059 123 45678",
+        "country": "PS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "+972 50 123 4567",
+        "country": "PS",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
         "number": "+1 201 555 0123",
         "country": "US",
         "valid": true,
