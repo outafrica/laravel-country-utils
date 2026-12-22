@@ -1969,6 +1969,18 @@ const MORE = [
     ['27 12 34 56', 'LU'],  // a landline
     ['62102345', 'LU'],  // a digit short
     ['6210234565', 'LU'],  // a digit too many
+    ['06 10045678', 'NL'],  // KPN
+    ['06 11045678', 'NL'],  // Vodafone Libertel B.V.
+    ['06 14045678', 'NL'],  // Odido
+    ['06 35145678', 'NL'],  // Glotell B.V (V-Tell NL)
+    ['06 35245678', 'NL'],  // Lancelot
+    ['06 35745678', 'NL'],  // ASPIDER Solutions Nederland B.V.
+    ['06 32045678', 'NL'],  // a mobile range Google names no carrier for
+    ['+31 6 10045678', 'NL'],
+    ['31610045678', 'NL'],  // the calling code without +
+    ['010 123 4567', 'NL'],  // a landline
+    ['061004567', 'NL'],  // a digit short
+    ['06100456785', 'NL'],  // a digit too many
 ];
 
 /**
