@@ -30994,5 +30994,110 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "540 0123",
+        "country": "TO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6765400123",
+        "international": "+676 540 0123",
+        "national": "540 0123",
+        "rfc3966": "tel:+676-540-0123",
+        "country_of": "TO",
+        "carrier": "Toko Wireless"
+    },
+    {
+        "number": "681 0123",
+        "country": "TO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6766810123",
+        "international": "+676 681 0123",
+        "national": "681 0123",
+        "rfc3966": "tel:+676-681-0123",
+        "country_of": "TO",
+        "carrier": "Digicel"
+    },
+    {
+        "number": "720 0123",
+        "country": "TO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6767200123",
+        "international": "+676 720 0123",
+        "national": "720 0123",
+        "rfc3966": "tel:+676-720-0123",
+        "country_of": "TO",
+        "carrier": "U-Call Tonga"
+    },
+    {
+        "number": "600 0123",
+        "country": "TO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6766000123",
+        "international": "+676 600 0123",
+        "national": "600 0123",
+        "rfc3966": "tel:+676-600-0123",
+        "country_of": "TO",
+        "carrier": null
+    },
+    {
+        "number": "+676 540 0123",
+        "country": "TO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6765400123",
+        "international": "+676 540 0123",
+        "national": "540 0123",
+        "rfc3966": "tel:+676-540-0123",
+        "country_of": "TO",
+        "carrier": "Toko Wireless"
+    },
+    {
+        "number": "6765400123",
+        "country": "TO",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+6765400123",
+        "international": "+676 540 0123",
+        "national": "540 0123",
+        "rfc3966": "tel:+676-540-0123",
+        "country_of": "TO",
+        "carrier": "Toko Wireless"
+    },
+    {
+        "number": "20-123",
+        "country": "TO",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+67620123",
+        "international": "+676 20-123",
+        "national": "20-123",
+        "rfc3966": "tel:+676-20-123",
+        "country_of": "TO",
+        "carrier": null
+    },
+    {
+        "number": "540012",
+        "country": "TO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "54001235",
+        "country": "TO",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

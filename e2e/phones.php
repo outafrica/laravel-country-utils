@@ -1470,6 +1470,15 @@ const MORE = [
     ['22123', 'WS'],  // a landline
     ['710034', 'WS'],  // a digit short
     ['71003455', 'WS'],  // a digit too many
+    ['540 0123', 'TO'],  // Toko Wireless
+    ['681 0123', 'TO'],  // Digicel
+    ['720 0123', 'TO'],  // U-Call Tonga
+    ['600 0123', 'TO'],  // a mobile range Google names no carrier for
+    ['+676 540 0123', 'TO'],
+    ['6765400123', 'TO'],  // the calling code without +
+    ['20-123', 'TO'],  // a landline
+    ['540012', 'TO'],  // a digit short
+    ['54001235', 'TO'],  // a digit too many
 ];
 
 /**
