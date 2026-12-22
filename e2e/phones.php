@@ -1076,6 +1076,18 @@ const MORE = [
     ['8 701 123 456', 'KZ'],  // a digit short
     ['8 701 123 45678', 'KZ'],  // a digit too many
     ['+7 916 123 4567', 'KZ'],  // a Russian mobile shares +7 but is not Kazakh
+    ['0700 123 456', 'KG'],  // Nur Telecom
+    ['0555 123 456', 'KG'],  // ALFA Telecom
+    ['0770 123 456', 'KG'],  // Sky mobile
+    ['0220 123 456', 'KG'],  // Sky mobile
+    ['+996 707 123 456', 'KG'],
+    ['996555123456', 'KG'],  // the calling code without +
+    ['700123456', 'KG'],  // without the 0
+    ['0520 123 456', 'KG'],  // a mobile range with no carrier
+    ['0830 123 456', 'KG'],  // not a mobile range
+    ['0312 512 345', 'KG'],  // a landline in Bishkek
+    ['0700 123 45', 'KG'],  // a digit short
+    ['0700 123 4567', 'KG'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
