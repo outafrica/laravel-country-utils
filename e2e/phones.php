@@ -1355,6 +1355,12 @@ const MORE = [
     ['9012 345', 'HN'],  // a digit short
     ['9012 34567', 'HN'],  // a digit too many
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
+    ['220 023 4567', 'MX'],  // Google names no carrier; a mobile or landline range
+    ['+52 220 023 4567', 'MX'],
+    ['522200234567', 'MX'],  // the calling code without +
+    ['200 123 4567', 'MX'],  // a landline
+    ['220023456', 'MX'],  // a digit short
+    ['22002345675', 'MX'],  // a digit too many
 ];
 
 /**

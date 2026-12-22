@@ -29667,5 +29667,71 @@
         "rfc3966": "tel:+1-201-555-0123",
         "country_of": "US",
         "carrier": null
+    },
+    {
+        "number": "220 023 4567",
+        "country": "MX",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+522200234567",
+        "international": "+52 220 023 4567",
+        "national": "220 023 4567",
+        "rfc3966": "tel:+52-220-023-4567",
+        "country_of": "MX",
+        "carrier": null
+    },
+    {
+        "number": "+52 220 023 4567",
+        "country": "MX",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+522200234567",
+        "international": "+52 220 023 4567",
+        "national": "220 023 4567",
+        "rfc3966": "tel:+52-220-023-4567",
+        "country_of": "MX",
+        "carrier": null
+    },
+    {
+        "number": "522200234567",
+        "country": "MX",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+522200234567",
+        "international": "+52 220 023 4567",
+        "national": "220 023 4567",
+        "rfc3966": "tel:+52-220-023-4567",
+        "country_of": "MX",
+        "carrier": null
+    },
+    {
+        "number": "200 123 4567",
+        "country": "MX",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+522001234567",
+        "international": "+52 200 123 4567",
+        "national": "200 123 4567",
+        "rfc3966": "tel:+52-200-123-4567",
+        "country_of": "MX",
+        "carrier": null
+    },
+    {
+        "number": "220023456",
+        "country": "MX",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "22002345675",
+        "country": "MX",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]
