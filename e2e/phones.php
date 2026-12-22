@@ -2540,6 +2540,12 @@ const MORE = [
     ['234 56 78', 'LI'],  // a landline
     ['64503456', 'LI'],  // a digit short
     ['6450345675', 'LI'],  // a digit too many
+    ['30 04 56 78', 'MC'],  // Monaco Telecom
+    ['+377 30 04 56 78', 'MC'],
+    ['37730045678', 'MC'],  // the calling code without +
+    ['99 12 34 56', 'MC'],  // a landline
+    ['3004567', 'MC'],  // a digit short
+    ['300456785', 'MC'],  // a digit too many
 ];
 
 /**

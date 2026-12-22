@@ -43548,5 +43548,71 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "30 04 56 78",
+        "country": "MC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37730045678",
+        "international": "+377 30 04 56 78",
+        "national": "30 04 56 78",
+        "rfc3966": "tel:+377-30-04-56-78",
+        "country_of": "MC",
+        "carrier": "Monaco Telecom"
+    },
+    {
+        "number": "+377 30 04 56 78",
+        "country": "MC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37730045678",
+        "international": "+377 30 04 56 78",
+        "national": "30 04 56 78",
+        "rfc3966": "tel:+377-30-04-56-78",
+        "country_of": "MC",
+        "carrier": "Monaco Telecom"
+    },
+    {
+        "number": "37730045678",
+        "country": "MC",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37730045678",
+        "international": "+377 30 04 56 78",
+        "national": "30 04 56 78",
+        "rfc3966": "tel:+377-30-04-56-78",
+        "country_of": "MC",
+        "carrier": "Monaco Telecom"
+    },
+    {
+        "number": "99 12 34 56",
+        "country": "MC",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+37799123456",
+        "international": "+377 99 12 34 56",
+        "national": "99 12 34 56",
+        "rfc3966": "tel:+377-99-12-34-56",
+        "country_of": "MC",
+        "carrier": null
+    },
+    {
+        "number": "3004567",
+        "country": "MC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "300456785",
+        "country": "MC",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": true
     }
 ]
