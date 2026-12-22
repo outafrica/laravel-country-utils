@@ -31099,5 +31099,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "0562 02 345",
+        "country": "MD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37356202345",
+        "international": "+373 562 02 345",
+        "national": "0562 02 345",
+        "rfc3966": "tel:+373-562-02-345",
+        "country_of": "MD",
+        "carrier": "IDC"
+    },
+    {
+        "number": "0600 02 345",
+        "country": "MD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37360002345",
+        "international": "+373 600 02 345",
+        "national": "0600 02 345",
+        "rfc3966": "tel:+373-600-02-345",
+        "country_of": "MD",
+        "carrier": "Orange"
+    },
+    {
+        "number": "0670 02 345",
+        "country": "MD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37367002345",
+        "international": "+373 670 02 345",
+        "national": "0670 02 345",
+        "rfc3966": "tel:+373-670-02-345",
+        "country_of": "MD",
+        "carrier": "Moldtelecom"
+    },
+    {
+        "number": "0760 02 345",
+        "country": "MD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37376002345",
+        "international": "+373 760 02 345",
+        "national": "0760 02 345",
+        "rfc3966": "tel:+373-760-02-345",
+        "country_of": "MD",
+        "carrier": "Moldcell"
+    },
+    {
+        "number": "0613 02 345",
+        "country": "MD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37361302345",
+        "international": "+373 613 02 345",
+        "national": "0613 02 345",
+        "rfc3966": "tel:+373-613-02-345",
+        "country_of": "MD",
+        "carrier": null
+    },
+    {
+        "number": "+373 562 02 345",
+        "country": "MD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37356202345",
+        "international": "+373 562 02 345",
+        "national": "0562 02 345",
+        "rfc3966": "tel:+373-562-02-345",
+        "country_of": "MD",
+        "carrier": "IDC"
+    },
+    {
+        "number": "37356202345",
+        "country": "MD",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+37356202345",
+        "international": "+373 562 02 345",
+        "national": "0562 02 345",
+        "rfc3966": "tel:+373-562-02-345",
+        "country_of": "MD",
+        "carrier": "IDC"
+    },
+    {
+        "number": "022 212 345",
+        "country": "MD",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": true,
+        "e164": "+37322212345",
+        "international": "+373 22 212 345",
+        "national": "022 212 345",
+        "rfc3966": "tel:+373-22-212-345",
+        "country_of": "MD",
+        "carrier": null
+    },
+    {
+        "number": "05620234",
+        "country": "MD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "0562023455",
+        "country": "MD",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

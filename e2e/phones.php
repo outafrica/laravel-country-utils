@@ -1479,6 +1479,16 @@ const MORE = [
     ['20-123', 'TO'],  // a landline
     ['540012', 'TO'],  // a digit short
     ['54001235', 'TO'],  // a digit too many
+    ['0562 02 345', 'MD'],  // IDC
+    ['0600 02 345', 'MD'],  // Orange
+    ['0670 02 345', 'MD'],  // Moldtelecom
+    ['0760 02 345', 'MD'],  // Moldcell
+    ['0613 02 345', 'MD'],  // a mobile range Google names no carrier for
+    ['+373 562 02 345', 'MD'],
+    ['37356202345', 'MD'],  // the calling code without +
+    ['022 212 345', 'MD'],  // a landline
+    ['05620234', 'MD'],  // a digit short
+    ['0562023455', 'MD'],  // a digit too many
 ];
 
 /**
