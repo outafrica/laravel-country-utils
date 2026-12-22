@@ -2180,6 +2180,17 @@ const MORE = [
     ['32 10 00', 'GL'],  // a landline
     ['20023', 'GL'],  // a digit short
     ['2002345', 'GL'],  // a digit too many
+    ['040 02 34', 'PM'],  // Globaltel
+    ['042 02 34', 'PM'],  // Orange
+    ['043 02 34', 'PM'],  // Diabolocom
+    ['050 02 34', 'PM'],  // Keyyo
+    ['055 02 34', 'PM'],  // SPM Telecom
+    ['056 02 34', 'PM'],  // Kav El International
+    ['020 02 34', 'PM'],  // a mobile range Google names no carrier for
+    ['+508 40 02 34', 'PM'],
+    ['508400234', 'PM'],  // the calling code without +
+    ['040023', 'PM'],  // a digit short
+    ['04002345', 'PM'],  // a digit too many
 ];
 
 /**
