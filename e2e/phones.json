@@ -31637,5 +31637,123 @@
         "valid": false,
         "mobile": false,
         "mobile_length": false
+    },
+    {
+        "number": "130 0345 6789",
+        "country": "CN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8613003456789",
+        "international": "+86 130 0345 6789",
+        "national": "130 0345 6789",
+        "rfc3966": "tel:+86-130-0345-6789",
+        "country_of": "CN",
+        "carrier": "China Unicom"
+    },
+    {
+        "number": "133 0345 6789",
+        "country": "CN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8613303456789",
+        "international": "+86 133 0345 6789",
+        "national": "133 0345 6789",
+        "rfc3966": "tel:+86-133-0345-6789",
+        "country_of": "CN",
+        "carrier": "China Telecom"
+    },
+    {
+        "number": "134 0345 6789",
+        "country": "CN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8613403456789",
+        "international": "+86 134 0345 6789",
+        "national": "134 0345 6789",
+        "rfc3966": "tel:+86-134-0345-6789",
+        "country_of": "CN",
+        "carrier": "China Mobile"
+    },
+    {
+        "number": "161 0345 6789",
+        "country": "CN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8616103456789",
+        "international": "+86 161 0345 6789",
+        "national": "161 0345 6789",
+        "rfc3966": "tel:+86-161-0345-6789",
+        "country_of": "CN",
+        "carrier": "China Broadnet"
+    },
+    {
+        "number": "134 9345 6789",
+        "country": "CN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8613493456789",
+        "international": "+86 134 9345 6789",
+        "national": "134 9345 6789",
+        "rfc3966": "tel:+86-134-9345-6789",
+        "country_of": "CN",
+        "carrier": null
+    },
+    {
+        "number": "+86 130 0345 6789",
+        "country": "CN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8613003456789",
+        "international": "+86 130 0345 6789",
+        "national": "130 0345 6789",
+        "rfc3966": "tel:+86-130-0345-6789",
+        "country_of": "CN",
+        "carrier": "China Unicom"
+    },
+    {
+        "number": "8613003456789",
+        "country": "CN",
+        "valid": true,
+        "mobile": true,
+        "mobile_length": true,
+        "e164": "+8613003456789",
+        "international": "+86 130 0345 6789",
+        "national": "130 0345 6789",
+        "rfc3966": "tel:+86-130-0345-6789",
+        "country_of": "CN",
+        "carrier": "China Unicom"
+    },
+    {
+        "number": "010 1234 5678",
+        "country": "CN",
+        "valid": true,
+        "mobile": false,
+        "mobile_length": false,
+        "e164": "+861012345678",
+        "international": "+86 10 1234 5678",
+        "national": "010 1234 5678",
+        "rfc3966": "tel:+86-10-1234-5678",
+        "country_of": "CN",
+        "carrier": null
+    },
+    {
+        "number": "1300345678",
+        "country": "CN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
+    },
+    {
+        "number": "130034567895",
+        "country": "CN",
+        "valid": false,
+        "mobile": false,
+        "mobile_length": false
     }
 ]

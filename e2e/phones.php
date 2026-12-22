@@ -1525,6 +1525,16 @@ const MORE = [
     ['01 234 567', 'MW'],  // a landline
     ['011103456', 'MW'],  // a digit short
     ['01110345675', 'MW'],  // a digit too many
+    ['130 0345 6789', 'CN'],  // China Unicom
+    ['133 0345 6789', 'CN'],  // China Telecom
+    ['134 0345 6789', 'CN'],  // China Mobile
+    ['161 0345 6789', 'CN'],  // China Broadnet
+    ['134 9345 6789', 'CN'],  // a mobile range Google names no carrier for
+    ['+86 130 0345 6789', 'CN'],
+    ['8613003456789', 'CN'],  // the calling code without +
+    ['010 1234 5678', 'CN'],  // a landline
+    ['1300345678', 'CN'],  // a digit short
+    ['130034567895', 'CN'],  // a digit too many
 ];
 
 /**
