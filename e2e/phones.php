@@ -1016,6 +1016,18 @@ const MORE = [
     ['059 123 456', 'PS'],  // a digit short
     ['059 123 45678', 'PS'],  // a digit too many
     ['+972 50 123 4567', 'PS'],  // an Israeli mobile is not Palestinian
+    ['3312 3456', 'QA'],  // ooredoo
+    ['5512 3456', 'QA'],  // ooredoo
+    ['6612 3456', 'QA'],  // ooredoo
+    ['7712 3456', 'QA'],  // Vodafone
+    ['3112 3456', 'QA'],  // Vodafone
+    ['3812 3456', 'QA'],  // a mobile with no network named
+    ['+974 3312 3456', 'QA'],
+    ['97433123456', 'QA'],  // the calling code without +
+    ['4412 3456', 'QA'],  // a landline
+    ['3312 345', 'QA'],  // a digit short
+    ['3312 34567', 'QA'],  // a digit too many
+    ['+971 50 123 4567', 'QA'],  // an Emirati mobile is not Qatari
     ['+1 201 555 0123', 'US'], // fixed line or mobile: the US doesn't tell them apart
 ];
 
