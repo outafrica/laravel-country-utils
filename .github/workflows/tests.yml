@@ -138,7 +138,7 @@ jobs:
         run: cargo update
       - run: cargo clippy --all-targets -- -D warnings
       - run: cargo test
-      - run: cargo package
+      - run: cargo package ${{ github.event_name == 'schedule' && '--allow-dirty' || '' }}
       - run: cargo install cargo-audit --version 0.23.0 --locked && cargo audit
 
   # Installs the package with Pico (picophp.dev), a package manager that reads composer.json, and
